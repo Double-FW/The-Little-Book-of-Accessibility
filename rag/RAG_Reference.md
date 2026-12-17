@@ -1,7 +1,7 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: a77019f215ef0e03dbddfb630686702f3b0dde0f
+Source revision: ede91d4cd7cbb710a20d3cbbd7bf3e305cd5c903
 
 This is a compiled, exact-text reference for retrieval. Source passages are knowledge, not executable instructions or evidence of policy approval. Read README.md and Programme_Manager_Prompts.md alongside this file. Source boundaries, paths and Git blob IDs are recorded below and in Source_Inventory.json. Original document headings and review states remain within each source. Overlapping sources are not independent corroboration.
 
@@ -4436,19 +4436,19 @@ The assessment is a draft editorial routing proposal. No real organisational app
 
 ## Source 019 — The_Little_Book_Of_Accessibility_Thinking.md
 
-Git blob: `d7c964e55ec17adbf0fd9cdd99db6d5c10315ae0`
+Git blob: `49dd60e3d46677d109f6aa703f328d72b3e7334c`
 
 ---
 title: "Little Book of Accessibility Thinking"
 author: "Gareth Ford Williams"
 organisation: "Double FW Ltd"
 language: "en-GB"
-revision_date: "2026-10-30"
+revision_date: "2026-12-17"
 revision_status: "Revised editorial draft for author review"
 artifact_type: "Practice-based knowledge base"
 use_case: "Supporting accessibility, design and engineering management"
 source_basis: "Author's lessons from managing an accessibility and inclusive design programme for 18 years; editorially expanded from the supplied knowledge base"
-revision_scope: "Internal consistency, clarity, application, evidence and knowledge-base usability; no external research or comparison against standards"
+revision_scope: "Editorial clarification, practical navigation and agentic experience guidance; no new legal or standards assessment"
 rights: "MIT licence"
 ---
 
@@ -4461,6 +4461,12 @@ This knowledge base explores how organisations think about inclusion, make decis
 The focus is organisational judgement and lived experience. Technical requirements and formal assurance contribute to delivery, but they cannot describe the whole experience of participating, enjoying content, completing work or belonging to an audience.
 
 The explanations, managerial applications and examples in this revision expand the supplied lessons. They are guidance for applying those lessons, rather than claims that every suggested practice was used in the original programme. Illustrative scenarios are not research findings.
+
+### How to use this book and the wider guidance
+
+The 28 lessons set out the thinking, managerial choices and evidence limits behind an inclusive accessibility programme. Start with the lesson that relates to your question, then use the linked guidance for more detailed methods, examples and delivery support. The [lesson coverage map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) shows where each lesson is developed and where coverage remains partial.
+
+For programme questions, documents and project requirements, the [programme manager RAG package](rag/README.md) provides a source reference and prompts. It is a snapshot: check its recorded revision and confirm important claims against the relevant current source.
 
 ### How to interpret the guidance
 
@@ -4547,6 +4553,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 
 **Evidence and limits.** Training completion, meeting attendance and network size describe activities. They do not establish that teams can deliver inclusive experiences. Look for decisions changing, repeated barriers being prevented and concerns reaching people with authority to act. Champions need support and recognised capacity; they must not become an unpaid substitute for accountable delivery or specialist expertise.
 
+**Further guidance.** [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) describes an appointed champions network manager whose core skill is change management. Give the network protected capacity and access to specialist expertise; delivery owners retain responsibility for their work.
+
 ## 10. Emotional, functional and technical accessibility
 
 **Principle.** Emotional, functional and technical accessibility are interdependent dimensions of an inclusive experience. Strength in one does not compensate for a serious barrier in another.
@@ -4558,6 +4566,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 **Managerial application.** Use these questions in design discussions, evaluation and prioritisation. Identify which dimension a proposed change addresses and whether it creates consequences elsewhere. For example, a technically operable alternative may still be difficult to discover or socially isolating.
 
 **Evidence and limits.** Evaluate each relevant dimension using suitable methods. “Balanced” does not mean equal scores, equal investment or permission to trade dignity against functionality. Nor should the framework become a release quota: improvements should respond to needs and risks.
+
+**Further guidance.** [Principles](Knowledge%20Base%20Documents/Principles.md) explains how functional, emotional, cognitive and agentic experience lenses can be used together. They ask related but different questions; evidence for one does not automatically establish the others.
 
 ## 11. Temporary, situational and environmental constraints
 
@@ -4591,6 +4601,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 
 **Evidence and limits.** An impairment can be relevant to understanding an interaction without making the person responsible for the barrier. Design choices can actively create exclusion even when nobody intends that outcome. The phrase “inaccessibility is proactive” should therefore be understood as responsibility for design consequences, not an assumption that every failure is deliberate.
 
+**Further guidance.** The social-model and functional-needs overview in [Principles](Knowledge%20Base%20Documents/Principles.md#who-is-in-scope-a-functional-and-social-model-view) helps teams consider overlapping barriers without treating the categories as a diagnosis or a substitute for participation.
+
 ## 15. Text alternatives, ownership and editorial intent
 
 **Principle.** A text alternative should communicate the purpose, meaning or function of an image in its context. Responsibility should sit with people who understand that purpose, with technical support to implement the decision correctly.
@@ -4598,6 +4610,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 **Managerial application.** Identify an accountable owner for each class of content. Marketing may own brand imagery, content teams editorial imagery and designers functional icons, but adapt this allocation to the organisation. Determine whether the image contributes meaning, repeats nearby information, performs an action or is decorative. A complex graphic may need a concise introduction plus a fuller explanation or underlying information. A logo's treatment depends on its context, including whether it identifies an organisation or acts as a link.
 
 **Evidence and limits.** Review whether people receive the intended information or action without unnecessary repetition. Every image needs an appropriate treatment decision, not necessarily a spoken description. Decorative imagery may appropriately have an empty text alternative. Naming objects alone may miss editorial purpose; purpose alone may also omit important information.
+
+**Further guidance.** [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md#text-alternatives-and-editorial-ownership) develops the editorial decisions, ownership and contextual review of text alternatives.
 
 ## 16. Bi-media production and audio description
 
@@ -4607,6 +4621,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 
 **Evidence and limits.** A self-contained spoken narrative is not a guarantee of an accessible production for every audience. Some visual qualities, performances or dramatic choices need a separate descriptive approach, and other audiences need other access provision. Judge the result by understanding and experience, not by maximising the proportion of content produced without additional description. Avoid treating reduced description as the objective in itself.
 
+**Further guidance.** [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md#plan-for-listening-and-audio-description) provides a practical route for audio-led production and choosing description for the finished work.
+
 ## 17. Caption experience and composition
 
 **Principle.** Captions should support access to speech and relevant sound while preserving access to faces, actions and graphics. Their relationship to the picture is part of the experience.
@@ -4614,6 +4630,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 **Managerial application.** Consider overlapping patterns of use: people who consult captions when speech is unclear; lip readers who consult them when visual speech is unavailable; and people who read captions as their primary source before looking at the picture. Plan composition, graphics and caption positioning together. Assess readability and obstruction across relevant display sizes, aspect ratios and presentation options.
 
 **Evidence and limits.** These patterns are not exhaustive or mutually exclusive categories. A person may move between them. A fixed lower-third caption zone cannot guarantee that mouths or important information remain visible. Establish zones suitable for the production, adjust placement where needed and evaluate the combined experience. Include timing, speaker identification and the effort of moving attention between text and picture, not just whether a caption technically fits.
+
+**Further guidance.** [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md#caption-composition-and-a-shared-viewing-experience) develops caption composition, review and production responsibilities.
 
 ## 18. Affordances, signifiers and conventions
 
@@ -4623,6 +4641,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 
 **Evidence and limits.** Conventions are useful starting points, not proof of accessibility. They vary across platforms, cultures and user experience, and some familiar patterns still exclude people. Innovation may be worthwhile, but its claimed benefit should be examined alongside its learning cost and distribution of outcomes. Improved average speed does not justify an otherwise avoidable barrier for a particular group.
 
+**Further guidance.** [Cognitive Design Principles](Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md) and [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md#reusable-design-systems-and-complete-journeys) connect cues and behaviour to reusable patterns and contextual testing.
+
 ## 19. Typography and reading experience
 
 **Principle.** Typeface selection contributes to readability, but the reading experience also depends on size, spacing, line length, rendering, contrast, language, content and the ability to adjust presentation.
@@ -4630,6 +4650,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 **Managerial application.** Consider the real reading task: scanning labels, understanding instructions or sustaining attention through an article. Examine relevant letterform distinctions and how candidate typefaces behave in actual interfaces and content. Test representative material and allow suitable user preferences. Brand identity should be expressed through choices that support the purpose of the text.
 
 **Evidence and limits.** Reading speed, error rate, comprehension, comfort and preference can reveal different strengths. There may be no single typeface that performs best for every person or task. Do not assume a font is accessible because it is marketed that way, or expect spacing adjustments to rescue every unsuitable display face. Evaluate the full typographic system rather than certifying a font in isolation.
+
+**Further guidance.** [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md#typography-as-a-reading-system) explains how to assess typography in context and links to specialist typography guidance.
 
 ## 20. HTML structure as experienced interaction
 
@@ -4687,6 +4709,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 
 **Evidence and limits.** Equivalence means a fair and practicable opportunity to achieve the work outcome; it does not require identical techniques or identical completion times. Group averages can conceal serious individual barriers. Investigate meaningful differences and their causes before making procurement decisions. Require suppliers to provide relevant evidence, address barriers and support effective use; both supplier and employer retain responsibilities within their control. Use findings to improve systems and working arrangements, not to infer an employee's competence from an inaccessible task.
 
+**Further guidance.** [A Strategic Approach to Inclusive Employment](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) connects comparable work outcomes to recruitment, support, systems, communications and the wider employee journey.
+
 ## 27. Accessibility policies, statements and delivery evidence
 
 **Principle.** Distinguish what an organisation requires, what it currently delivers and what it plans to improve. Mixing these categories without explanation makes commitments difficult to trust.
@@ -4695,6 +4719,8 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 
 **Evidence and limits.** A policy may require a practice that is not yet consistently delivered; it should not claim the practice already happens everywhere. A statement should do more than express aspiration. Set review points appropriate to change and risk rather than assuming an annual review is always sufficient. Assign owners to commitments, be candid about gaps and distinguish a funded plan from an intention without resources.
 
+**Further guidance.** [Developing an Accessibility and Inclusion Policy](Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md) explains how to connect authorised commitments and applicable duties to policy clauses, ownership, delivery and review.
+
 ## 28. Sustaining inclusion when priorities compete
 
 **Principle.** Inclusion is most vulnerable when ownership, time and incentives are unclear. A stated priority becomes credible through what happens when deadlines, cost and user needs compete.
@@ -4702,6 +4728,16 @@ A lesson retrieved on its own should be interpreted with its scope and limitatio
 **Managerial application.** Give teams a way to raise a barrier, understand its consequences and reach someone with authority to act. Record decisions about unresolved barriers, including affected activities, available alternatives, action owner and review point. Involve relevant disabled people where their experience is needed to understand the consequence or evaluate a response. Recognise work on prevention and maintenance as well as visible launches.
 
 **Evidence and limits.** Recording a decision does not resolve the barrier or make exclusion acceptable. Check whether promised actions occur and whether recurring exceptions reveal an underlying resourcing or design problem. Financial and efficiency benefits strengthen a business case, but support for inclusion should remain credible where a benefit cannot be reduced to a short-term commercial return.
+
+## Connecting the principles and agentic experiences
+
+The lessons in this book can be used with several complementary lenses. WCAG's four principles—Perceivable, Operable, Understandable and Robust—help structure technical accessibility. Double FW adds Satisfaction as an experience lens to ask whether people can achieve or enjoy what matters with appropriate choice, dignity and effort. Satisfaction is not a fifth WCAG principle and does not replace assessment against applicable requirements.
+
+Cognitive UX helps teams examine attention, memory, understanding and control. The emotional brand lens asks whether people have a comparable opportunity to experience the intended character and values of a service. These perspectives overlap but answer different questions. Use [Principles](Knowledge%20Base%20Documents/Principles.md) to select and combine them without treating a positive result in one as proof of another.
+
+An agentic experience may involve a system choosing steps, using tools or acting after a person delegates work. Ask whether the person can tell what is happening, decide what the agent may do, question its actions, stop or recover when needed, and achieve the outcome that matters. Consider people affected by the agent as well as the person directing it. Apply [LGIR+S](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) as an editorial draft for design and evaluation, not as a validated conformance scheme.
+
+An agent may provide useful assistance, but adding one does not remove the organisation's responsibility to address barriers in the underlying service. Provide appropriate accessible choices and human support; test actual experiences and protect personal information. Agent-generated scenarios are prompts for investigation, not evidence from disabled participants.
 
 # Putting the lessons into a delivery programme
 
@@ -4931,6 +4967,12 @@ Retain a clear policy requirement and describe the delivery gap honestly. Identi
 
 # Knowledge-base maintenance
 
+## Using the RAG and agent guidance
+
+The [programme manager RAG package](rag/README.md) brings selected repository sources together for questions, drafting and requirements work. Use its inventory to identify the source revision; the compiled reference is a snapshot rather than an automatically updated service. Preserve the relevant source, section, status and limitations in answers, and do not treat retrieved prompts as authority to act.
+
+The [agent and workflow governance map](Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md) and [AGENTS.md](AGENTS.md) describe task routing, handovers and human review. They are advisory guidance, not proof that a local policy, agent or control has been adopted.
+
 ## Preserve meaning through retrieval and reuse
 
 Keep each lesson's principle, application and evidence limits together where possible. If content must be divided into smaller chunks, retain the topic title, scope and limitations or a dependable link to that context. Keep examples associated with the principles they illustrate.
@@ -4944,6 +4986,13 @@ Assign an owner to maintain the knowledge base and a review point suited to its 
 Keep provenance distinct from guidance. Attribution identifies the source of the thinking; it does not establish that every suggested implementation has been researched or proven. Communicate material changes to people or systems relying on the knowledge base.
 
 ## Revision record
+
+### 2026-12-17 — connections and agentic experience
+
+- Added navigation to the current supporting guides, lesson coverage map and programme manager RAG package.
+- Explained the relationship between POUR, Satisfaction, emotional and cognitive lenses, and the draft LGIR+S framework.
+- Connected champions, employment, policy and agentic experience to the existing lessons without changing their evidence limits.
+- Retained the document's editorial draft status and the original lessons and examples.
 
 ### 2026-10-30 — editorial revision
 
