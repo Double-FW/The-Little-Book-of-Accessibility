@@ -140,6 +140,7 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 ### Foundations and core methodology
 | Document | Primary role |
 | --- | --- |
+| [Principles](Knowledge%20Base%20Documents/Principles.md) | Four complementary lenses for functional, emotional, agentic and cognitive accessibility. |
 | `The_Little_Book_Of_Accessibility_Thinking.md` | Core accessibility thinking across culture, research, design, content, engineering, auditing, and organisational practice. |
 | `A Designed Experience for Everyone.md` | Concise statement of the collection's central inclusive design principle. |
 | `Accessibility Thinking Business Consultant.md` | Strategic consulting method and optional AI persona covering transformation, governance, measurement, and communication. |
