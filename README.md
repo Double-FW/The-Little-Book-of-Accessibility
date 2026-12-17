@@ -147,6 +147,7 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 ### Strategy, governance, and organisational change
 | Document | Primary role |
 | --- | --- |
+| [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) | Embedding inclusive practice through culture, change management and a supported champions network. |
 | `Enterprise Accessibility Proactive Strategy Using POURS.md` | Enterprise strategy built around Perceivable, Operable, Understandable, Robust, and Satisfaction outcomes. |
 | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Five-level maturity model across leadership, data, accessibility, people, technology, and safeguards. |
 | `7S Model Disability & Inclusion Analytics Methodology.md` | McKinsey 7S-based method for aligning disability and inclusion analytics with strategy, culture, and systems. |
