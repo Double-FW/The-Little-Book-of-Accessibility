@@ -363,3 +363,162 @@ By defining what constitutes a designed experience and identifying who is includ
 ## Closing Note  
 
 Inclusive design for practitioners is about applying intentional, empathetic, and systematic thinking across all aspects of design work. By embedding inclusion into values, processes, and outputs, practitioners can create experiences that are not only accessible but also meaningful, efficient, and emotionally resonant.
+
+
+---
+
+## Putting inclusive design thinking into practice
+
+The sections above set out the roles and ideas that make inclusive design possible. The following guidance develops them into a way of making, questioning and evaluating design decisions throughout a product or service.
+
+### Begin with the person’s purpose
+
+Start with what someone is trying to do and why it matters to them. Identify the decision they need to make, the result they expect, the consequences of failure and the conditions in which they may be using the service. Include preparation, the task itself, confirmation, help, recovery and returning later.
+
+A product can satisfy an organisation’s goal while failing the person using it. For example, an application form may collect every field the organisation wants but leave an applicant unsure whether it was submitted. Consider the confirmed application, the effort involved and the person’s ability to check and correct it—not just whether the form appeared to work.
+
+Write the intended outcome in terms a person can recognise: “I can review my information, submit it and know what happens next.” Then explore what people need to perceive, understand, operate and control to reach it.
+
+### Define who is included and whose experience is missing
+
+“Everyone” is a design commitment, not evidence that every circumstance is already understood. Describe the people, tasks, environments and access approaches relevant to the decision, and make gaps visible.
+
+Consider, where relevant:
+
+- People who use screen readers, magnification, braille, captions, voice, switches, keyboards, touch or other tools, including combinations of these.
+- Differences in sensory, cognitive, communication and motor needs; language and familiarity; and whether someone is new to a task or uses it every day.
+- Situations such as fatigue, interruption, stress, shared devices, poor connectivity or limited time.
+- Whether a person is acting alone, choosing support, collaborating with others or using a specialist service in a professional role.
+
+Do not assume that people with the same diagnosis use the same approach or want the same thing. Do not infer a disability from a person’s behaviour or choice of technology. Involve disabled people in defining the questions, exploring options and evaluating decisions, with accessible participation and appropriate recognition or compensation. No individual is expected to represent everyone.
+
+### Notice where a design passes its costs to people
+
+A design can be polished and well intentioned while leaving people to absorb the cost of an overlooked decision. An unfamiliar icon asks someone to guess. An unexplained change asks them to relearn. A route that requires another person’s help can cost privacy and independence. A heavy page can cost time, data and battery.
+
+During a critique, ask:
+
+- What does this choice make easier, and for whom?
+- Who must do extra work, wait longer, disclose more or depend on someone else?
+- What happens when the expected conditions, device or interaction method are unavailable?
+- Is the burden necessary for the person’s task, or is it created by our design?
+- What would the experience communicate to someone who encounters this barrier repeatedly?
+
+These questions help a team investigate the consequences of a design. They are not a way to infer a designer’s motives or assign blame.
+
+## Designing meaning across modes
+
+An inclusive experience needs intentional design in every meaningful mode, not a visual design followed by a technical translation. People should be able to find the purpose, relationships, choices and feedback they need through the modes and technologies they use.
+
+### Preserve meaning, not necessarily identical presentation
+
+A visual presentation might use spatial position, grouping, colour and typography to explain a relationship. A spoken or tactile presentation needs a way to communicate that relationship as well. Simply reading items in sequence may not convey the structure of a map, chart or shared board. An alternative may need a different way to explore, compare and act.
+
+Designers should identify what information is essential, how it relates to other information and what a person needs to do with it. Work with content, design and engineering colleagues to make names, structure, order, states and changes available in the relevant modes. Evaluate the resulting experience with people using those modes.
+
+An alternative is not automatically equivalent because it exists. Check whether it gives people a comparable choice, result, timeliness, privacy and opportunity to participate. Different presentations may be appropriate; a reduced choice or extra cost should remain visible as a difference.
+
+### Give non-visual experiences character
+
+Brand and creative expression can be communicated through language, pacing, voice, sound, sequence and interaction as well as imagery and layout. A person using an audio-first route should receive more than a list of controls if tone, narrative or atmosphere are part of the experience. Equally, excessive description or repeated announcements can obscure what matters.
+
+Decide what the experience is intended to convey, then consider how that meaning can be expressed appropriately in each mode. Test whether the result is understandable and retains the intended character, while allowing people to control or bypass non-essential effects. Functional access remains essential: character does not compensate for a control that cannot be used.
+
+### Design attention, control and feedback
+
+Attention is limited. Give people the information needed for the decision at hand without making them search through repeated or distracting content. Make important changes and errors noticeable in the relevant modes; do not rely on colour, placement or sound alone to communicate a necessary state.
+
+Where relevant, let people pause, stop, skip, dismiss or return. Explain what an action will do before a consequential commitment, confirm what happened afterwards and provide a route to correct mistakes. The aim is not to remove every step: a clear confirmation can be more useful than an apparently simple interaction that leaves someone uncertain.
+
+### Keep complexity that serves the task
+
+Simple-looking design is not always easier to use. Removing a label, explanation or confirmation may make an interface look cleaner while making the person do more interpretation. Conversely, repeating every detail can make an experience harder to navigate.
+
+Distinguish complexity that is intrinsic to the work from complexity introduced by the design. A professional tool may need dense information, precision or specialist language. Support learning, useful explanations and efficient expert work; offer customisation or alternative views where appropriate without removing essential capability. Check the effect of any simplification with the people who need to use it.
+
+## From design principles to observable outcomes
+
+A principle such as dignity or control becomes useful in design work when a team can describe what it would mean for a person in a particular task. The following dimensions are connected, but each asks a different question.
+
+| Dimension | Question for the team | What to look for |
+| --- | --- | --- |
+| Perception and understanding | Can the person find the information, understand its meaning and tell what is happening? | Clear structure, labels, relationships, instructions and feedback across relevant modes. |
+| Operation and orientation | Can the person find, reach and use the necessary functions, understand where they are and return? | Control through relevant inputs, compatible technology and settings, navigation and the ability to pause or resume. |
+| Task and service result | Can the person achieve the intended result accurately, with reasonable effort and an equivalent service? | The complete journey, including confirmation, delays, price, available choices and support. |
+| Recovery and continuity | Can the person prevent or correct an error, preserve work and continue after interruption or change? | Useful error messages, saved progress, recovery routes, stable settings and manageable updates. |
+| Autonomy, privacy and choice | Can the person decide, act and obtain help on their own terms? | Independent use where wanted, chosen support, understandable consent and no unnecessary disclosure. |
+| Dignity and confidence | Is the person respected and able to understand and control the experience? | Respectful language, predictable consequences, meaningful feedback and opportunities to reconsider or stop. |
+| Participation and expression | Can the person contribute, influence and enjoy the experience where these are part of its purpose? | Comparable access to collaboration, authorship, creative expression, story, atmosphere and social interaction. |
+
+Choose the outcomes that matter to the task and record why. Some can be observed through a task; others require people to explain their experience. A successful transaction does not by itself establish dignity, satisfaction or independence. A high satisfaction rating does not cancel an inaccessible route or prove that an applicable requirement has been met.
+
+### Turn an outcome into a design decision
+
+For each material outcome, record:
+
+1. **Person and purpose:** who is doing what, in which situation, and what result matters.
+2. **Design intent:** what the person should be able to understand, choose, do or experience.
+3. **Conditions:** relevant devices, access approaches, settings, channels and constraints.
+4. **Proposed design:** the interaction, content and support that should enable the outcome, including alternatives.
+5. **Evidence plan:** how the team will examine the result, who will participate, and what each method can and cannot show.
+6. **Finding and next action:** what was observed, where the finding applies, what remains uncertain, who owns the next step and when it will be reviewed.
+
+For example, for an online appointment, an outcome might be: “I can choose a suitable time, understand any cost and know the booking is confirmed.” The design must make the available times and terms understandable, enable selection through relevant inputs, confirm the chosen appointment and provide an accessible way to change or cancel it. Research can explore whether people can complete and verify the task, what effort it takes and whether they feel in control. Technical evaluation checks behaviour within its own defined scope. Neither result alone establishes every aspect of the experience.
+
+## Work across the whole design lifecycle
+
+### Discovery and framing
+
+Explore the real task, its consequences and the context around it. Speak with people affected by the service and identify who is missing from the evidence. Map the entire journey, including third-party tools, support, hand-offs and what happens when someone cannot proceed. Separate observations from assumptions. Avoid treating a single persona as proof that a group’s needs are understood.
+
+### Ideas and creative direction
+
+Use constraints as prompts for invention. Develop more than one way to achieve the intended outcome and consider what each makes possible or difficult across modes. Ask whether a new interaction solves a real problem, whether it is discoverable and reversible, and what a person must learn or give up. Include aesthetic and emotional intent in the brief alongside function.
+
+### Content, interaction and information design
+
+Bring content, interaction, visual and technical design together while choices can still change. Place important terms next to the decisions they affect. Make labels, relationships and status understandable in context. Design information for scanning and deeper reading, but avoid hiding essential conditions or overloading an audio or linear route. Give people enough time and support to understand and act.
+
+### Prototyping and evaluation
+
+Prototype enough of the experience to investigate the question, including non-visual behaviour and meaningful states where feasible. A static visual mock-up cannot establish how a dynamic interaction is announced, controlled or recovered from. Combine relevant expert, manual and assistive-technology evaluation with research involving disabled people. Include tasks that go wrong, interruptions and the route back as well as the expected path.
+
+Make participation accessible, explain what is being studied and respect privacy. Record the conditions and limitations of the work. Generated personas and simulated interactions may help identify questions, but they are not evidence of a disabled person’s experience or satisfaction.
+
+### Delivery and continuing care
+
+Carry the design intent into implementation and acceptance criteria. Review loading, empty, error, timeout, saved and completed states, not just the demonstration. Test with the technologies and settings relevant to the service, and describe the configurations actually evaluated.
+
+After release, listen to support requests and feedback, investigate barriers and repeat evaluation when the service changes. Preserve useful settings, work and learned routes where possible; communicate significant changes accessibly and support people through them. An absence of complaints is not proof of success, particularly if people cannot reach the complaints channel.
+
+## Evaluate the experience without hiding differences
+
+Use evidence appropriate to the question. Technical checks can identify some implementation barriers. Expert and assistive-technology evaluation can examine behaviour in specified conditions. Task research can show strategies, errors, support and recovery. Interviews and accessible feedback can help explain confidence, dignity and satisfaction. Operational information can reveal patterns over time, but a change in a number does not by itself explain why it happened.
+
+When reporting:
+
+- State the task, people, access approaches, environment, version and period covered.
+- Describe what happened separately from what the team thinks it means.
+- Retain unsuccessful attempts, different experiences and conflicting evidence; do not let an average conceal a serious barrier.
+- Distinguish independent success from success that required unchosen assistance.
+- Say when evidence is missing, limited or not yet evaluated, and identify the next useful question.
+- Treat possible changes in reach, engagement, loyalty, support costs or revenue as opportunities to investigate, not automatic results of inclusive design.
+
+A standard or technical test is an important part of assurance, but a pass does not establish a complete human experience. Likewise, a positive research finding does not turn a failed applicable requirement into a pass. Resolve the design issue and obtain the appropriate human judgement for formal conclusions and decisions.
+
+## Questions for an inclusive design critique
+
+Use these questions at a point where the team can still change the work:
+
+1. What is the person trying to accomplish, and how will they know it worked?
+2. Whose circumstances and access approaches have shaped the design, and whose are still missing?
+3. Can people perceive the important information, understand relationships and operate the necessary controls?
+4. Is the intended meaning and creative character available across relevant modes?
+5. What effort, waiting, disclosure or dependence does the design create, and is it necessary?
+6. Can someone understand a commitment, change their mind, recover from an error and retain their work?
+7. Is an alternative genuinely comparable in choice, quality, privacy, cost and timeliness?
+8. What happens during interruption, failure, support and future change?
+9. What have people actually experienced, what remains an assumption and what evidence would change the decision?
+10. Who owns the unresolved issue and the next decision?
+
+The purpose of the critique is to make the whole experience more considered. It should lead to a design decision, an evidence-gathering action or a clearly owned question rather than ending with an unchecked list.
