@@ -12,11 +12,11 @@ All functional designs should have audio and visual consistency from both inte
 
 ## Affordances and Signifiers
 
-An affordance is a perceived way in which an element will behave when interacted with. Not all affordances are intentionally designed.
+An affordance is an action a person can perform with an element in a particular context. A signifier is a perceivable cue that helps the person discover that action. The action and the cue are related but distinct.
 
-Signifiers are icons, labels, colours or sounds that define how and where actions are to be performed. A signifier tells us what needs to be done and clarifies affordances.
+Signifiers are icons, labels, colours or sounds that define how and where actions are to be performed. A signifier suggests what can be done; it may need a label, context or feedback to make the result clear.
 
-Affordances and Signifiers enable a designer to take advantage of perceptions and expectations.
+For example, a button affords submitting a form; its visible and accessible label signifies that action, and a confirmation tells the person what happened. Evaluate all three across relevant modes.
 
 The concept of both affordances and Signifiers are closely related to that of a standard, but much less consciously determined. Whereas a standard is a formal agreement to eliminate inconsistencies, affordances and signifiers can also be based on an informal convention that has evolved through time.
 
@@ -62,11 +62,11 @@ Patterns enable people to learn, relate and engage as their comprehension is bu
 
 ## Recognition Rather than Recall
 
-Most users can build up a mental map and understanding of a system to enable them to use it ever more efficiently however some users neither have the short or long-term memory to be able to support this. Make objects, actions, and options obvious and persistent so the user is not dependant on having to remember information from. Help and instruction should be easily identifiable, contextual and easily retrievable, and if user error is persistent a system should be able to detect when a user needs help or advancement.
+Most users can build up a mental map and understanding of a system to enable them to use it ever more efficiently however some users neither have the short or long-term memory to be able to support this. Make objects, actions, and options obvious and persistent so the user is not dependant on having to remember information from. Help and instruction should be easily identifiable, contextual and easily retrievable, Offer contextual help when useful, without diagnosing the person, making assumptions about their needs or advancing without their control.
 
 ## Variable Stimuli and the Pop-Out Effect
 
-All humans detect an occasional novel stimulus more readily than a constant one because our senses fatigue easily with continuous exposure.
+Important changes may need a distinguishable cue, while repeated low-value notifications can become easy to overlook. Investigate attention and interruption in context; novelty is not a universal solution.
 
 Terms and Conditions or warnings are notorious for being overlooked since they quickly become part of the background and simply are not noticed. This filtration process is something that is generally seen as a benefit as it is a sign that people are developing strategies from ongoing interactions however in some instances it is important to avoid excessive use of a single way of presenting information, especially when it comes to user commitment or safety.
 
@@ -78,7 +78,7 @@ As a general rule the sooner and clearer feedback is given, the easier it is to
 
 The total absence of feedback prevents a user from knowing if an action has been successful and if a mistake has been made. It also greatly increases the likelihood that user error will be repeated.
 
-As products and platforms can have multiple background applications running, notifications have become a key part of any user experience. These should always be a mixture of visual, audible, and haptic with the user being able to control the individual level of persistence.
+As products and platforms can have multiple background applications running, notifications have become a key part of any user experience. Provide equivalent perceivable feedback through appropriate supported channels, with user control over channel and persistence where available. Do not force visual, audible and haptic output simultaneously; avoid duplicate announcements and competing speech.
 
 Notifications shouldn’t compete with each other for attention but instead should uniquely identify themselves in each communication mode.
 

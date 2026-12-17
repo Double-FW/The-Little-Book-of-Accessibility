@@ -247,7 +247,7 @@ To identify them:
 - Evaluate the consequences of removal  
 - Prioritise elements that support the widest range of users  
 
-This ensures minimum viable inclusion is maintained.
+Identify the access and dignity outcomes that must be preserved for the affected people and tasks. Do not treat a vague minimum as permission to leave a barrier unresolved or to waive an applicable duty.
 
 ---
 
@@ -263,7 +263,7 @@ Scope reductions should focus on simplifying execution rather than removing incl
 - Phasing delivery of enhancements  
 - Prioritising core inclusive features  
 
-This approach allows projects to adapt without compromising accessibility.
+Evaluate the consequence of each option with relevant people and specialists. If a barrier remains, escalation and documentation do not by themselves make it acceptable or establish compliance.
 
 ---
 
@@ -322,7 +322,7 @@ Describe how to document and recover from reduced inclusion.
 
 ### Explanation  
 
-When inclusion is compromised, decisions should be documented with clear rationale and follow-up actions. Recovery strategies include:
+When inclusion is compromised, record the affected people and tasks, consequences, alternatives, evidence, accountable decision-maker, interim support, action owner and review date. Escalate legal questions and exceptions to an authorised human. Recording a barrier does not resolve it; verify the correction and review recurring decisions for systemic causes. Recovery strategies include:
 - Planning phased improvements  
 - Feeding lessons into future projects  
 - Updating standards and guidelines  
