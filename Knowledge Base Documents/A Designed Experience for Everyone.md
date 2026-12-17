@@ -16,3 +16,8 @@ The second part of this principle mentions “everyone.” It’s important to d
 By defining what we consider a designed experience to be upfront, we set the standard to which we will hold ourselves. And by defining who we believe is part of “everyone,” we identify who we seek to serve.
 
 Taken together, they form an excellent starting point for creating inclusive products.
+
+## About The Author
+Jamie Knight is a British web developer, public speaker, and accessibility specialist widely recognized for his advocacy in digital inclusion and neurodiversity, including his work at the BBC. An autistic self-advocate, he frequently shares practical insights on building accessible technology and inclusive workplaces while accompanied by his well-known plush companion, Lion. Through his writing, talks, and consultancy, he continues to help organizations design more user-friendly experiences for everyone.
+
+This article was originally published on https://a11yquest.com/guides/principles/designed-experience/ June 2023
