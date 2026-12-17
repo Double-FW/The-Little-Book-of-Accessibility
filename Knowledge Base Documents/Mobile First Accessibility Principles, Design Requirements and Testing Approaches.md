@@ -1,4 +1,4 @@
-# Mobile First UX Accessibility Principles, Design Requirements and Testing Approaches
+# Mobile First UX Design Requirements and Testing Approaches
 
 ---
 
