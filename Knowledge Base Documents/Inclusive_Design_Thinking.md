@@ -522,3 +522,46 @@ Use these questions at a point where the team can still change the work:
 10. Who owns the unresolved issue and the next decision?
 
 The purpose of the critique is to make the whole experience more considered. It should lead to a design decision, an evidence-gathering action or a clearly owned question rather than ending with an unchecked list.
+
+
+---
+
+## Practical guidance: content, media, typography and reusable patterns
+
+### Text alternatives and editorial ownership
+
+Identify who understands the content's purpose and who implements and checks it. An editor or content owner can define an editorial image's meaning, a designer can explain an icon's action, and marketing can explain brand imagery; agree actual local ownership with engineering support. Ask whether an image conveys information, duplicates adjacent text, acts as a control or is decorative. Provide the name of a linked logo that identifies its destination. An image used only for decoration may need an empty alternative rather than an unnecessary spoken description.
+
+For a chart or complex graphic, a concise introduction may need an accompanying exploration route or fuller explanation. Describe relationships and purpose, not just a list of objects; verify with people using the intended modes. Use the context-specific patterns and QA routes linked below.
+
+### Caption composition and a shared viewing experience
+
+Plan captions together with framing, graphics and editing. Preserve meaningful speech, speaker identity and important sound; synchronise text with the actual cut. Assess readability, timing and placement on relevant screens and players, including whether captions obscure mouths, faces, action or essential text. Viewers may use captions alongside lip-reading, as their primary source of speech, or only when sound is unclear; these are overlapping patterns, not fixed categories. Review the combined viewing experience and allow appropriate user control.
+
+Use [Closed Caption Subtitles](https://github.com/Double-FW/Closed-Caption-Subtitles) for editorial and technical guidance and [accessible audiovisual production](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management) for production handoffs and delivered versions. Human review remains necessary for meaning and quality.
+
+### Plan for listening and audio description
+
+Before filming, audit visual information and consider whether the main narration or dialogue can naturally communicate the information and experience needed without the picture. Audio-first production and integrated description overlap but are not identical. Do not fill every silence or assume a filmed conversation needs no description. Compare integrated, separate, extended or hybrid description as appropriate; check the finished edit, sound mix, publication route and audience experience. Reducing the amount of separate description is not the goal.
+
+Use [Audio Descriptions](https://github.com/Double-FW/Audio-Descriptions) for access-route decisions and editorial evaluation, alongside [production management](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management).
+
+### Typography as a reading system
+
+Choose and evaluate type in the real task, language, script, device and context. Consider distinguishable letterforms, perceived size, spacing, line length, contrast, rendering, enlargement and user preferences alongside brand character. Compare reading accuracy, comprehension, comfort and preference where relevant. A font marketed as accessible, or a serif/sans-serif label, does not establish suitability for everyone. See [Accessible Typography for UX and Brand Systems](https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems).
+
+### Reusable design systems and complete journeys
+
+Record each pattern's purpose, intended outcome, behaviour and semantics, content responsibilities, supported variations, relevant contexts, implementation, tests, limitations, owner and change history. Make a route for consuming teams to report barriers and contribute evidence. Review the assembled journey and local configuration; a passing component does not prove an accessible service.
+
+Choose the system for the task:
+
+- [Cosmos UX Design](https://github.com/Double-FW/Cosmos-UX-Design): general-purpose web patterns and journeys, with build and verification guidance.
+- [Fair Trade UX Design System](https://github.com/Double-FW/Fair_Trade_UX_design_system): retail and e-commerce patterns and journeys.
+- [Public Service Design System](https://github.com/Double-FW/Public_Service_Design_System_Documentation): public-service websites and applications.
+
+Use [Inclusive Customer Lifecycle](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow) for the whole customer relationship and hand-offs. Use [QA Accessibility Testing](https://github.com/Double-FW/QA_Accessibility_Testing) to plan layered technical and manual evidence; user research and contextual evaluation address additional questions. Use [Deceptive Patterns and Inclusive Experience Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation) to examine acceptance, refusal and recovery without inferring intent or a legal breach from a pattern alone.
+
+### Interpreting a person's evidence
+
+A person's report or a single observed failure can justify investigation or immediate correction, particularly where the barrier is reproducible or consequential. Record what was reported or observed, the task and context, and any interpretation separately. Do not invent a measured result. Evidence that a person encountered a barrier does not establish its population prevalence; comparative or prevalence claims need methods suited to those questions. Preserve negative and conflicting cases, uncertainty and untested contexts.

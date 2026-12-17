@@ -27,46 +27,27 @@ Traditional accessibility frameworks focus on **POUR**:
 - **Understandable**
 - **Robust**
 
-This knowledge base adds a fifth dimension:
+Double FW adds an outcome lens alongside WCAG's four principles:
 
 - **Satisfaction**
 
-If disabled customers or staff are not satisfied, they will disengage, escalate complaints, or go elsewhere. Compliance alone is not success.
+Dissatisfaction can reveal barriers and may affect participation, trust or retention. People may also continue using a service because they have no practical alternative. Investigate rather than assume their response. Compliance alone does not establish a satisfactory experience.
 
 Accessibility maturity requires all five.
 
 ---
 
-# Regulatory Context: The European Accessibility Act (EAA)
+# Regulatory context and applicable duties
 
-The EAA shifts accessibility from guideline-based conformance to **functional user outcomes**.
+Identify the organisation, product or service, jurisdiction, operator role, dates and national implementing law before determining applicable duties. The European Accessibility Act's Annex I includes functional performance criteria covering use without or with limited vision or hearing, without colour perception or vocal input, with limited manipulation, strength, reach or cognition, minimising photosensitive seizure risk, and privacy. Their legal application and use as alternatives to specific technical requirements are conditional; they are not universal requirements for every service or employment situation.
 
-It requires services to be usable by people:
+Use the [official Directive, Annex I](https://eur-lex.europa.eu/eli/dir/2019/882/oj) and current national sources, and refer scope and legal conclusions to a competent human. The criteria are useful prompts for design across overlapping needs, not categories that define people. Consider complete tasks and comparable outcomes, including privacy and individual choice; an available alternative is not automatically equivalent.
 
-- Without vision
-- With limited vision
-- Without perception of colour
-- Without hearing
-- With limited hearing
-- Without vocal capability
-- With limited manipulation or strength
-- With limited reach
-- At risk of photosensitive seizures
-- With limited cognition
+### Questions managers should ask
 
-### Managerial Implication
-
-Accessibility is not about meeting a checklist.
-
-It is about ensuring **at least one complete mode of operation** works for each functional group.
-
-### Questions Managers Should Ask
-
-- Can a user complete our core journeys without vision?
-- Can someone with limited cognition complete onboarding without assistance?
-- Are there tasks that require simultaneous motor precision?
-- Does any feature rely on colour perception?
-- Are there flashing or animated components that could trigger seizures?
+- Who can perceive, understand and complete the relevant journey with their chosen tools and support?
+- Where do methods impose extra effort, delay, disclosure or dependence?
+- Which contexts are untested and who owns the next action?
 
 ---
 
@@ -108,7 +89,7 @@ Perception includes:
 - Structured content
 - Alternatives for non‑text media
 
-The EAA requires information to be available via more than one sensory channel.
+Where relevant law applies, check its actual provisions and conditions. Independently of legal scope, consider how essential meaning reaches people through different sensory routes.
 
 ### Management Questions
 
@@ -176,7 +157,7 @@ The EAA explicitly includes simplified operation for users with limited cognitio
 
 # Robust
 
-Robust systems work across platforms, assistive technologies and future technologies.
+Robust implementation supports compatibility with relevant user agents and assistive technologies; test and state the configurations covered. Future compatibility cannot be guaranteed.
 
 ### Robustness Requires
 
@@ -198,9 +179,9 @@ Policy models show accessibility must be embedded from the start and continuousl
 
 ---
 
-# Satisfaction (The Fifth Overarching Principle)
+# Satisfaction (an additional Double FW outcome lens)
 
-Compliance without satisfaction leads to abandonment.
+A technical pass does not establish a satisfactory experience, and satisfaction does not cancel an unmet applicable requirement.
 
 Satisfaction considers:
 
@@ -226,7 +207,7 @@ Automated tools identify technical gaps, but usability must be validated by user
 - Are complaints recurring?
 - Would disabled staff choose to use our internal tools voluntarily?
 
-If the answer is no, satisfaction is failing.
+Use these questions to identify possible issues; interpret task results and people's accounts in their context. A single answer or proxy is not a universal satisfaction finding.
 
 ---
 
@@ -334,8 +315,7 @@ Accessibility excellence is achieved when:
 - Code is Robust
 - Staff are Happy that the systems do not impede their work.
 
-When all five are met, accessibility is no longer a compliance exercise.
-It becomes good design.
+Apply these lenses together as part of good design and continuing assurance. No single assessment establishes every person's experience or removes applicable obligations.
 
 
 

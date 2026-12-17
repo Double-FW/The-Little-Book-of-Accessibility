@@ -140,6 +140,7 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 ### Foundations and core methodology
 | Document | Primary role |
 | --- | --- |
+| [Little Book lesson coverage map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) | Routes each lesson to related guidance and records outstanding gaps. |
 | [Principles](Knowledge%20Base%20Documents/Principles.md) | Four complementary lenses for functional, emotional, agentic and cognitive accessibility. |
 | `The_Little_Book_Of_Accessibility_Thinking.md` | Core accessibility thinking across culture, research, design, content, engineering, auditing, and organisational practice. |
 | `A Designed Experience for Everyone.md` | Concise statement of the collection's central inclusive design principle. |
@@ -166,13 +167,8 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 ### Product and interaction guidance
 | Document | Primary role |
 | --- | --- |
-| `Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md` | Mobile-first requirements, implementation approaches, test procedures, and outcome-based validation. |
-| `Multimodal_UX_Design.md` | Inclusive interaction across visual, audio, tactile, and multiple input modalities on mobile, web, television, and voice interfaces. |
-
-### Organisation-specific reference
-| Document | Primary role |
-| --- | --- |
-| `Accessible Thinking Knowledge Base.md` | Public-facing profile of Accessible Thinking, including its purpose, services, research, people, brand, and privacy position. Retrieve only when the organisation-specific context is needed. |
+| `Mobile First Accessibility UX Design Requirements and Testing Approaches.md` | Mobile-first requirements, implementation approaches, test procedures, and outcome-based validation. |
+| `Multimodal_Digital_Product_and_Service_Design_Guidance.md` | Inclusive interaction across visual, audio, tactile, and multiple input modalities on mobile, web, television, and voice interfaces. |
 
 ## Retrieval and routing guidance
 
@@ -185,11 +181,10 @@ Do not retrieve the entire collection for every task. Start with one foundationa
 | Inclusive design strategy | `Design_Strategy.md` | Inclusive Design Thinking and Design Management |
 | Project planning and delivery | `Inclusive_Design_Management.md` | Task-specific product guidance |
 | Cognitive accessibility | `Cognitive Design Principles.md` | Mobile or Multimodal UX guidance |
-| Mobile design or testing | `Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md` | Multimodal UX guidance |
+| Mobile design or testing | `Mobile First Accessibility UX Design Requirements and Testing Approaches.md` | Multimodal UX guidance |
 | AI governance and disability inclusion | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Business Consultant, ESG, and 7S guidance |
 | Workforce or HR | `Business Case for Accessibility and Inclusion.md` | Business Consultant guidance where relevant |
 | Champions network | `Accessibility Thinking Business Consultant.md` | Business Case and maturity material |
-| Accessible Thinking organisation query | `Accessible Thinking Knowledge Base.md` | Other documents only when the task also concerns methodology |
 
 ## Reasoning and response rules
 

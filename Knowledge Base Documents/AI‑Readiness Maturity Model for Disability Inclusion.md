@@ -73,7 +73,7 @@ Each dimension is assessed across **five maturity levels**.
 
 *   Clear governance for AI with disability inclusion embedded.
 *   Accessibility is part of product, HR, and service design processes.
-*   Disability data is collected ethically, transparently, and with consent.
+*   Any necessary disability-related data is handled ethically and transparently, with an appropriate lawful basis, safeguards and meaningful choice where applicable.
 *   AI systems undergo regular bias and accessibility audits.
 *   Disabled people are involved in testing and feedback loops.
 *   Teams have practical skills in inclusive design and responsible AI.
@@ -98,8 +98,8 @@ Each dimension is assessed across **five maturity levels**.
 
 *   AI governance includes disabled people in decision‑making roles.
 *   Accessibility is embedded into every stage of the AI lifecycle.
-*   Data pipelines are transparent, ethical, and representative.
-*   AI systems proactively detect and mitigate bias.
+*   Data pipelines are documented, governed and evaluated for coverage gaps and limitations.
+*   Teams investigate possible bias with appropriate methods and accountable human review; automated detection alone cannot establish fairness.
 *   Teams use AI to enhance accessibility (e.g., alt text, captioning, AT compatibility).
 *   Procurement requires demonstrable accessibility and fairness from vendors.
 
@@ -111,7 +111,7 @@ Each dimension is assessed across **five maturity levels**.
 ### What organisations must do next:
 
 *   Move from “inclusive AI” to “AI that actively advances inclusion”.
-*   Build predictive models that identify barriers before they occur.
+*   Use appropriate evidence to anticipate and prevent barriers; predictive modelling is optional and requires a justified purpose and safeguards.
 *   Share best practice externally to influence industry standards.
 
 # TRANSFORMATIVE
@@ -123,7 +123,7 @@ Each dimension is assessed across **five maturity levels**.
 *   Disabled people co‑lead AI strategy, governance, and innovation.
 *   AI systems are designed to enhance autonomy, access, and participation.
 *   Accessibility is treated as a driver of innovation, not a constraint.
-*   AI is used to personalise support, remove barriers, and predict needs.
+*   People can choose appropriate support and preferences; AI may help remove barriers where justified, evaluated and governed. Do not infer disability or needs.
 *   The organisation contributes to global standards for ethical, inclusive AI.
 *   Continuous improvement is built into every AI system.
 
@@ -145,10 +145,10 @@ Below is a quick view of how each dimension evolves across the five levels.
 | Dimension | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 | --- | --- | --- | --- | --- | --- |
 | Leadership & Governance | No AI strategy | Basic policies | Disability aware governance | Fully integrated governance | Disabled people co‑lead AI strategy |
-| Data & Representation | Minimal data | Improving data | Ethical, consent‑based data | Representative datasets | Community‑validated datasets |
+| Data & Representation | Data practice not established | Purpose and safeguards considered | Necessary data governed with appropriate lawful basis | Coverage and limitations assessed | Decisions and evidence reviewed with affected communities |
 | Accessibility & Inclusive Design | Reactive | Partial standards | Embedded in workflows | Fully integrated | AI enhances accessibility |
 | People, Skills & Culture | Low literacy | Basic training | Skilled teams | Organisation‑wide capability | Culture of inclusive AI innovation |
-| Technology & Infrastructure | Ad‑hoc tools | Early controls | Audited systems | Proactive bias detection | Predictive, inclusive AI |
+| Technology & Infrastructure | Ad‑hoc tools | Early controls | Evaluated systems | Monitored and reviewed safeguards | User-directed support and continuously evaluated systems |
 | Ethics, Safeguards & Risk | No safeguards | Basic safeguards | Regular audits | Continuous monitoring | Industry‑leading ethical practice |
 
 
@@ -190,7 +190,7 @@ Use the [Data Ethics and Disability guidance](https://github.com/Double-FW/Data_
 
 Do not infer disability, diagnosis or preferences from behaviour or technology use. An absence of disability data does not automatically show low maturity; assess whether necessary questions can be answered without collection. Aggregate results when appropriate, while recognising that small groups can still be identifiable. Do not put identifiable participant information in public repositories or unapproved AI services.
 
-Qualify the earlier references to representative datasets, prediction and proactive detection: no dataset represents every person or context; automated bias detection cannot establish fairness; and predicting someone's needs or disability is not a necessary maturity goal. Offer user-directed preferences and support, assess whether AI is appropriate, and provide human oversight, challenge, correction and recovery. Do not present synthetic participants as real research.
+Interpret data coverage, prediction and proactive detection carefully: no dataset represents every person or context; automated bias detection cannot establish fairness; and predicting someone's needs or disability is not a necessary maturity goal. Offer user-directed preferences and support, assess whether AI is appropriate, and provide human oversight, challenge, correction and recovery. Do not present synthetic participants as real research.
 
 ## Identify potentially applicable regulatory frameworks
 
