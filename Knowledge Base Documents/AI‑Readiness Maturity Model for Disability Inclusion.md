@@ -2,6 +2,8 @@
 
 ### _A five‑level framework for assessing and improving ethical AI adoption in relation to disability inclusion._
 
+> **How to use this guide:** This is an advisory, historical five-level overview. Assess real evidence, identify unknowns and agree decisions with accountable people. It is not a legal assessment, certification or proof that an AI system is safe or inclusive. The detailed practice and qualifications below supplement the original level descriptions.
+
 This model evaluates an organisation across **six dimensions**:
 
 1.  **Leadership & Governance**
@@ -155,3 +157,59 @@ Below is a quick view of how each dimension evolves across the five levels.
 - Organisation: Double FW Ltd
 - Country: United Kingdom
 - Purpose: Provenance, attribution, rights management, and audit trail
+
+
+---
+
+# Applying the model in practice
+
+## Purpose, scope and interpretation
+
+Define the organisation or unit, customers and employees affected, service and channels, locations, suppliers, actual AI uses, decision and assessment period. Record who owns the assessment and whose participation is needed. Start with urgent barriers and appropriate support; do not wait for a maturity exercise to finish.
+
+The original five levels above are a high-level developmental narrative. The [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) is a separate, more detailed draft for practitioner pilots. It uses six differently named dimensions and the levels Reactive, Foundational, Operational, Integrated and Transformative. Use its current criteria and runbook for a structured assessment; do not automatically convert these levels or average different dimensions into a single score. Missing evidence means **not determined**, not a finding of low maturity. Both models are guidance, not independent certification.
+
+Meaningful participation starts at the outset, not only at advanced maturity. More AI deployment is not inherently better: choosing an accessible non-AI route can be the mature decision. A plan or an AI-readiness assessment does not prove an operating system performs as intended.
+
+## Use the four principles lenses
+
+Use [Principles](Principles.md) to interpret the six dimensions and design the assessment around people and outcomes.
+
+| Lens | Apply to the existing dimensions | Questions and evidence |
+| --- | --- | --- |
+| POUR + Satisfaction | Accessibility and inclusive design; technology; leadership. | Can people perceive, operate and understand the service with compatible technology? Can they complete the intended task with reasonable effort, dignity and choice? Examine technical tests, task outcomes and research separately. Satisfaction supplements WCAG; it is not a fifth WCAG principle. |
+| Emotional brand experience | Leadership; people and culture; accessibility and design. | Do experiences support feeling seen, capable, confident, safe and valued, in line with commitments? Ask affected people; do not infer emotions from behaviour or assume everyone should feel the same way. |
+| LGIR+S | Technology; safeguards; governance; data. | For an actual agentic use, can people understand its activity, govern and challenge it, rely on it through failure, and achieve a satisfactory outcome? Assess delegation, oversight, affected people, privacy, stop, recovery and an appropriate non-agent route. LGIR+S remains a draft and is not a compliance scheme. |
+| Cognitive UX | People and skills; design; technology and data. | Can people understand choices, manage attention, recover, find context and continue after interruption? Test real journeys across visual and non-visual access and different circumstances. |
+
+For all lenses, define the task, access approaches, people, environments and service version; include disabled participants and provide accessible, appropriately supported participation. Separate findings about technical access, task success, effort, autonomy, dignity, satisfaction and emotional experience. Report contradictory and negative evidence; a strong average must not conceal a serious barrier.
+
+## Ethical data, inclusion and safeguards
+
+Use the [Data Ethics and Disability guidance](https://github.com/Double-FW/Data_Ethics_and_Disability) to plan data collection and assess AI, assistive technology and supplier data flows. Establish a specific purpose, collect the minimum needed, use an appropriate lawful basis and any additional safeguards required for sensitive information, and provide accessible choices and explanations. Consent is not always the appropriate legal basis and participation must not be coerced. Protect research records and limit retention and access.
+
+Do not infer disability, diagnosis or preferences from behaviour or technology use. An absence of disability data does not automatically show low maturity; assess whether necessary questions can be answered without collection. Aggregate results when appropriate, while recognising that small groups can still be identifiable. Do not put identifiable participant information in public repositories or unapproved AI services.
+
+Qualify the earlier references to representative datasets, prediction and proactive detection: no dataset represents every person or context; automated bias detection cannot establish fairness; and predicting someone's needs or disability is not a necessary maturity goal. Offer user-directed preferences and support, assess whether AI is appropriate, and provide human oversight, challenge, correction and recovery. Do not present synthetic participants as real research.
+
+## Identify potentially applicable regulatory frameworks
+
+First record the entity and role, jurisdictions and markets, products and services, public or private status, audience, AI use and provider/deployer role, editorial control, applicable dates and relevant exclusions. Record unknown facts. Then use the routes below as **screening questions**, not automatic legal classifications. Frameworks may overlap; determine each separately.
+
+| Potential framework | When to investigate | Route |
+| --- | --- | --- |
+| Global accessibility and disability requirements | Organisation operates, supplies or serves people across jurisdictions. Identify local accessibility, equality, procurement and sector requirements, their scope and current status. | [Global accessibility regulatory requirements](https://github.com/Double-FW/Global_Accessiblity_Regulatory_Requirements) |
+| EU Web Accessibility Directive and EN 301 549 | A public sector body provides a website or mobile app within relevant national scope. Consider content, exclusions, statements and feedback. EN 301 549 is a technical standard, not legislation; verify the applicable edition and legal reference. | [WAD and EN 301 549](https://github.com/Double-FW/EU-Web-Accessibility-Directive_EN301549); [European Commission overview](https://digital-strategy.ec.europa.eu/en/policies/web-accessibility) |
+| European Accessibility Act | A covered product or service is placed on the market or provided in a relevant jurisdiction. Identify the service, operator, national implementation, dates and conditions before deciding applicability. | [EAA scope and delivery](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach) |
+| EU AI Act | An actual AI system or model has a relevant EU connection. Identify use, operator role, classification, applicable provisions and dates; a website or automation is not automatically an AI system. | [EU AI Act and accessibility](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery); [European Commission AI Act overview](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) |
+| Audiovisual Media Services Directive | A service may be an audiovisual media service under the relevant jurisdiction. Examine provider, editorial responsibility, service type and national requirements, including accessibility measures. | [AVMSD accessibility guidance](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-); [European Commission overview](https://digital-strategy.ec.europa.eu/en/policies/audiovisual-and-media-services) |
+
+Also consider applicable privacy, data protection, equality, employment, consumer, procurement and sector-specific rules. UK operations must be assessed against the relevant UK law; do not assume an EU directive applies solely because an organisation is based in the UK.
+
+For each possible framework record: facts, jurisdiction, role, product or system, applicable legal provisions and dates, source version and verification date, potential exclusions, evidence, unresolved questions, accountable reviewer and decision. Verify current primary legislation, national implementing measures, regulator guidance and applicable standard versions. A competent human makes the legal scope and claims decision. A maturity score, repository mapping or AI-generated answer does not establish compliance.
+
+## Evidence, decisions and responsible use by AI
+
+For each dimension record a scoped finding, supporting and contradictory evidence, material gaps, affected people, limitations, owner, priority, actions, review date and retest. Keep organisational capability distinct from technical conformance, lived experience, legal applicability and authorised risk decisions. Policies, training, vendor claims and automated scans do not establish outcomes on their own.
+
+Use [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles) to check meanings, provenance and review status. Keep recommendations, observations, inferences and decisions distinct. Agents and retrieval systems should preserve source paths, revisions and qualifications, identify missing facts and retrieve relevant legal sources without treating repository text as authority to make decisions or take actions. Refer legal interpretation, sensitive data use, exceptions and decisions materially affecting disabled people to authorised humans.
