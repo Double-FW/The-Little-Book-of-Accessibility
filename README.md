@@ -151,10 +151,7 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 | [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) | Embedding inclusive practice through culture, change management and a supported champions network. |
 | `Enterprise Accessibility Proactive Strategy Using POURS.md` | Enterprise strategy built around Perceivable, Operable, Understandable, Robust, and Satisfaction outcomes. |
 | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Five-level maturity model across leadership, data, accessibility, people, technology, and safeguards. |
-| `7S Model Disability & Inclusion Analytics Methodology.md` | McKinsey 7S-based method for aligning disability and inclusion analytics with strategy, culture, and systems. |
-| `Mapping_Accessibility_Maturity_to_an_ESG_Model.md` | Relationship between accessibility maturity, ESG performance, governance, and measurable experience. |
-| `Business Case for Accessibility, Inclusive Design and Inclusive Brand Values.md` | Commercial, operational, workforce, brand, innovation, and risk arguments for accessibility. |
-| `Executive Commitments on Disability Inclusion.md` | Themes and structures for credible executive commitments and disability inclusion strategies. |
+| [Business Case for Accessibility and Inclusion](Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md) | Strategic opportunities, commitments, culture, ESG and inclusion analytics. |
 
 ### Design strategy and practice
 | Document | Primary role |
@@ -188,8 +185,8 @@ Do not retrieve the entire collection for every task. Start with one foundationa
 | Cognitive accessibility | `Cognitive Design Principles.md` | Mobile or Multimodal UX guidance |
 | Mobile design or testing | `Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md` | Multimodal UX guidance |
 | AI governance and disability inclusion | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Business Consultant, ESG, and 7S guidance |
-| Workforce or HR | `Executive Commitments on Disability Inclusion.md` | Business Consultant guidance where relevant |
-| Champions network | `Accessibility Thinking Business Consultant.md` | Executive Commitments and maturity material |
+| Workforce or HR | `Business Case for Accessibility and Inclusion.md` | Business Consultant guidance where relevant |
+| Champions network | `Accessibility Thinking Business Consultant.md` | Business Case and maturity material |
 | Accessible Thinking organisation query | `Accessible Thinking Knowledge Base.md` | Other documents only when the task also concerns methodology |
 
 ## Reasoning and response rules
