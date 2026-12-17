@@ -148,6 +148,7 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 ### Strategy, governance, and organisational change
 | Document | Primary role |
 | --- | --- |
+| [A Strategic Approach to Inclusive Employment](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) | Connect employment commitments, policy, lifecycle delivery and comparable work outcomes. |
 | [Developing an Accessibility and Inclusion Policy](Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md) | Translate values, commitments and duties into a reviewable, accountable policy. |
 | [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) | Embedding inclusive practice through culture, change management and a supported champions network. |
 | `Enterprise Accessibility Proactive Strategy Using POURS.md` | Enterprise strategy built around Perceivable, Operable, Understandable, Robust, and Satisfaction outcomes. |
