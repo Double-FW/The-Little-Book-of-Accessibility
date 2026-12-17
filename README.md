@@ -76,6 +76,10 @@ An AI system using this repository must not:
 
 When exact wording, thresholds, or current obligations matter, consult and cite the current primary source—for example, applicable legislation, regulatory guidance, WCAG, or another relevant standard or authority.
 
+## Programme manager RAG package
+
+Use the [programme manager RAG package](rag/README.md) to upload a compiled reference, select practical prompts or build retrieval from the selected source snapshot. Check its source revision and evidence boundaries.
+
 ## Using this repository to develop AI Skills and agentic processes
 
 Treat this repository as a knowledge and governance layer, not as a complete agent, executable workflow, legal source, or substitute for current standards, organisational policy, accessibility requirements, or runtime instruction.
