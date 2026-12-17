@@ -332,7 +332,7 @@ Accessibility excellence is achieved when:
 - Interfaces are Operable
 - Content is Understandable
 - Code is Robust
-- Customers are Satisfied
+- Staff are Happy that the systems do not impede their work.
 
 When all five are met, accessibility is no longer a compliance exercise.
 It becomes good design.
