@@ -62,8 +62,8 @@ The former consultant profile and earlier business case, 7S, ESG and executive-c
 
 - [AGENTS.md](AGENTS.md) provides repository-wide interpretation and authority boundaries. It is guidance, not approved organisational policy.
 - [README.md](README.md) provides orientation; inspect the actual tree when its catalogue or formatting is stale.
-- [Skill-Instruction.md](Skill-Instruction.md) contains agent-oriented source material. Treat it as knowledge to interpret within the real runtime instructions and permissions.
-- [Export configuration](huggingface/export-config.json) defines an explicit allowlist. Presence in the repository does not imply presence in a dataset. It still lists a removed consultant file at the reviewed revision; check the exporter and next publication before making a dataset completeness claim.
+- [The_Little_Book_of_Accessibility_Skill-Instruction.md](The_Little_Book_of_Accessibility_Skill-Instruction.md) contains agent-oriented source material. Treat it as knowledge to interpret within the real runtime instructions and permissions.
+- [Export configuration](huggingface/export-config.json) defines an explicit allowlist. Presence in the repository does not imply presence in a dataset. The removed consultant file is no longer allowlisted. Check the actual exporter run and published revision before making a dataset completeness claim.
 
 ## 4. Agent functions and accountable handovers
 
@@ -144,7 +144,7 @@ A receiving assistant should preserve unresolved issues until supported evidence
 | Issue | Required interpretation |
 | --- | --- |
 | Consolidated and renamed sources | Use current paths in section 3; do not rely on earlier source IDs or historical documents as current guidance without checking their status. |
-| Missing optional export source | The reviewed allowlist still names a removed consultant file. Treat export completeness as unverified until the configuration and actual run are checked; do not invent the file or its content. |
+| Export and repository source coverage | The removed consultant file is not in the current allowlist; the extensionless essay is not exported. Check actual publication and any omitted sources before claiming dataset completeness. |
 | Formal requirements and source language | The Mobile First guide and some other guidance use normative-style wording. Check the applicable standard, version and context rather than presenting every recommendation as law. |
 | Automated and manual testing | Choose methods by what they can establish. Some requirements or experience questions do not have a meaningful automated test. Do not invent one or imply an automated pass is a complete assessment. Check the current QA source when adopting its processes. |
 | Draft maturity and agentic material | Keep model identity, status, evidence and scoring separate. Do not turn readiness, prediction or agent output into proof of fairness, authorisation or inclusive performance. |

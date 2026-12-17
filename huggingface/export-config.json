@@ -6,7 +6,6 @@
     "AGENTS.md",
     "Knowledge Base Documents/A Designed Experience for Everyone.md",
     "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
-    "Knowledge Base Documents/Accessibility Thinking Business Consultant.md",
     "Knowledge Base Documents/Cognitive Design Principles.md",
     "Knowledge Base Documents/Culture Eats Compliance for Breakfast.md",
     "Knowledge Base Documents/Design_Strategy.md",
@@ -17,7 +16,7 @@
     "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
     "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
     "README.md",
-    "Skill-Instruction.md",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md",
     "The_Little_Book_Of_Accessibility_Thinking.md",
     "Knowledge Base Documents/Principles.md",
     "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
@@ -31,7 +30,7 @@
     "LICENSE",
     "The_Little_Book_Of_Accessibility_Thinking.md",
     "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
-    "Skill-Instruction.md"
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md"
   ],
   "approved_license_sha256": "7ef02bc0b6ba376de57be5f27784eef23df6a74068a4a2a172f95ba2c605b7af",
   "default_excluded_paths": [],

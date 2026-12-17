@@ -147,8 +147,8 @@ class LittleBookSyncTests(unittest.TestCase):
         for path in cfg['organisation_specific_paths']:
             self.assertIn(path,docs);self.assertNotIn(path,default_paths)
             self.assertEqual(docs[path]['content_category'],'organisation_specific_reference')
-        skill=docs['Skill-Instruction.md']
-        self.assertEqual(skill['approval_status'],str(exporter.metadata(self.git('show','HEAD:Skill-Instruction.md').decode()).get('review',{}).get('approval_status','not_declared')))
+        skill=docs['The_Little_Book_of_Accessibility_Skill-Instruction.md']
+        self.assertEqual(skill['approval_status'],str(exporter.metadata(self.git('show','HEAD:The_Little_Book_of_Accessibility_Skill-Instruction.md').decode()).get('review',{}).get('approval_status','not_declared')))
         book=docs['The_Little_Book_Of_Accessibility_Thinking.md']
         self.assertEqual(book['source_status'],str(exporter.metadata(self.git('show','HEAD:The_Little_Book_Of_Accessibility_Thinking.md').decode()).get('revision_status','not_declared')))
 
@@ -165,8 +165,8 @@ class LittleBookSyncTests(unittest.TestCase):
         self.assertEqual(doc['text'].encode(), self.git('show','HEAD:README.md'))
         pieces=[x for x in self.rows('knowledge_chunks.jsonl') if x['source_path']=='README.md']
         self.assertEqual(''.join(x['text'] for x in pieces),doc['text'])
-        original=exporter.metadata(self.git('show','HEAD:Skill-Instruction.md').decode())
-        skill=next(x for x in self.rows('documents.jsonl') if x['source_path']=='Skill-Instruction.md')
+        original=exporter.metadata(self.git('show','HEAD:The_Little_Book_of_Accessibility_Skill-Instruction.md').decode())
+        skill=next(x for x in self.rows('documents.jsonl') if x['source_path']=='The_Little_Book_of_Accessibility_Skill-Instruction.md')
         self.assertEqual(json.loads(skill['metadata_json'])['review'], original['review'])
 
 if __name__ == '__main__': unittest.main()

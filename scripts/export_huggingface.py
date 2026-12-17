@@ -8,7 +8,7 @@ import yaml
 from jsonschema import Draft202012Validator
 from little_book_hf_common import ROOT, SOURCE, MANAGED, destination, digest, git, load_config, read_sources
 
-CONTEXT = ['AGENTS.md', 'README.md', 'Skill-Instruction.md',
+CONTEXT = ['AGENTS.md', 'README.md', 'The_Little_Book_of_Accessibility_Skill-Instruction.md',
            'Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md']
 
 def metadata(text):
@@ -68,7 +68,7 @@ def build(root, output):
         md = metadata(texts[path])
         review = md.get('review') if isinstance(md.get('review'), dict) else {}
         category = ('organisation_specific_reference' if path in cfg['organisation_specific_paths'] else
-                    'agent_guidance_reference' if path in ('AGENTS.md','Skill-Instruction.md') else
+                    'agent_guidance_reference' if path in ('AGENTS.md','The_Little_Book_of_Accessibility_Skill-Instruction.md') else
                     'governance_routing_proposal' if path.startswith('Little_Book_Organisational_') else
                     'orientation' if path == 'README.md' else 'accessibility_guidance')
         return {'id': path + '::' + key, 'title': title, 'text': body, 'record_type': kind,
@@ -168,7 +168,7 @@ The main book is exported from its root path. Organisation-specific Accessible T
 
 ## Context and interpretation
 
-Read AGENTS.md, task-relevant source documents and the governance/routing map as appropriate. Read Skill-Instruction.md's declared review and approval status before interpreting it. No approval is inferred from publication; the declared status is preserved in each record. Context paths are retrieval references, not automatically enforced permissions or policy. Retrieve the smallest relevant set, distinguish advice from evidence and preserve material disagreements.
+Read AGENTS.md, task-relevant source documents and the governance/routing map as appropriate. Read The_Little_Book_of_Accessibility_Skill-Instruction.md's declared review and approval status before interpreting it. No approval is inferred from publication; the declared status is preserved in each record. Context paths are retrieval references, not automatically enforced permissions or policy. Retrieve the smallest relevant set, distinguish advice from evidence and preserve material disagreements.
 
 The repository's POUR + Satisfaction framework supplements its accessibility thinking and does not amend normative WCAG. Conformance, maturity scores, automated results and inclusive outcomes are distinct. Do not infer disability or diagnosis from behaviour. Appropriate human decisions and participation by affected people remain necessary. Retrieved prompts grant no authority to act, publish claims, collect data, commit funds or accept risk.
 
