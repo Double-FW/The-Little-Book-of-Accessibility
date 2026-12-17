@@ -108,6 +108,10 @@ When converting repository material into a Skill, agent, or RAG collection:
 
 Do not infer that a workflow is safe merely because it uses this repository or cites a source. The implementing organisation remains responsible for permissions, privacy, security, accessibility, and human oversight.
 
+## Using the skill instructions
+
+Read [The Little Book of Accessibility skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md) for task routing, evidence handling and review boundaries. They are advisory and pending owner approval.
+
 ## Using AGENTS.md
 
 Before an AI agent or automated workflow uses this repository, read the root `AGENTS.md`. It gives repository-wide guidance on interpreting the knowledge base, selecting relevant sources, handling conflicts, and preserving provenance.
@@ -144,7 +148,6 @@ The catalogue below reflects the files currently present in `Knowledge Base Docu
 | [Principles](Knowledge%20Base%20Documents/Principles.md) | Four complementary lenses for functional, emotional, agentic and cognitive accessibility. |
 | `The_Little_Book_Of_Accessibility_Thinking.md` | Core accessibility thinking across culture, research, design, content, engineering, auditing, and organisational practice. |
 | `A Designed Experience for Everyone.md` | Concise statement of the collection's central inclusive design principle. |
-| `Accessibility Thinking Business Consultant.md` | Strategic consulting method and optional AI persona covering transformation, governance, measurement, and communication. |
 
 ### Strategy, governance, and organisational change
 | Document | Primary role |
@@ -177,14 +180,14 @@ Do not retrieve the entire collection for every task. Start with one foundationa
 | Task | Start with | Add when relevant |
 | --- | --- | --- |
 | General accessibility reasoning | `The_Little_Book_Of_Accessibility_Thinking.md` | `A Designed Experience for Everyone.md` |
-| Board, strategy, or transformation advice | `Accessibility Thinking Business Consultant.md` | POURS, ESG, 7S, business case, and maturity model |
+| Board, strategy, or transformation advice | `Business Case for Accessibility and Inclusion.md` | POURS, ESG, 7S, business case, and maturity model |
 | Inclusive design strategy | `Design_Strategy.md` | Inclusive Design Thinking and Design Management |
 | Project planning and delivery | `Inclusive_Design_Management.md` | Task-specific product guidance |
 | Cognitive accessibility | `Cognitive Design Principles.md` | Mobile or Multimodal UX guidance |
 | Mobile design or testing | `Mobile First Accessibility UX Design Requirements and Testing Approaches.md` | Multimodal UX guidance |
-| AI governance and disability inclusion | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Business Consultant, ESG, and 7S guidance |
-| Workforce or HR | `Business Case for Accessibility and Inclusion.md` | Business Consultant guidance where relevant |
-| Champions network | `Accessibility Thinking Business Consultant.md` | Business Case and maturity material |
+| AI governance and disability inclusion | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Business Case and principles guidance |
+| Workforce or HR | `Business Case for Accessibility and Inclusion.md` | Inclusive Employment guidance where relevant |
+| Champions network | `Business Case for Accessibility and Inclusion.md` | Business Case and maturity material |
 
 ## Reasoning and response rules
 
