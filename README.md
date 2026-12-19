@@ -90,6 +90,8 @@ When exact wording, thresholds, or current obligations matter, consult and cite 
 
 Use the [RAG Server documentation](RAG%20Server%20Documentation/README.md) to upload the [compiled reference](RAG%20Server%20Documentation/RAG_Reference.md), select [practical prompts](RAG%20Server%20Documentation/Programme_Manager_Prompts.md) or build retrieval from individual sources. The reference is a snapshot; check its [source inventory](RAG%20Server%20Documentation/Source_Inventory.json) and revision. The [Hugging Face export](huggingface/SETUP.md) uses a separate allowlist, so its coverage and publication state may differ. Neither package is itself a hosted agent or MCP server.
 
+For cloud/server ingestion, use the [generated chunks](RAG%20Server%20Documentation/chunks.jsonl) and [manifest](RAG%20Server%20Documentation/chunk_manifest.json), not a second copy of the compiled reference. See the [ingestion specification](RAG%20Server%20Documentation/RAG_Ingestion_Specification.md), [deployment guide](RAG%20Server%20Documentation/RAG_Deployment_Guide.md) and [evaluation framework](RAG%20Server%20Documentation/RAG_Evaluation_Framework.md). These support implementation and testing; they do not certify an actual deployment.
+
 ## Using this repository to develop AI Skills and agentic processes
 
 Treat this repository as a knowledge and governance layer, not as a complete agent, executable workflow, legal source, or substitute for current standards, organisational policy, accessibility requirements, or runtime instruction.

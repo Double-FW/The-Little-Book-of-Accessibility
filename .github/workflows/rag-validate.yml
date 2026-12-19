@@ -1,0 +1,39 @@
+name: Validate Little Book RAG
+
+on:
+  pull_request:
+    paths:
+      - 'AGENTS.md'
+      - 'README.md'
+      - 'LICENSE'
+      - 'Knowledge Base Documents/**'
+      - 'The_Little_Book_Of_Accessibility_Thinking.md'
+      - 'The_Little_Book_of_Accessibility_Skill-Instruction.md'
+      - 'Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md'
+      - 'RAG Server Documentation/**'
+      - '.github/workflows/rag-*.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source freshness, generated files and retrieval
+        working-directory: RAG Server Documentation
+        run: |
+          python -m pip install -r requirements.txt
+          python build_reference.py --freshness
+          python build_reference.py --check
+          python chunk_sources.py --check
+          python eval_retrieval.py --validate --run --minimum-chunk-hit-five 21
+          python eval_retrieval.py --questions eval_holdback.json --validate --run
+          python -m unittest discover -s tests

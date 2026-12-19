@@ -58,11 +58,33 @@ def build(revision):
     return {"RAG_Reference.md": header + "".join(sections),
             "Source_Inventory.json": json.dumps(inventory, ensure_ascii=False, indent=2) + "\n"}
 
+def freshness(revision):
+    """Check the current allowlist and licence, independent of unrelated commits."""
+    inventory = json.loads((OUT / "Source_Inventory.json").read_text(encoding="utf-8"))
+    old = inventory["source_revision"]
+    expected = {s["path"]: s["git_blob"] for s in inventory["sources"]}
+    if list(expected) != PATHS:
+        return False
+    for path in PATHS:
+        if git("rev-parse", revision + ":" + path).decode().strip() != expected[path]:
+            return False
+    return git("rev-parse", revision + ":LICENSE") == git("rev-parse", old + ":LICENSE")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--revision", help="Committed Git revision to export; defaults to HEAD")
     parser.add_argument("--check", action="store_true", help="Compare against recorded source revision")
+    parser.add_argument("--freshness", action="store_true", help="Compare the recorded source set and licence with --revision (default HEAD); exit 2 for stale")
     args = parser.parse_args()
+    if args.freshness:
+        if args.check:
+            parser.error("choose --freshness or --check")
+        if not freshness(args.revision or "HEAD"):
+            print("Source snapshot is stale; regenerate from the intended committed revision.")
+            raise SystemExit(2)
+        print("Snapshot source paths, blobs and licence are current.")
+        return
     if args.check and args.revision:
         parser.error("--check uses the revision recorded in Source_Inventory.json")
     revision = json.loads((OUT / "Source_Inventory.json").read_text(encoding="utf-8"))["source_revision"] if args.check else (args.revision or "HEAD")
