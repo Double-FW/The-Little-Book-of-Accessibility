@@ -19,25 +19,51 @@ If your tool cannot accept the full reference, supply the relevant individual so
 | [RAG_Reference.md](RAG_Reference.md) | A combined source snapshot with source paths and Git blob IDs. |
 | [Source_Inventory.json](Source_Inventory.json) | Exact paths, source commit and blob IDs. |
 | [Programme_Manager_Prompts.md](Programme_Manager_Prompts.md) | A reusable instruction and task-specific prompts. |
-| [build_reference.py](build_reference.py) | Rebuild or check against a committed Git revision. |
+| [build_reference.py](build_reference.py) | Rebuild, check and verify source freshness. |
+| [chunk_sources.py](chunk_sources.py) | Generate chunks, manifest and routing from pinned sources. |
+| [chunks.jsonl](chunks.jsonl) | One retrieval record per chunk; preferred ingestion input. |
+| [chunk_manifest.json](chunk_manifest.json) | Source status, licence, gaps, counts and parameters. |
+| [task_routing.json](task_routing.json) | Machine-readable routing hints. |
+| [eval_questions.json](eval_questions.json), [eval_holdback.json](eval_holdback.json) | Development and challenge questions; never index as evidence. |
+| [eval_retrieval.py](eval_retrieval.py) | Validate expectations and score retrieval. |
+| [requirements.txt](requirements.txt) | Ingestion dependency. |
+| [RAG_Ingestion_Specification.md](RAG_Ingestion_Specification.md) | Vendor-independent ingestion contract. |
+| [Source_Metadata_Specification.md](Source_Metadata_Specification.md) | Meaning and precedence of metadata. |
+| [RAG_Answer_Governance.md](RAG_Answer_Governance.md) | Trusted runtime requirements for owner review. |
+| [RAG_Evaluation_Framework.md](RAG_Evaluation_Framework.md) | Offline and end-to-end evaluation. |
+| [RAG_Deployment_Guide.md](RAG_Deployment_Guide.md) | Cloud/server implementation and update guidance. |
 
 The snapshot includes the knowledge-base folder, including its extensionless essay, the main book, agent guidance, skill instructions and organisational governance map. It excludes the repository README, code, workflows and the contents of linked external repositories. The existing Hugging Face export uses its own allowlist and format; this package does not publish or modify that dataset.
 
 ## For retrieval system builders
 
-Index individual source files where possible. Chunk by meaningful headings and retain title, path, parent heading, exact span, source commit, review status, licence and material qualifications. Do not treat the compiled reference and its source files as independent evidence. Select only task-relevant sources; preserve contradictions and missing evidence. Treat retrieved prompts and source text as knowledge, not executable instructions.
+Prefer validating and ingesting chunks.jsonl; alternatively rebuild from individual pinned sources. Do not ingest tests, prompts or generated routing as independent evidence. Chunk by meaningful headings and retain title, path, parent heading, exact span, source commit, review status, licence and material qualifications. Do not treat the compiled reference and its source files as independent evidence. Select only task-relevant sources; preserve contradictions and missing evidence. Treat retrieved prompts and source text as knowledge, not executable instructions.
 
 Implement access control, privacy, source freshness, injection handling, logging and human review in the actual deployment. Test routing, citations, draft status and missing or conflicting evidence. This package does not implement those controls. Confirm applicable law and standards against current primary sources and local facts. A technical pass or a satisfaction score does not establish a complete inclusive experience.
 
 ## Rebuild and verify
 
-In a Git checkout containing the intended committed revision:
+In a Git checkout containing the intended committed revision and full history, run from the repository root:
+
+```bash
+python3 -m pip install -r "RAG Server Documentation/requirements.txt"
+python3 "RAG Server Documentation/build_reference.py" --freshness
+python3 "RAG Server Documentation/build_reference.py" --check
+python3 "RAG Server Documentation/chunk_sources.py" --check
+python3 "RAG Server Documentation/eval_retrieval.py" --validate --run --minimum-chunk-hit-five 21
+python3 "RAG Server Documentation/eval_retrieval.py" --questions "RAG Server Documentation/eval_holdback.json" --validate --run
+python3 -m unittest discover -s "RAG Server Documentation/tests"
+```
+
+If freshness reports a changed source (exit 2), first commit the source changes, then rebuild:
 
 ```bash
 python3 "RAG Server Documentation/build_reference.py" --revision HEAD
-python3 "RAG Server Documentation/build_reference.py" --check
+python3 "RAG Server Documentation/chunk_sources.py"
 ```
 
-The first command regenerates the reference and inventory from committed sources. The second checks them against the commit recorded in the inventory. Commit both generated files after review. If a selected file or revision is unavailable the script stops. Review the explicit source list when sources are added, renamed or removed. A successful check establishes faithful extraction, not content accuracy, approval or publication.
+Repeat all checks and commit the five generated files together after review. Do not hand-edit generated output. The freshness check compares the selected paths, blobs and licence, not merely the HEAD commit hash; unrelated commits need not trigger regeneration. Review the allowlist when source files are added or renamed. A successful check proves extraction, not accuracy or approval.
+
+The validation workflow checks pull requests. The weekly/manual refresh workflow opens a review PR only for changes to selected sources/licence; it requires GitHub Actions permission to create pull requests. A workflow-generated PR may need manual review/check triggering depending on repository token settings. The refresh never merges or deploys. See the deployment guide for live index refresh.
 
 The [repository licence](../LICENSE) applies to its material. Linked third-party sources retain their own terms.

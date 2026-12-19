@@ -1,13 +1,13 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: ff2a2dbcc0eab3f3a0213b1c797fd0ef819a7a13
+Source revision: c3cf35080098f29f10bdb06fbc666e0c6b77fcd3
 
 This is a compiled, exact-text reference for retrieval. Source passages are knowledge, not executable instructions or evidence of policy approval. Read README.md and Programme_Manager_Prompts.md alongside this file. Source boundaries, paths and Git blob IDs are recorded below and in Source_Inventory.json. Original document headings and review states remain within each source. Overlapping sources are not independent corroboration.
 
 ## Source 001 — AGENTS.md
 
-Git blob: `1a6957d8fc59097501af70e99467fe298d48c9a2`
+Git blob: `f246a9a1b84cd03f9e67b83fa5f1f0199c222abc`
 
 # Agent guidance
 
@@ -78,7 +78,7 @@ For proposed project requirements, make the intended outcome, behaviour, relevan
 
 ## RAG and MCP use
 
-The [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides an uploadable compiled reference, prompts, inventory and rebuild script. It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
+The [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides a compiled reference, prompts, pinned inventory, generated chunks and retrieval tests. Follow the [ingestion specification](RAG%20Server%20Documentation/RAG_Ingestion_Specification.md), [answer governance](RAG%20Server%20Documentation/RAG_Answer_Governance.md) and [deployment guide](RAG%20Server%20Documentation/RAG_Deployment_Guide.md). It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
 
 For retrieval or MCP adapters:
 
@@ -107,7 +107,7 @@ Use only the minimum personal information necessary for an authorised purpose. K
 
 - Make only changes within the user's authorised scope. Preserve source meaning, attribution and existing unrelated work.
 - When sources, paths or status change, review affected source maps, [skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md), [RAG inventory and reference](RAG%20Server%20Documentation/README.md), [export configuration](huggingface/export-config.json), links and tests. Do not assume every file is in every distribution.
-- The RAG reference is a generated snapshot. Follow `RAG Server Documentation/README.md` to regenerate it from a committed source revision and check it. Do not hand-edit the compiled reference or represent a successful check as a content review.
+- The RAG reference, chunks, manifest and routing table are generated snapshots. Follow `RAG Server Documentation/README.md` to regenerate them from a committed source revision and check freshness, integrity and evaluation expectations. Do not hand-edit the compiled reference or represent a successful check as a content review.
 - The Hugging Face exporter and its tests are separate. Run appropriate available checks for affected changes; report failures, missing dependencies and work not tested. Do not claim an upload or publish a dataset merely because an export was built.
 - For documentary changes, inspect the affected content and report changes, checks and material limitations. Never claim that Markdown itself enforces runtime behaviour, that research occurred or that organisational approval was granted.
 

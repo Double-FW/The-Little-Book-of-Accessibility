@@ -102,6 +102,9 @@ def validate(questions, chunks, texts):
         by_src[c["source_id"]].append(c)
     corpus = "\n".join(texts.values())
     errors, ids = [], set()
+    chunk_ids = [c["chunk_id"] for c in chunks]
+    if not chunks or len(set(chunk_ids)) != len(chunk_ids):
+        errors.append("Empty corpus or duplicate chunk IDs")
     for q in questions:
         if q["id"] in ids:
             errors.append("duplicate id " + q["id"])
@@ -119,6 +122,8 @@ def validate(questions, chunks, texts):
             if not q.get("absent_terms"):
                 errors.append("%s: no_answer needs absent_terms" % q["id"])
         else:
+            if not q.get("evidence"):
+                errors.append(q["id"] + ": scored question has no evidence")
             _, errs = resolve(q, by_src, texts)
             errors.extend(errs)
     return errors
@@ -145,6 +150,9 @@ def score(questions, chunks, texts, retrieve, ks):
             continue
         items, _ = resolve(q, by_src, texts)
         ranked = retrieve(q["question"], kmax)
+        if (not isinstance(ranked, list) or any(not isinstance(c, str) or c not in chunk_src for c in ranked)
+                or len(ranked) > kmax or len(ranked) != len(set(ranked))):
+            raise ValueError(q["id"] + ": retriever must return unique known chunk IDs, at most k")
         gold_all = {g for it in items for g in it["gold"]} if items else set()
         gold_src = {chunk_src[g] for g in gold_all}
         row = {"id": q["id"], "category": q["category"], "needs_frontmatter": bool(q.get("needs_frontmatter")),
@@ -186,14 +194,19 @@ def main():
     ap.add_argument("--k", type=int, nargs="+", default=[1, 3, 5, 10])
     ap.add_argument("--verbose", action="store_true", help="print per-question rows")
     ap.add_argument("--json", type=Path, default=None, help="write per-question rows to this file")
+    ap.add_argument("--minimum-chunk-hit-five", type=int, default=None, help="Fail if fewer scored questions retrieve expected evidence in top five")
     args = ap.parse_args()
+    if not args.k or min(args.k) <= 0:
+        ap.error("k must be positive")
+    if args.minimum_chunk_hit_five is not None and (not args.run or 5 not in args.k):
+        ap.error("regression threshold requires --run and k=5")
     if not (args.validate or args.run):
         ap.error("choose --validate and/or --run")
     chunks = load_chunks(args.chunks)
     texts = {c["chunk_id"]: norm(c["text"]) for c in chunks}
     spec = json.loads(args.questions.read_text(encoding="utf-8"))
     questions = spec["questions"]
-    if args.validate:
+    if args.validate or args.run:
         errors = validate(questions, chunks, texts)
         if errors:
             print("\n".join("FAIL " + e for e in errors))
@@ -211,6 +224,8 @@ def main():
                       r.get("chunk@5", 0), r["top"], "  [metadata]" if r["needs_frontmatter"] else ""))
         if args.json:
             args.json.write_text(json.dumps(rows, indent=2), encoding="utf-8")
+        if args.minimum_chunk_hit_five is not None and sum(r["chunk@5"] for r in rows) < args.minimum_chunk_hit_five:
+            raise SystemExit("Retrieval regression: top-five evidence hit count below baseline")
 
 
 if __name__ == "__main__":

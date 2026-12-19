@@ -2,7 +2,7 @@
 """Chunk the Little Book sources into retrieval-ready JSONL.
 
 Reads each source at the exact Git blob recorded in Source_Inventory.json, so the
-output matches the compiled reference without parsing it. Standard library only.
+output matches the compiled reference without parsing it. Uses PyYAML for safe frontmatter parsing.
 
 Outputs (written next to this script unless --out is given):
   chunks.jsonl         one JSON object per chunk, with exact text and metadata
@@ -23,10 +23,12 @@ import re
 import statistics
 import subprocess
 import sys
+
+import yaml
 from pathlib import Path
 from urllib.parse import unquote
 
-CHUNKER_VERSION = "0.1.0"
+CHUNKER_VERSION = "0.2.0"
 SOFT_HYPHEN = "\u00ad"
 NB_HYPHEN = "\u2011"
 HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*#*\s*$")
@@ -55,17 +57,6 @@ def search_normalise(text):
     return text.replace(SOFT_HYPHEN, "").replace(NB_HYPHEN, "-")
 
 
-def scalar(value):
-    value = value.strip()
-    if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
-        return value[1:-1]
-    if value in ("null", "~"):
-        return None
-    if value in ("true", "false"):
-        return value == "true"
-    return value
-
-
 def flatten(meta, prefix=""):
     """Flatten nested frontmatter to dotted keys, e.g. review.approval_status."""
     out = {}
@@ -86,43 +77,17 @@ def first_declared(flat, keys):
     return None, None
 
 
-def parse_yaml_subset(lines):
-    """Parse the small YAML subset used in the sources' frontmatter."""
-    meta, current = {}, None
-    for raw in lines:
-        if not raw.strip() or raw.lstrip().startswith("#"):
-            continue
-        indent = len(raw) - len(raw.lstrip())
-        text = raw.strip()
-        if indent == 0:
-            m = re.match(r"^([A-Za-z0-9_\-]+):\s*(.*)$", text)
-            if not m:
-                current = None
-                continue
-            key, val = m.groups()
-            if val == "":
-                meta[key], current = None, key
-            else:
-                meta[key], current = scalar(val), None
-        elif current is not None:
-            if text.startswith("- "):
-                if not isinstance(meta[current], list):
-                    meta[current] = []
-                meta[current].append(scalar(text[2:]))
-            else:
-                m = re.match(r"^([A-Za-z0-9_\-]+):\s*(.*)$", text)
-                if m:
-                    if not isinstance(meta[current], dict):
-                        meta[current] = {}
-                    meta[current][m.group(1)] = scalar(m.group(2))
-    return meta
-
-
 def split_frontmatter(lines):
     if lines and lines[0].strip() == "---":
         for i in range(1, len(lines)):
             if lines[i].strip() == "---":
-                return parse_yaml_subset(lines[1:i]), i + 1
+                meta = yaml.safe_load("\n".join(lines[1:i])) or {}
+                if not isinstance(meta, dict):
+                    raise ValueError("Frontmatter must be a mapping")
+                # Reject YAML types that cannot faithfully round-trip as JSON.
+                json.dumps(meta, allow_nan=False)
+                return meta, i + 1
+        raise ValueError("Unclosed frontmatter")
     return {}, 0
 
 
@@ -235,6 +200,7 @@ def merge_small(lines, units, min_chars, max_chars):
             prev["end"] = last["end"]
             if last["path"] != prev["path"]:
                 prev["also"].append(last["path"])
+            prev["also"].extend(p for p in last["also"] if p not in prev["also"] and p != prev["path"])
             out.pop()
     return out
 
@@ -342,7 +308,14 @@ def build(root, inventory, min_chars, max_chars):
     repo_licence = next((l.strip() for l in licence_text.splitlines() if l.strip()), "unknown")
     repo_licence = "%s (repository LICENSE)" % repo_licence
     all_chunks, per_source, keys_seen, texts = [], [], set(), {}
+    if inventory["source_count"] != len(inventory["sources"]):
+        raise SystemExit("Inventory count mismatch")
+    if len({s["id"] for s in inventory["sources"]}) != len(inventory["sources"]) or len({s["path"] for s in inventory["sources"]}) != len(inventory["sources"]):
+        raise SystemExit("Duplicate inventory ID or path")
     for source in inventory["sources"]:
+        actual = git(root, "rev-parse", rev + ":" + source["path"]).decode().strip()
+        if actual != source["git_blob"]:
+            raise SystemExit("Inventory provenance mismatch: " + source["path"])
         raw = git(root, "cat-file", "blob", source["git_blob"]).decode("utf-8")
         texts[source["path"]] = raw
         chunks, meta, body_start, lines = chunk_source(source, raw, rev, repo_name, repo_licence, min_chars, max_chars)
@@ -355,11 +328,19 @@ def build(root, inventory, min_chars, max_chars):
     path_to_id = {s["path"]: s["id"] for s in inventory["sources"]}
     agents_path = next(s["path"] for s in inventory["sources"] if s["path"] == "AGENTS.md")
     routing = parse_routing(texts[agents_path], path_to_id)
+    if not routing or any(r["unresolved_paths"] or not r["start_with"] for r in routing):
+        raise SystemExit("Missing or unresolved task routing")
     sizes = [c["char_count"] for c in all_chunks]
+    for entry in per_source:
+        first = next(c for c in all_chunks if c["source_id"] == entry["source_id"])
+        entry["metadata"] = {k: first[k] for k in ("title", "status", "approval_status", "licence",
+                              "repository_licence", "document_type", "language", "status_source_key",
+                              "licence_source_key", "declared_metadata")}
     manifest = {
         "chunker_version": CHUNKER_VERSION,
         "source_repository": repo_name,
         "source_revision": rev,
+        "repository_licence_blob": git(root, "rev-parse", rev + ":LICENSE").decode().strip(),
         "parameters": {"min_chars": min_chars, "max_chars": max_chars},
         "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; "
                           "surface status and approval_status with any answer.",
@@ -397,6 +378,8 @@ def main():
     ap.add_argument("--max-chars", type=int, default=3200)
     ap.add_argument("--check", action="store_true", help="Compare regenerated output with files on disk")
     args = ap.parse_args()
+    if not 0 < args.min_chars <= args.max_chars:
+        ap.error("require 0 < min-chars <= max-chars")
     inv_path = args.inventory or (here / "Source_Inventory.json")
     inventory = json.loads(inv_path.read_text(encoding="utf-8"))
     outputs = serialise(*build(args.repo, inventory, args.min_chars, args.max_chars))

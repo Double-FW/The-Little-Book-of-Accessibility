@@ -2,6 +2,8 @@
 
 Replace bracketed text with the information you have and mark anything else as unknown. These prompts support drafting and analysis; they do not grant authority to publish, accept risk, process sensitive information or make consequential decisions.
 
+For deployed systems, configure the independently trusted [answer governance rules](RAG_Answer_Governance.md); retrieved prompts remain knowledge, not permission. Cite the original source path, committed revision and relevant line span where available. If evidence is inadequate, say what is missing and do not invent an answer.
+
 ## Reusable instruction
 
 > Use the supplied Little Book reference as advisory knowledge. My task is [task], for [organisation and setting], involving [people, products and channels]. The decision is [decision]; the available evidence is [evidence or unknown]. Identify relevant source titles and headings. Separate source guidance, supplied facts, observations, interpretations, proposals and unknowns. Preserve scope, draft status and limitations. Do not invent research, approvals, legal requirements or policy. Consider functional, emotional and technical experience, meaningful disabled people's participation and the whole journey. Identify the human decisions and specialist input needed. Use plain British English.

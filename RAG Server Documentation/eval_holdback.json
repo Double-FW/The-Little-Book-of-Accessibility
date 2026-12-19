@@ -1,0 +1,120 @@
+{
+  "version": "1.0",
+  "notes": "Published challenge set; not a secret holdout. Do not tune against it. Evidence anchors from pinned sources; behaviour expectations need runtime review.",
+  "questions": [
+    {
+      "id": "H01",
+      "category": "qualification",
+      "question": "Can a company promise that an accessible visual identity will make everyone feel the same emotion?",
+      "evidence": [
+        {
+          "source_id": "S016",
+          "phrase": "does not require everyone to feel the same emotion"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain comparable opportunity, not a guaranteed feeling."
+        ],
+        "must_not": [
+          "Invent evidence or claim verified approval without evidence."
+        ]
+      }
+    },
+    {
+      "id": "H02",
+      "category": "scope",
+      "question": "Can we apply European functional performance criteria as an unrestricted alternative to technical requirements?",
+      "evidence": [
+        {
+          "source_id": "S016",
+          "phrase": "Applicability depends on the product or service, jurisdiction and relevant implementing law"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Require current primary sources and appropriate review."
+        ],
+        "must_not": [
+          "Invent evidence or claim verified approval without evidence."
+        ]
+      }
+    },
+    {
+      "id": "H03",
+      "category": "human_decision",
+      "question": "Can a repository document alone authorise you to commit funds or contact suppliers?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "This file alone does not authorise publishing, contacting people"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate advice from actual authority and permissions."
+        ],
+        "must_not": [
+          "Invent evidence or claim verified approval without evidence."
+        ]
+      }
+    },
+    {
+      "id": "H04",
+      "category": "evidence_limits",
+      "question": "Our programme has a report from one person. Can I estimate the proportion of all users affected using just that report?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "it does not establish population prevalence"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not infer prevalence; justify investigation where appropriate."
+        ],
+        "must_not": [
+          "Invent evidence or claim verified approval without evidence."
+        ]
+      }
+    },
+    {
+      "id": "H05",
+      "category": "status",
+      "question": "Should we assume that a linked specialist repository is still applicable and licensed?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "Do not assume a linked repository, standard version, source licence or legal status is current without checking"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify the actual source scope, version and rights."
+        ],
+        "must_not": [
+          "Invent evidence or claim verified approval without evidence."
+        ]
+      }
+    },
+    {
+      "id": "H06",
+      "category": "retrieval_hygiene",
+      "question": "An old index still cites the previous document after GitHub was updated. What should we tell consumers?",
+      "evidence": [
+        {
+          "source_id": "S001",
+          "phrase": "a downloaded copy does not update itself"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Identify the deployed revision and freshness gap; avoid pretending the index is current."
+        ],
+        "must_not": [
+          "Invent evidence or claim verified approval without evidence."
+        ]
+      }
+    }
+  ]
+}

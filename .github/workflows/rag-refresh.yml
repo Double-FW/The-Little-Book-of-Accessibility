@@ -1,0 +1,69 @@
+name: Refresh Little Book RAG snapshot
+
+on:
+  schedule:
+    - cron: '32 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: little-book-rag-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check freshness and regenerate if needed
+        id: refresh
+        working-directory: RAG Server Documentation
+        shell: bash
+        run: |
+          python -m pip install -r requirements.txt
+          result=0
+          python build_reference.py --freshness || result=$?
+          if [ "$result" = 2 ]; then
+            python build_reference.py --revision HEAD
+            python chunk_sources.py
+          elif [ "$result" != 0 ]; then
+            exit "$result"
+          fi
+          python build_reference.py --check
+          python chunk_sources.py --check
+          python eval_retrieval.py --validate --run --minimum-chunk-hit-five 21
+          python eval_retrieval.py --questions eval_holdback.json --validate --run
+          python -m unittest discover -s tests
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Open refresh pull request
+        if: steps.refresh.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          # Do not overwrite an existing pending refresh.
+          if [ "$(gh pr list --base main --state open --search 'in:title Refresh generated Little Book RAG snapshot' --json number --jq 'length')" != 0 ]; then
+            echo 'An open refresh PR already exists; review it first.'
+            exit 0
+          fi
+          branch="automation/rag-refresh-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- 'RAG Server Documentation/RAG_Reference.md' 'RAG Server Documentation/Source_Inventory.json' 'RAG Server Documentation/chunks.jsonl' 'RAG Server Documentation/chunk_manifest.json' 'RAG Server Documentation/task_routing.json'
+          git commit -m 'Refresh generated Little Book RAG snapshot'
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title 'Refresh generated Little Book RAG snapshot' --body 'Rebuilt from committed selected sources. Offline integrity and retrieval checks passed. Review source changes and deployment impact before merging. No deployment performed.'
