@@ -67,7 +67,7 @@ For proposed project requirements, make the intended outcome, behaviour, relevan
 
 ## RAG and MCP use
 
-The [programme manager RAG package](rag/README.md) provides an uploadable compiled reference, prompts, inventory and rebuild script. It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](rag/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
+The [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides an uploadable compiled reference, prompts, inventory and rebuild script. It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
 
 For retrieval or MCP adapters:
 
@@ -95,7 +95,7 @@ Use only the minimum personal information necessary for an authorised purpose. K
 ## Repository maintenance and validation
 
 - Make only changes within the user's authorised scope. Preserve source meaning, attribution and existing unrelated work.
-- When sources, paths or status change, review affected source maps, [skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md), [RAG inventory and reference](rag/README.md), [export configuration](huggingface/export-config.json), links and tests. Do not assume every file is in every distribution.
-- The RAG reference is a generated snapshot. Follow `rag/README.md` to regenerate it from a committed source revision and check it. Do not hand-edit the compiled reference or represent a successful check as a content review.
+- When sources, paths or status change, review affected source maps, [skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md), [RAG inventory and reference](RAG%20Server%20Documentation/README.md), [export configuration](huggingface/export-config.json), links and tests. Do not assume every file is in every distribution.
+- The RAG reference is a generated snapshot. Follow `RAG Server Documentation/README.md` to regenerate it from a committed source revision and check it. Do not hand-edit the compiled reference or represent a successful check as a content review.
 - The Hugging Face exporter and its tests are separate. Run appropriate available checks for affected changes; report failures, missing dependencies and work not tested. Do not claim an upload or publish a dataset merely because an export was built.
 - For documentary changes, inspect the affected content and report changes, checks and material limitations. Never claim that Markdown itself enforces runtime behaviour, that research occurred or that organisational approval was granted.

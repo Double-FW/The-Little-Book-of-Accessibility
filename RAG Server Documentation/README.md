@@ -1,4 +1,4 @@
-# Little Book RAG for programme managers
+# RAG Server documentation
 
 This package helps accessibility programme managers use the Little Book to ask questions, draft documents and develop project requirements. It is knowledge for a language model or retrieval system; it is not itself a hosted search service, installed assistant, embedding model or MCP server.
 
@@ -34,8 +34,8 @@ Implement access control, privacy, source freshness, injection handling, logging
 In a Git checkout containing the intended committed revision:
 
 ```bash
-python3 rag/build_reference.py --revision HEAD
-python3 rag/build_reference.py --check
+python3 "RAG Server Documentation/build_reference.py" --revision HEAD
+python3 "RAG Server Documentation/build_reference.py" --check
 ```
 
 The first command regenerates the reference and inventory from committed sources. The second checks them against the commit recorded in the inventory. Commit both generated files after review. If a selected file or revision is unavailable the script stops. Review the explicit source list when sources are added, renamed or removed. A successful check establishes faithful extraction, not content accuracy, approval or publication.

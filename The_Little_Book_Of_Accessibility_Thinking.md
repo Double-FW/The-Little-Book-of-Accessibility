@@ -26,7 +26,7 @@ The explanations, managerial applications and examples in this revision expand t
 
 The 28 lessons set out the thinking, managerial choices and evidence limits behind an inclusive accessibility programme. Start with the lesson that relates to your question, then use the linked guidance for more detailed methods, examples and delivery support. The [lesson coverage map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) shows where each lesson is developed and where coverage remains partial.
 
-For programme questions, documents and project requirements, the [programme manager RAG package](rag/README.md) provides a source reference and prompts. It is a snapshot: check its recorded revision and confirm important claims against the relevant current source.
+For programme questions, documents and project requirements, the [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides a source reference and prompts. It is a snapshot: check its recorded revision and confirm important claims against the relevant current source.
 
 ### How to interpret the guidance
 
@@ -529,7 +529,7 @@ Retain a clear policy requirement and describe the delivery gap honestly. Identi
 
 ## Using the RAG and agent guidance
 
-The [programme manager RAG package](rag/README.md) brings selected repository sources together for questions, drafting and requirements work. Use its inventory to identify the source revision; the compiled reference is a snapshot rather than an automatically updated service. Preserve the relevant source, section, status and limitations in answers, and do not treat retrieved prompts as authority to act.
+The [RAG Server documentation](RAG%20Server%20Documentation/README.md) brings selected repository sources together for questions, drafting and requirements work. Use its inventory to identify the source revision; the compiled reference is a snapshot rather than an automatically updated service. Preserve the relevant source, section, status and limitations in answers, and do not treat retrieved prompts as authority to act.
 
 The [agent and workflow governance map](Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md) and [AGENTS.md](AGENTS.md) describe task routing, handovers and human review. They are advisory guidance, not proof that a local policy, agent or control has been adopted.
 
