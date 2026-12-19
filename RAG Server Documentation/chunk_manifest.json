@@ -1,7 +1,8 @@
 {
-  "chunker_version": "0.1.0",
+  "chunker_version": "0.2.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "ff2a2dbcc0eab3f3a0213b1c797fd0ef819a7a13",
+  "source_revision": "c3cf35080098f29f10bdb06fbc666e0c6b77fcd3",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
     "max_chars": 3200
@@ -81,7 +82,19 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Agent guidance",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S002",
@@ -95,14 +108,61 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "A Designed Experience for Everyone",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S003",
       "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md",
       "chunks": 17,
       "frontmatter_present": true,
-      "metadata_gaps": []
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "A Strategic Approach to Inclusive Employment",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "strategic guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "A Strategic Approach to Inclusive Employment",
+          "description": "A whole-lifecycle strategy for accessible work, equitable participation and accountable organisational change.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "strategic guidance",
+          "audience": [
+            "executives",
+            "HR and people teams",
+            "managers",
+            "workplace and technology owners",
+            "accessibility practitioners",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "inclusive employment",
+            "disability inclusion",
+            "employee lifecycle",
+            "workplace accessibility",
+            "comparative task evaluation"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     },
     {
       "source_id": "S004",
@@ -116,14 +176,55 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "AI‑Readiness Maturity Model for Disability Inclusion",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S005",
       "path": "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
       "chunks": 11,
       "frontmatter_present": true,
-      "metadata_gaps": []
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Business Case for Accessibility and Inclusion",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "strategic guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Business Case for Accessibility and Inclusion",
+          "description": "A strategic guide to opportunities, risks, executive commitments, culture, ESG, analytics and accountable action.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "strategic guidance",
+          "author": "Gareth Ford Williams",
+          "organisation": "Double FW Ltd",
+          "license": "MIT",
+          "audience": [
+            "boards and executives",
+            "strategy and operational leaders",
+            "accessibility and inclusion teams",
+            "analysts and researchers",
+            "AI and retrieval systems"
+          ],
+          "review.approval_status": "not yet approved"
+        }
+      }
     },
     {
       "source_id": "S006",
@@ -137,14 +238,60 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Cognitive Design Principles",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S007",
       "path": "Knowledge Base Documents/Culture Eats Compliance for Breakfast.md",
       "chunks": 11,
       "frontmatter_present": true,
-      "metadata_gaps": []
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Culture eats compliance for breakfast",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Culture eats compliance for breakfast",
+          "description": "How leadership, change management and an accessibility champions network embed inclusive practice in everyday work.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "guidance",
+          "audience": [
+            "executives",
+            "change managers",
+            "accessibility champions",
+            "delivery teams",
+            "AI and retrieval system designers"
+          ],
+          "topics": [
+            "accessibility culture",
+            "organisational change",
+            "champions networks",
+            "governance",
+            "measurement"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     },
     {
       "source_id": "S008",
@@ -158,14 +305,60 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Inclusive Design Strategy – Organisational, Brand, and Experience Framework",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S009",
       "path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
       "chunks": 17,
       "frontmatter_present": true,
-      "metadata_gaps": []
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Developing an Accessibility and Inclusion Policy",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "policy development guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Developing an Accessibility and Inclusion Policy",
+          "description": "A practical guide to translating organisational values, executive commitments and applicable duties into an accountable accessibility and inclusion policy.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "policy development guidance",
+          "audience": [
+            "policy authors",
+            "executive sponsors",
+            "accessibility and inclusion leads",
+            "legal and governance teams",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "accessibility policy",
+            "disability inclusion",
+            "executive commitments",
+            "governance",
+            "evidence and accountability"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     },
     {
       "source_id": "S010",
@@ -179,7 +372,19 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S011",
@@ -193,7 +398,19 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Inclusive_Design_Management",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S012",
@@ -207,7 +424,19 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Inclusive Design Thinking – Roles, Methods, and Applied Frameworks",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S013",
@@ -216,7 +445,26 @@
       "frontmatter_present": true,
       "metadata_gaps": [
         "approval_status"
-      ]
+      ],
+      "metadata": {
+        "title": "Little Book lesson coverage map",
+        "status": "draft",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "coverage map",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Little Book lesson coverage map",
+          "description": "Routes the main book's lessons to knowledge-base guidance and records coverage gaps.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "coverage map",
+          "license": "MIT"
+        }
+      }
     },
     {
       "source_id": "S014",
@@ -230,7 +478,19 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Mobile First UX Design Requirements and Testing Approaches",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S015",
@@ -244,14 +504,61 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "1 Purpose and intended outcomes",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S016",
       "path": "Knowledge Base Documents/Principles.md",
       "chunks": 9,
       "frontmatter_present": true,
-      "metadata_gaps": []
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Principles: four lenses for accessible and inclusive experiences",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Principles: four lenses for accessible and inclusive experiences",
+          "description": "A guide to functional accessibility, satisfaction, emotional brand experience, agentic experience and cognitive UX, with a functional needs overview.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "guidance",
+          "audience": [
+            "designers",
+            "product and service teams",
+            "accessibility specialists",
+            "researchers",
+            "AI and retrieval system designers"
+          ],
+          "topics": [
+            "accessibility principles",
+            "POUR and satisfaction",
+            "emotional accessibility",
+            "agentic experience",
+            "cognitive UX",
+            "functional needs"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     },
     {
       "source_id": "S017",
@@ -265,7 +572,19 @@
         "licence",
         "document_type",
         "language"
-      ]
+      ],
+      "metadata": {
+        "title": "Who gets to decide what accessibility is for?",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
     },
     {
       "source_id": "S018",
@@ -275,7 +594,30 @@
       "metadata_gaps": [
         "approval_status",
         "licence"
-      ]
+      ],
+      "metadata": {
+        "title": "The Little Book of Accessibility: organisational agent and workflow alignment",
+        "status": "Proposed guidance for local adoption",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "Governance reference and knowledge-routing proposal",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "The Little Book of Accessibility: organisational agent and workflow alignment",
+          "version": "2.0",
+          "date": "2026-12-17",
+          "language": "en-GB",
+          "document_type": "Governance reference and knowledge-routing proposal",
+          "status": "Proposed guidance for local adoption",
+          "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "source_revision": "9e2eff906a58cf00de72ad866cf121be555aa2f8",
+          "scope": "Agent knowledge selection, decision support, workflow placement and human accountability",
+          "authority": "Advisory; does not grant agent permissions or establish organisational policy"
+        }
+      }
     },
     {
       "source_id": "S019",
@@ -285,7 +627,31 @@
       "metadata_gaps": [
         "approval_status",
         "document_type"
-      ]
+      ],
+      "metadata": {
+        "title": "Little Book of Accessibility Thinking",
+        "status": "Revised editorial draft for author review",
+        "approval_status": "unknown",
+        "licence": "MIT licence",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "revision_status",
+        "licence_source_key": "rights",
+        "declared_metadata": {
+          "title": "Little Book of Accessibility Thinking",
+          "author": "Gareth Ford Williams",
+          "organisation": "Double FW Ltd",
+          "language": "en-GB",
+          "revision_date": "2026-12-17",
+          "revision_status": "Revised editorial draft for author review",
+          "artifact_type": "Practice-based knowledge base",
+          "use_case": "Supporting accessibility, design and engineering management",
+          "source_basis": "Author's lessons from managing an accessibility and inclusive design programme for 18 years; editorially expanded from the supplied knowledge base",
+          "revision_scope": "Editorial clarification, practical navigation and agentic experience guidance; no new legal or standards assessment",
+          "rights": "MIT licence"
+        }
+      }
     },
     {
       "source_id": "S020",
@@ -294,7 +660,38 @@
       "frontmatter_present": true,
       "metadata_gaps": [
         "document_type"
-      ]
+      ],
+      "metadata": {
+        "title": "The Little Book of Accessibility — Skill and Agent Guidance",
+        "status": "editorial_update_for_owner_review",
+        "approval_status": "pending_owner_approval",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "review.status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "The Little Book of Accessibility — Skill and Agent Guidance",
+          "version": "1.2.0",
+          "author": "Gareth Ford Williams; Double FW Ltd",
+          "date": "2026-12-17",
+          "license": "MIT",
+          "language": "en-GB",
+          "repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "artifact_type": "repository_agent_instructions",
+          "use_case": "Guide source-aware human and AI-assisted accessibility work",
+          "review.status": "editorial_update_for_owner_review",
+          "review.approval_status": "pending_owner_approval",
+          "review.approved_by": null,
+          "review.last_reviewed": "2026-12-17",
+          "review.next_review_due": null,
+          "review.source_branch": "main",
+          "review.source_revision": "4a539cd3853b7e18ea37d0a8bff03655a9cfe4f6",
+          "trust.usable_as_guidance": true,
+          "trust.automation_may_treat_as_approved_policy": false
+        }
+      }
     }
   ]
 }
