@@ -1,6 +1,6 @@
 {
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "027731bcae33ea4a5767dd80a57e114e876ad131",
+  "source_revision": "ff2a2dbcc0eab3f3a0213b1c797fd0ef819a7a13",
   "source_count": 20,
   "selection": "Current knowledge-base folder, main book, agent guidance, skill instructions and organisational governance map. Excludes README, workflow code and unrelated repository files.",
   "sources": [
@@ -97,7 +97,7 @@
     {
       "id": "S019",
       "path": "The_Little_Book_Of_Accessibility_Thinking.md",
-      "git_blob": "d7c964e55ec17adbf0fd9cdd99db6d5c10315ae0"
+      "git_blob": "b9e6622d91f12c422620b85799ed80eae1599c57"
     },
     {
       "id": "S020",
