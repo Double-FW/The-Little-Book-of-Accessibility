@@ -17,7 +17,7 @@ This repository is primarily a documentation-first resource. It is intended to h
 
 | I want to… | Start here |
 | --- | --- |
-| Ask a programme question or draft requirements | [Programme manager RAG package](rag/README.md) and its [prompts](rag/Programme_Manager_Prompts.md) |
+| Ask a programme question or draft requirements | [RAG Server documentation](RAG%20Server%20Documentation/README.md) and its [prompts](RAG%20Server%20Documentation/Programme_Manager_Prompts.md) |
 | Understand the principles | [Principles](Knowledge%20Base%20Documents/Principles.md) and [the Little Book](The_Little_Book_Of_Accessibility_Thinking.md) |
 | Develop policy | [Developing an Accessibility and Inclusion Policy](Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md) |
 | Plan inclusive employment | [A Strategic Approach to Inclusive Employment](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) |
@@ -86,9 +86,9 @@ An AI system using this repository must not:
 
 When exact wording, thresholds, or current obligations matter, consult and cite the current primary source—for example, applicable legislation, regulatory guidance, WCAG, or another relevant standard or authority.
 
-## Programme manager RAG package
+## RAG Server documentation
 
-Use the [programme manager RAG package](rag/README.md) to upload the [compiled reference](rag/RAG_Reference.md), select [practical prompts](rag/Programme_Manager_Prompts.md) or build retrieval from individual sources. The reference is a snapshot; check its [source inventory](rag/Source_Inventory.json) and revision. The [Hugging Face export](huggingface/SETUP.md) uses a separate allowlist, so its coverage and publication state may differ. Neither package is itself a hosted agent or MCP server.
+Use the [RAG Server documentation](RAG%20Server%20Documentation/README.md) to upload the [compiled reference](RAG%20Server%20Documentation/RAG_Reference.md), select [practical prompts](RAG%20Server%20Documentation/Programme_Manager_Prompts.md) or build retrieval from individual sources. The reference is a snapshot; check its [source inventory](RAG%20Server%20Documentation/Source_Inventory.json) and revision. The [Hugging Face export](huggingface/SETUP.md) uses a separate allowlist, so its coverage and publication state may differ. Neither package is itself a hosted agent or MCP server.
 
 ## Using this repository to develop AI Skills and agentic processes
 

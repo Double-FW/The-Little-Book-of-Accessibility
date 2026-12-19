@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "rag"
+OUT = ROOT / "RAG Server Documentation"
 REPOSITORY = "Double-FW/The-Little-Book-of-Accessibility"
 PATHS = [
   "AGENTS.md",
