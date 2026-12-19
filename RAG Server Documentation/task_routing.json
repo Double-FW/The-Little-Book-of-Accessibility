@@ -1,0 +1,164 @@
+[
+  {
+    "task": "General reasoning, culture and evidence",
+    "start_with": [
+      {
+        "title": "Little Book of Accessibility Thinking",
+        "path": "The_Little_Book_Of_Accessibility_Thinking.md",
+        "source_id": "S019"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Intended experience and the four lenses",
+    "start_with": [
+      {
+        "title": "Principles",
+        "path": "Knowledge Base Documents/Principles.md",
+        "source_id": "S016"
+      },
+      {
+        "title": "A Designed Experience for Everyone",
+        "path": "Knowledge Base Documents/A Designed Experience for Everyone.md",
+        "source_id": "S002"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Programme strategy, investment, ESG or 7S",
+    "start_with": [
+      {
+        "title": "Business Case for Accessibility and Inclusion",
+        "path": "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
+        "source_id": "S005"
+      },
+      {
+        "title": "Enterprise Accessibility Proactive Strategy",
+        "path": "Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md",
+        "source_id": "S010"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Executive commitments, policy and accountability",
+    "start_with": [
+      {
+        "title": "Developing an Accessibility and Inclusion Policy",
+        "path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
+        "source_id": "S009"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Culture, champions and change",
+    "start_with": [
+      {
+        "title": "Culture eats compliance for breakfast",
+        "path": "Knowledge Base Documents/Culture Eats Compliance for Breakfast.md",
+        "source_id": "S007"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Employee experience, HR, procurement and comparable work",
+    "start_with": [
+      {
+        "title": "A Strategic Approach to Inclusive Employment",
+        "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md",
+        "source_id": "S003"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Design, content, creative and design systems",
+    "start_with": [
+      {
+        "title": "Inclusive Design Thinking",
+        "path": "Knowledge Base Documents/Inclusive_Design_Thinking.md",
+        "source_id": "S012"
+      },
+      {
+        "title": "Inclusive Design Management",
+        "path": "Knowledge Base Documents/Inclusive_Design_Management.md",
+        "source_id": "S011"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Cognitive, mobile or multimodal interaction",
+    "start_with": [
+      {
+        "title": "Cognitive Design Principles",
+        "path": "Knowledge Base Documents/Cognitive Design Principles.md",
+        "source_id": "S006"
+      },
+      {
+        "title": "Mobile First UX guidance",
+        "path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
+        "source_id": "S014"
+      },
+      {
+        "title": "Multimodal guidance",
+        "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
+        "source_id": "S015"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "AI readiness or agentic experience",
+    "start_with": [
+      {
+        "title": "AI-Readiness Maturity Model",
+        "path": "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
+        "source_id": "S004"
+      },
+      {
+        "title": "Principles",
+        "path": "Knowledge Base Documents/Principles.md",
+        "source_id": "S016"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Agent functions and organisational handovers",
+    "start_with": [
+      {
+        "title": "Organisational Agent and Workflow Governance Map",
+        "path": "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
+        "source_id": "S018"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Locate a book lesson or remaining coverage gap",
+    "start_with": [
+      {
+        "title": "Lesson Coverage Map",
+        "path": "Knowledge Base Documents/Little Book Lesson Coverage Map.md",
+        "source_id": "S013"
+      }
+    ],
+    "unresolved_paths": []
+  },
+  {
+    "task": "Detailed skill and answer workflow",
+    "start_with": [
+      {
+        "title": "Skill instructions",
+        "path": "The_Little_Book_of_Accessibility_Skill-Instruction.md",
+        "source_id": "S020"
+      }
+    ],
+    "unresolved_paths": []
+  }
+]

@@ -1,0 +1,418 @@
+#!/usr/bin/env python3
+"""Chunk the Little Book sources into retrieval-ready JSONL.
+
+Reads each source at the exact Git blob recorded in Source_Inventory.json, so the
+output matches the compiled reference without parsing it. Standard library only.
+
+Outputs (written next to this script unless --out is given):
+  chunks.jsonl         one JSON object per chunk, with exact text and metadata
+  chunk_manifest.json  parameters, counts, metadata gaps and size distribution
+  task_routing.json    the AGENTS.md task-routing table as data
+
+Metadata that a source does not declare is recorded as "unknown" and listed in
+`metadata_gaps`; nothing is inferred. The compiled reference and the individual
+sources are not independent evidence, so index only one of them.
+
+Usage:
+  python3 chunk_sources.py                 # build
+  python3 chunk_sources.py --check         # rebuild in memory and compare to files
+"""
+import argparse
+import json
+import re
+import statistics
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+CHUNKER_VERSION = "0.1.0"
+SOFT_HYPHEN = "\u00ad"
+NB_HYPHEN = "\u2011"
+HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*#*\s*$")
+STATUS_KEYS = ["status", "revision_status", "review.status"]
+LICENCE_KEYS = ["license", "rights"]
+# Frontmatter keys that feed a normalised field. Everything else is carried
+# verbatim in `declared_metadata` only (authority, trust, scope, version, ...).
+NORMALISED_KEYS = {"title", "status", "revision_status", "review", "license", "rights",
+                   "document_type", "language"}
+
+
+def git(root, *args):
+    try:
+        return subprocess.run(["git", "-C", str(root), *args], check=True,
+                              stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout
+    except subprocess.CalledProcessError as exc:
+        raise SystemExit("git %s failed: %s" % (" ".join(args), exc.stderr.decode(errors="replace").strip()))
+
+
+def clean(text):
+    """Metadata normalisation: drop soft hyphens, strip emphasis markers."""
+    return text.replace(SOFT_HYPHEN, "").strip("*_ ").strip()
+
+
+def search_normalise(text):
+    return text.replace(SOFT_HYPHEN, "").replace(NB_HYPHEN, "-")
+
+
+def scalar(value):
+    value = value.strip()
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+        return value[1:-1]
+    if value in ("null", "~"):
+        return None
+    if value in ("true", "false"):
+        return value == "true"
+    return value
+
+
+def flatten(meta, prefix=""):
+    """Flatten nested frontmatter to dotted keys, e.g. review.approval_status."""
+    out = {}
+    for key, val in meta.items():
+        if isinstance(val, dict):
+            out.update(flatten(val, prefix + key + "."))
+        else:
+            out[prefix + key] = val
+    return out
+
+
+def first_declared(flat, keys):
+    """Return (value, key) for the first key with a non-empty value, else (None, None)."""
+    for key in keys:
+        val = flat.get(key)
+        if val not in (None, ""):
+            return val, key
+    return None, None
+
+
+def parse_yaml_subset(lines):
+    """Parse the small YAML subset used in the sources' frontmatter."""
+    meta, current = {}, None
+    for raw in lines:
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        indent = len(raw) - len(raw.lstrip())
+        text = raw.strip()
+        if indent == 0:
+            m = re.match(r"^([A-Za-z0-9_\-]+):\s*(.*)$", text)
+            if not m:
+                current = None
+                continue
+            key, val = m.groups()
+            if val == "":
+                meta[key], current = None, key
+            else:
+                meta[key], current = scalar(val), None
+        elif current is not None:
+            if text.startswith("- "):
+                if not isinstance(meta[current], list):
+                    meta[current] = []
+                meta[current].append(scalar(text[2:]))
+            else:
+                m = re.match(r"^([A-Za-z0-9_\-]+):\s*(.*)$", text)
+                if m:
+                    if not isinstance(meta[current], dict):
+                        meta[current] = {}
+                    meta[current][m.group(1)] = scalar(m.group(2))
+    return meta
+
+
+def split_frontmatter(lines):
+    if lines and lines[0].strip() == "---":
+        for i in range(1, len(lines)):
+            if lines[i].strip() == "---":
+                return parse_yaml_subset(lines[1:i]), i + 1
+    return {}, 0
+
+
+def fence_toggle(line, in_fence, fence):
+    st = line.lstrip()
+    if st.startswith("```") or st.startswith("~~~"):
+        mark = st[:3]
+        if not in_fence:
+            return True, mark, True
+        if mark == fence:
+            return False, "", True
+        return in_fence, fence, True
+    return in_fence, fence, False
+
+
+def size_of(lines, start, end):
+    return sum(len(l) + 1 for l in lines[start:end])
+
+
+def build_units(lines, body_start, title):
+    units, stack = [], []
+    cur_start, cur_path, cur_level = body_start, [title], 0
+    in_fence, fence, first_heading = False, "", True
+
+    def emit(start, end, path, level):
+        while end > start and not lines[end - 1].strip():
+            end -= 1
+        while start < end and not lines[start].strip():
+            start += 1
+        if end > start:
+            units.append({"start": start, "end": end, "path": list(path), "level": level})
+
+    for i in range(body_start, len(lines)):
+        in_fence, fence, was_fence_line = fence_toggle(lines[i], in_fence, fence)
+        if was_fence_line or in_fence:
+            continue
+        m = HEADING.match(lines[i])
+        if not m:
+            continue
+        level, text = len(m.group(1)), clean(m.group(2))
+        emit(cur_start, i, cur_path, cur_level)
+        if first_heading and level == 1 and text == title:
+            stack = []
+            cur_path, cur_level = [title], 1
+        else:
+            while stack and stack[-1][0] >= level:
+                stack.pop()
+            stack.append((level, text))
+            cur_path, cur_level = [title] + [t for _, t in stack], level
+        first_heading = False
+        cur_start = i
+    emit(cur_start, len(lines), cur_path, cur_level)
+    return units
+
+
+def split_unit(lines, unit, max_chars):
+    if size_of(lines, unit["start"], unit["end"]) <= max_chars:
+        return [unit]
+    blocks, bs, in_fence, fence = [], unit["start"], False, ""
+    for i in range(unit["start"], unit["end"]):
+        in_fence, fence, _ = fence_toggle(lines[i], in_fence, fence)
+        if not in_fence and not lines[i].strip() and i > bs:
+            blocks.append((bs, i + 1))
+            bs = i + 1
+    if bs < unit["end"]:
+        blocks.append((bs, unit["end"]))
+    pieces, ps, pe, psize = [], None, None, 0
+    for a, b in blocks:
+        bsz = size_of(lines, a, b)
+        if ps is not None and psize + bsz > max_chars:
+            pieces.append((ps, pe))
+            ps, psize = None, 0
+        if ps is None:
+            ps = a
+        pe, psize = b, psize + bsz
+    if ps is not None:
+        pieces.append((ps, pe))
+    out = []
+    for n, (a, b) in enumerate(pieces, 1):
+        while b > a and not lines[b - 1].strip():
+            b -= 1
+        while a < b and not lines[a].strip():
+            a += 1
+        if b > a:
+            out.append({"start": a, "end": b, "path": unit["path"], "level": unit["level"],
+                        "part": (n, len(pieces))})
+    return out
+
+
+def merge_small(lines, units, min_chars, max_chars):
+    out, i = [], 0
+    while i < len(units):
+        cur = dict(units[i])
+        cur["also"] = []
+        while (size_of(lines, cur["start"], cur["end"]) < min_chars and i + 1 < len(units)
+               and not cur.get("part") and not units[i + 1].get("part")):
+            nxt = units[i + 1]
+            if size_of(lines, cur["start"], nxt["end"]) > max_chars:
+                break
+            cur["end"] = nxt["end"]
+            if nxt["path"] != cur["path"]:
+                cur["also"].append(nxt["path"])
+            i += 1
+        out.append(cur)
+        i += 1
+    if len(out) >= 2 and size_of(lines, out[-1]["start"], out[-1]["end"]) < min_chars:
+        prev, last = out[-2], out[-1]
+        if (not prev.get("part") and not last.get("part")
+                and size_of(lines, prev["start"], last["end"]) <= max_chars):
+            prev["end"] = last["end"]
+            if last["path"] != prev["path"]:
+                prev["also"].append(last["path"])
+            out.pop()
+    return out
+
+
+def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_chars):
+    lines = re.split(r"\r?\n", raw_text)
+    meta, body_start = split_frontmatter(lines)
+    first_h1 = next((clean(m.group(2)) for l in lines[body_start:]
+                     if (m := HEADING.match(l)) and len(m.group(1)) == 1), None)
+    title = clean(meta.get("title") or first_h1 or Path(source["path"]).stem)
+    flat = flatten(meta)
+    status, status_key = first_declared(flat, STATUS_KEYS)
+    approval, _ = first_declared(flat, ["review.approval_status"])
+    licence, licence_key = first_declared(flat, LICENCE_KEYS)
+    declared = {
+        "status": status,
+        "approval_status": approval,
+        "licence": licence,
+        "document_type": flat.get("document_type"),
+        "language": flat.get("language"),
+    }
+    gaps = [k for k, v in declared.items() if not v]
+    if "title" not in meta:
+        gaps.insert(0, "title")
+
+    units = []
+    for u in build_units(lines, body_start, title):
+        units.extend(split_unit(lines, u, max_chars))
+    units = merge_small(lines, units, min_chars, max_chars)
+
+    chunks = []
+    for n, u in enumerate(units, 1):
+        text = "\n".join(lines[u["start"]:u["end"]])
+        part = u.get("part")
+        chunks.append({
+            "chunk_id": "%s-%04d" % (source["id"], n),
+            "source_id": source["id"],
+            "source_path": source["path"],
+            "source_blob": source["git_blob"],
+            "source_revision": rev,
+            "source_repository": repo_name,
+            "title": title,
+            "document_type": declared["document_type"] or "unknown",
+            "language": declared["language"] or "unknown",
+            "heading_path": u["path"],
+            "also_covers": u["also"],
+            "part": {"index": part[0], "count": part[1]} if part else None,
+            "line_start": u["start"] + 1,
+            "line_end": u["end"],
+            "char_count": len(text),
+            "status": declared["status"] or "unknown",
+            "status_source_key": status_key,
+            "approval_status": declared["approval_status"] or "unknown",
+            "licence": declared["licence"] or "unknown",
+            "licence_source_key": licence_key,
+            "repository_licence": repo_licence,
+            "frontmatter_present": bool(meta),
+            "declared_metadata": flat,
+            "metadata_gaps": gaps,
+            "text": text,
+            "search_text": search_normalise(title + "\n" + " > ".join(u["path"]) + "\n\n" + text),
+        })
+    return chunks, meta, body_start, lines
+
+
+def verify_coverage(source, chunks, body_start, lines):
+    """Every non-blank body line sits in exactly one chunk and text is the exact slice."""
+    covered = {}
+    for c in chunks:
+        for ln in range(c["line_start"], c["line_end"] + 1):
+            if ln in covered:
+                raise SystemExit("%s: line %d in %s and %s" % (source["path"], ln, covered[ln], c["chunk_id"]))
+            covered[ln] = c["chunk_id"]
+        if c["text"] != "\n".join(lines[c["line_start"] - 1:c["line_end"]]):
+            raise SystemExit("%s: text mismatch in %s" % (source["path"], c["chunk_id"]))
+    missing = [i + 1 for i in range(body_start, len(lines)) if lines[i].strip() and (i + 1) not in covered]
+    if missing:
+        raise SystemExit("%s: %d non-blank lines uncovered, first at line %d" % (source["path"], len(missing), missing[0]))
+
+
+def parse_routing(agents_text, path_to_id):
+    out, in_section = [], False
+    for line in re.split(r"\r?\n", agents_text):
+        if line.startswith("## "):
+            in_section = line.strip() == "## Task-based source routing"
+            continue
+        if not in_section or not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 2 or cells[0] == "Task" or set(cells[0]) <= set("- :"):
+            continue
+        links = []
+        for ltitle, url in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", cells[1]):
+            p = unquote(url)
+            links.append({"title": clean(ltitle), "path": p, "source_id": path_to_id.get(p)})
+        out.append({"task": cells[0], "start_with": links,
+                    "unresolved_paths": [l["path"] for l in links if l["source_id"] is None]})
+    return out
+
+
+def build(root, inventory, min_chars, max_chars):
+    rev = inventory["source_revision"]
+    repo_name = inventory["source_repository"]
+    licence_text = git(root, "show", rev + ":LICENSE").decode("utf-8", "replace")
+    repo_licence = next((l.strip() for l in licence_text.splitlines() if l.strip()), "unknown")
+    repo_licence = "%s (repository LICENSE)" % repo_licence
+    all_chunks, per_source, keys_seen, texts = [], [], set(), {}
+    for source in inventory["sources"]:
+        raw = git(root, "cat-file", "blob", source["git_blob"]).decode("utf-8")
+        texts[source["path"]] = raw
+        chunks, meta, body_start, lines = chunk_source(source, raw, rev, repo_name, repo_licence, min_chars, max_chars)
+        verify_coverage(source, chunks, body_start, lines)
+        keys_seen.update(meta.keys())
+        per_source.append({"source_id": source["id"], "path": source["path"], "chunks": len(chunks),
+                           "frontmatter_present": bool(meta),
+                           "metadata_gaps": chunks[0]["metadata_gaps"] if chunks else []})
+        all_chunks.extend(chunks)
+    path_to_id = {s["path"]: s["id"] for s in inventory["sources"]}
+    agents_path = next(s["path"] for s in inventory["sources"] if s["path"] == "AGENTS.md")
+    routing = parse_routing(texts[agents_path], path_to_id)
+    sizes = [c["char_count"] for c in all_chunks]
+    manifest = {
+        "chunker_version": CHUNKER_VERSION,
+        "source_repository": repo_name,
+        "source_revision": rev,
+        "parameters": {"min_chars": min_chars, "max_chars": max_chars},
+        "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; "
+                          "surface status and approval_status with any answer.",
+        "corroboration_note": "Index these chunks or the compiled RAG_Reference.md, never both as independent evidence.",
+        "chunk_count": len(all_chunks),
+        "source_count": len(per_source),
+        "char_count": {"min": min(sizes), "median": int(statistics.median(sizes)), "max": max(sizes)},
+        "chunks_below_min": sum(1 for s in sizes if s < min_chars),
+        "chunks_above_max": sum(1 for s in sizes if s > max_chars),
+        "sources_without_frontmatter": sum(1 for s in per_source if not s["frontmatter_present"]),
+        "frontmatter_keys_seen": sorted(keys_seen),
+        "frontmatter_keys_carried_verbatim_only": sorted(keys_seen - NORMALISED_KEYS),
+        "routing_rows": len(routing),
+        "routing_unresolved": sum(len(r["unresolved_paths"]) for r in routing),
+        "per_source": per_source,
+    }
+    return all_chunks, manifest, routing
+
+
+def serialise(chunks, manifest, routing):
+    return {
+        "chunks.jsonl": "".join(json.dumps(c, ensure_ascii=False) + "\n" for c in chunks),
+        "chunk_manifest.json": json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        "task_routing.json": json.dumps(routing, ensure_ascii=False, indent=2) + "\n",
+    }
+
+
+def main():
+    here = Path(__file__).resolve().parent
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--repo", type=Path, default=here.parent, help="Git checkout (default: parent of this script's folder)")
+    ap.add_argument("--inventory", type=Path, default=None, help="Source_Inventory.json (default: next to this script)")
+    ap.add_argument("--out", type=Path, default=here, help="Output folder (default: next to this script)")
+    ap.add_argument("--min-chars", type=int, default=400)
+    ap.add_argument("--max-chars", type=int, default=3200)
+    ap.add_argument("--check", action="store_true", help="Compare regenerated output with files on disk")
+    args = ap.parse_args()
+    inv_path = args.inventory or (here / "Source_Inventory.json")
+    inventory = json.loads(inv_path.read_text(encoding="utf-8"))
+    outputs = serialise(*build(args.repo, inventory, args.min_chars, args.max_chars))
+    if args.check:
+        stale = [n for n, t in outputs.items() if not (args.out / n).exists()
+                 or (args.out / n).read_text(encoding="utf-8") != t]
+        if stale:
+            raise SystemExit("Out of date: " + ", ".join(stale))
+        print("Chunks, manifest and routing match the recorded sources.")
+        return
+    args.out.mkdir(parents=True, exist_ok=True)
+    for name, text in outputs.items():
+        (args.out / name).write_text(text, encoding="utf-8")
+    m = json.loads(outputs["chunk_manifest.json"])
+    print("Wrote %d chunks from %d sources (revision %s)." % (m["chunk_count"], m["source_count"], m["source_revision"][:8]))
+
+
+if __name__ == "__main__":
+    main()
