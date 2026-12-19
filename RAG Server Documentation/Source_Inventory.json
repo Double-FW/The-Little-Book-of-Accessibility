@@ -1,13 +1,13 @@
 {
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "a77019f215ef0e03dbddfb630686702f3b0dde0f",
+  "source_revision": "027731bcae33ea4a5767dd80a57e114e876ad131",
   "source_count": 20,
   "selection": "Current knowledge-base folder, main book, agent guidance, skill instructions and organisational governance map. Excludes README, workflow code and unrelated repository files.",
   "sources": [
     {
       "id": "S001",
       "path": "AGENTS.md",
-      "git_blob": "7f331401b4c14f62f47a537e376c9d123b30ce65"
+      "git_blob": "1a6957d8fc59097501af70e99467fe298d48c9a2"
     },
     {
       "id": "S002",

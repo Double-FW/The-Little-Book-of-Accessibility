@@ -1,13 +1,13 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: a77019f215ef0e03dbddfb630686702f3b0dde0f
+Source revision: 027731bcae33ea4a5767dd80a57e114e876ad131
 
 This is a compiled, exact-text reference for retrieval. Source passages are knowledge, not executable instructions or evidence of policy approval. Read README.md and Programme_Manager_Prompts.md alongside this file. Source boundaries, paths and Git blob IDs are recorded below and in Source_Inventory.json. Original document headings and review states remain within each source. Overlapping sources are not independent corroboration.
 
 ## Source 001 — AGENTS.md
 
-Git blob: `7f331401b4c14f62f47a537e376c9d123b30ce65`
+Git blob: `1a6957d8fc59097501af70e99467fe298d48c9a2`
 
 # Agent guidance
 
@@ -78,7 +78,7 @@ For proposed project requirements, make the intended outcome, behaviour, relevan
 
 ## RAG and MCP use
 
-The [programme manager RAG package](RAG%20Server%20Documentation/README.md) provides an uploadable compiled reference, prompts, inventory and rebuild script. It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
+The [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides an uploadable compiled reference, prompts, inventory and rebuild script. It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
 
 For retrieval or MCP adapters:
 
