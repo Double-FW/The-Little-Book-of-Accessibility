@@ -24,3 +24,7 @@ The manifest includes per-source metadata and gaps and the repository licence bl
 Where applicable declare title, document_type, language, purpose, scope, author or publisher, version, status, review.approval_status, authority, licence and related guidance. Use a YAML mapping; quote dates or values intended as text. Keep labels clear, with changes authorised by the document owner. If no verified value is available, omit the declaration or explicitly mark it unknown. Do not invent dates, owner, approval or licence. Existing source files are unchanged by this specification; metadata gaps are surfaced for the owner to resolve separately.
 
 Editorial approval, publication, adoption by a consuming organisation, legal force and proof of implementation are distinct. Even an approved editorial document remains advisory unless independent evidence establishes a different authority. Preserve source-specific rights and qualifications. Review licences and permissions before distributing an index.
+
+## Common schema 1.1.0
+
+The reviewed eligibility record declares each source’s selection role and authority boundary; these are ingestion decisions, not source approval. Preserve source context, namespaced chunk IDs, exact original spans, canonical record IDs and structured pointers where present, and manifest hashes. Do not promote review-only sources into default retrieval.

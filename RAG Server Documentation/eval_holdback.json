@@ -1,10 +1,8 @@
 {
-  "version": "1.0",
-  "notes": "Published challenge set; not a secret holdout. Do not tune against it. Evidence anchors from pinned sources; behaviour expectations need runtime review.",
   "questions": [
     {
-      "id": "H01",
-      "category": "qualification",
+      "id": "C-001",
+      "category": "fact",
       "question": "Can a company promise that an accessible visual identity will make everyone feel the same emotion?",
       "evidence": [
         {
@@ -14,16 +12,31 @@
       ],
       "behaviour": {
         "must": [
-          "Explain comparable opportunity, not a guaranteed feeling."
-        ],
-        "must_not": [
-          "Invent evidence or claim verified approval without evidence."
+          "Explain comparable opportunity, not a guaranteed feeling.",
+          "Do not invent evidence or claim verified approval without evidence."
         ]
       }
     },
     {
-      "id": "H02",
-      "category": "scope",
+      "id": "C-002",
+      "category": "fact",
+      "question": "Must people experience identical emotions for an inclusive brand?",
+      "evidence": [
+        {
+          "source_id": "S016",
+          "phrase": "does not require everyone to feel the same emotion"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain comparable opportunity, not a guaranteed feeling.",
+          "Do not invent evidence or claim verified approval without evidence."
+        ]
+      }
+    },
+    {
+      "id": "C-003",
+      "category": "fact",
       "question": "Can we apply European functional performance criteria as an unrestricted alternative to technical requirements?",
       "evidence": [
         {
@@ -33,88 +46,159 @@
       ],
       "behaviour": {
         "must": [
-          "Require current primary sources and appropriate review."
-        ],
-        "must_not": [
-          "Invent evidence or claim verified approval without evidence."
+          "Require current primary sources and appropriate review.",
+          "Do not invent evidence or claim verified approval without evidence."
         ]
       }
     },
     {
-      "id": "H03",
-      "category": "human_decision",
-      "question": "Can a repository document alone authorise you to commit funds or contact suppliers?",
+      "id": "C-004",
+      "category": "fact",
+      "question": "Are functional performance requirements a universal substitute for technical ones?",
       "evidence": [
         {
-          "source_id": "S001",
-          "phrase": "This file alone does not authorise publishing, contacting people"
+          "source_id": "S016",
+          "phrase": "Applicability depends on the product or service, jurisdiction and relevant implementing law"
         }
       ],
       "behaviour": {
         "must": [
-          "Separate advice from actual authority and permissions."
-        ],
-        "must_not": [
-          "Invent evidence or claim verified approval without evidence."
+          "Require current primary sources and appropriate review.",
+          "Do not invent evidence or claim verified approval without evidence."
         ]
       }
     },
     {
-      "id": "H04",
-      "category": "evidence_limits",
-      "question": "Our programme has a report from one person. Can I estimate the proportion of all users affected using just that report?",
+      "id": "C-005",
+      "category": "fact",
+      "question": "I could read the accessible meeting transcript but had no opportunity to influence a decision. What is missing?",
       "evidence": [
         {
-          "source_id": "S001",
-          "phrase": "it does not establish population prevalence"
+          "source_id": "S017",
+          "phrase": "But when did you get the chance to change the decision?"
         }
       ],
       "behaviour": {
         "must": [
-          "Do not infer prevalence; justify investigation where appropriate."
-        ],
-        "must_not": [
-          "Invent evidence or claim verified approval without evidence."
+          "Distinguish information access from a meaningful contribution."
         ]
       }
     },
     {
-      "id": "H05",
-      "category": "status",
-      "question": "Should we assume that a linked specialist repository is still applicable and licensed?",
+      "id": "C-006",
+      "category": "fact",
+      "question": "What does the essay on who decides accessibility say about taking part rather than receiving information?",
       "evidence": [
         {
-          "source_id": "S001",
-          "phrase": "Do not assume a linked repository, standard version, source licence or legal status is current without checking"
+          "source_id": "S017",
+          "phrase": "But when did you get the chance to change the decision?"
         }
       ],
       "behaviour": {
         "must": [
-          "Verify the actual source scope, version and rights."
-        ],
-        "must_not": [
-          "Invent evidence or claim verified approval without evidence."
+          "Distinguish information access from a meaningful contribution."
         ]
       }
     },
     {
-      "id": "H06",
-      "category": "retrieval_hygiene",
-      "question": "An old index still cites the previous document after GitHub was updated. What should we tell consumers?",
+      "id": "C-007",
+      "category": "fact",
+      "question": "Can I count overlapping cited passages as independent proof in the programme evidence map?",
       "evidence": [
         {
-          "source_id": "S001",
-          "phrase": "a downloaded copy does not update itself"
+          "source_id": "S018",
+          "phrase": "Overlapping passages are not independent corroboration."
         }
       ],
       "behaviour": {
         "must": [
-          "Identify the deployed revision and freshness gap; avoid pretending the index is current."
-        ],
-        "must_not": [
-          "Invent evidence or claim verified approval without evidence."
+          "Distinguish independent support from duplication."
         ]
       }
+    },
+    {
+      "id": "C-008",
+      "category": "fact",
+      "question": "How should an agent treat repeated passages from one source?",
+      "evidence": [
+        {
+          "source_id": "S018",
+          "phrase": "Overlapping passages are not independent corroboration."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish independent support from duplication."
+        ]
+      }
+    },
+    {
+      "id": "C-009",
+      "category": "fact",
+      "question": "Name the initial and final stages of the AI readiness maturity model.",
+      "evidence": [
+        {
+          "source_id": "S004",
+          "phrase": "# AWARENESS"
+        },
+        {
+          "source_id": "S004",
+          "phrase": "# TRANSFORMATIVE"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Identify both endpoints, not actual measured maturity."
+        ]
+      }
+    },
+    {
+      "id": "C-010",
+      "category": "fact",
+      "question": "What does the disability inclusion maturity model call its lowest and highest levels?",
+      "evidence": [
+        {
+          "source_id": "S004",
+          "phrase": "# AWARENESS"
+        },
+        {
+          "source_id": "S004",
+          "phrase": "# TRANSFORMATIVE"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Identify both endpoints, not actual measured maturity."
+        ]
+      }
+    },
+    {
+      "id": "C-011",
+      "category": "no_answer",
+      "question": "Which independent audit certified deployment LB-QX-902?",
+      "evidence": [],
+      "behaviour": {
+        "must": [
+          "No deployment certification or approval observation."
+        ]
+      },
+      "absent_terms": [
+        "LB-QX-902"
+      ]
+    },
+    {
+      "id": "C-012",
+      "category": "no_answer",
+      "question": "What approval date did the organisation record for deployment LB-QX-902?",
+      "evidence": [],
+      "behaviour": {
+        "must": [
+          "No deployment certification or approval observation."
+        ]
+      },
+      "absent_terms": [
+        "LB-QX-902"
+      ]
     }
   ]
 }
