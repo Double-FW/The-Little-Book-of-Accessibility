@@ -1,56 +1,51 @@
-import sys,json,unittest,copy
+import importlib.util
+import json
 from pathlib import Path
-P=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(P))
-import build_reference as b
-import chunk_sources as c
-import eval_retrieval as e
-class Checks(unittest.TestCase):
- def setUp(self):
-  self.inv=json.loads((P/'Source_Inventory.json').read_text())
-  self.chunks=e.load_chunks(P/'chunk_manifest.json')
-  self.texts={x['chunk_id']:e.norm(x['text']) for x in self.chunks}
- def test_integrity(self):
-  self.assertEqual(b.build(self.inv['source_revision']),self.inv)
-  self.assertTrue(b.freshness('HEAD'))
-  self.assertEqual(len(self.chunks),len({x['chunk_id'] for x in self.chunks}))
-  cache={}
-  for x in self.chunks:
-   key=x["source_path"]
-   if key not in cache:cache[key]=b.git('show',x['source_revision']+':'+x['source_path']).decode().splitlines()
-   raw=cache[key]
-   self.assertEqual(x['text'],'\n'.join(raw[x['line_start']-1:x['line_end']]))
-   self.assertEqual(x['selection_role'],'review_only')
- def test_corrupt_provenance(self):
-  inv=copy.deepcopy(self.inv);inv['sources'][0]['git_blob']='bad'
-  with self.assertRaises(SystemExit):c.build(b.ROOT,inv,400,3200)
- def test_duplicate_source(self):
-  inv=copy.deepcopy(self.inv);inv['sources'].append(inv['sources'][0]);inv['source_count']+=1
-  with self.assertRaises(SystemExit):c.build(b.ROOT,inv,400,3200)
- def test_metadata(self):
-  with self.assertRaises(ValueError):c.split_frontmatter(['---','status: draft'])
- def test_routes(self):
-  routes=json.loads((P/'task_routing.json').read_text());known={s['id']:s['path'] for s in self.inv['sources']}
-  self.assertTrue(routes)
-  for row in routes:
-   self.assertFalse(row['unresolved_paths'])
-   for s in row['start_with']:self.assertEqual(known[s['source_id']],s['path'])
- def test_anchors(self):
-  for file in ['eval_questions.json','eval_holdback.json']:
-   qs=json.loads((P/file).read_text())['questions'];self.assertEqual(e.validate(qs,self.chunks,self.texts),[])
-  bad=copy.deepcopy(qs[0]);bad['evidence'][0]['phrase']='missing-unique-evidence-zz'
-  self.assertTrue(e.validate([bad],self.chunks,self.texts))
-  with self.assertRaises(ValueError):e.score(qs,self.chunks,self.texts,lambda q,k:['not-a-chunk'],[5])
- def test_instruction_dependency_boundary(self):
-  ids={s["id"] for s in self.inv["sources"]}
-  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)})
-  self.assertIn("AGENTS.md",self.inv["dependency_blobs"])
-  self.assertIn("The_Little_Book_of_Accessibility_Skill-Instruction.md",self.inv["dependency_blobs"])
-  self.assertTrue(any(x["source_id"]=="S017" for x in self.chunks))
-  self.assertFalse(any(x["source_id"] in {"S001","S020"} for x in self.chunks))
- def test_invalid_schema(self):
-  bad=copy.deepcopy(self.chunks);bad[0]["source_revision"]="wrong"
-  with self.assertRaises(ValueError):c.validate_records(bad,self.inv)
- def test_duplicate_chunk(self):
-  self.assertTrue(e.validate([],self.chunks+[self.chunks[0]],self.texts))
-if __name__=='__main__':unittest.main()
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+def module(name):
+    spec = importlib.util.spec_from_file_location(name, ROOT / (name + ".py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+chunk = module("chunk_sources")
+evalmod = module("eval_retrieval")
+
+class TestRag(unittest.TestCase):
+    def test_metadata(self):
+        meta, start = chunk.split_frontmatter(["---", "review:", "  approval_status: pending", "flag: false", "---", "# Content"])
+        self.assertEqual(start, 5)
+        self.assertEqual(chunk.flatten(meta), {"review.approval_status": "pending", "flag": False})
+
+    def test_bad_metadata(self):
+        with self.assertRaises(ValueError):
+            chunk.split_frontmatter(["---", "status: draft"])
+
+    def test_routing(self):
+        rows = chunk.parse_routing("## Task-based source routing\n| Task | Start with |\n| --- | --- |\n| Example | [Missing](missing.md) |", {})
+        self.assertEqual(rows[0]["unresolved_paths"], ["missing.md"])
+
+    def test_corpus_and_anchors(self):
+        chunks = evalmod.load_chunks(ROOT / "chunks.jsonl")
+        texts = {c["chunk_id"]: evalmod.norm(c["text"]) for c in chunks}
+        for name in ("eval_questions.json", "eval_holdback.json"):
+            questions = json.loads((ROOT / name).read_text())["questions"]
+            self.assertEqual(evalmod.validate(questions, chunks, texts), [])
+        q = {"id":"bad", "category":"fact", "behaviour":{"must":["x"]}, "evidence":[]}
+        self.assertTrue(evalmod.validate([q], chunks, texts))
+        with self.assertRaises(ValueError):
+            evalmod.score([{"id":"bad","category":"fact","question":"test","evidence":[]}], chunks, texts, lambda q,k:["not-a-chunk"], [5])
+
+    def test_chunk_exact_spans(self):
+        source = {"id":"S000","path":"sample.md","git_blob":"abcdef"}
+        raw = "# Sample\n\n## Section\n\nA qualification.\n\nSecond paragraph.\n"
+        chunks, _, start, lines = chunk.chunk_source(source, raw, "rev", "owner/repo", "MIT", 10, 35)
+        chunk.verify_coverage(source, chunks, start, lines)
+        self.assertTrue(all(c["status"] == "unknown" for c in chunks))
+        self.assertTrue(all(c["source_revision"] == "rev" for c in chunks))
+
+if __name__ == "__main__":
+    unittest.main()

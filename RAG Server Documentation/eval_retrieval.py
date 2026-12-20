@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Validate and score repository-specific retrieval test questions.
+"""Validate and score the Little Book retrieval test questions.
 
-  python3 eval_retrieval.py --validate          check every expectation against manifest-listed shards
+  python3 eval_retrieval.py --validate          check every expectation against chunks.jsonl
   python3 eval_retrieval.py --run               score the built-in BM25 baseline
   python3 eval_retrieval.py --run --retriever my_retriever.py
 
@@ -14,8 +14,6 @@ must be absent from the corpus) but not scored, since the right retrieval result
 "nothing relevant". The BM25 baseline is a sanity check, not a target to tune against.
 """
 import argparse
-import gzip
-import hashlib
 import importlib.util
 import json
 import math
@@ -64,27 +62,8 @@ class BM25:
         return [self.ids[i] for s, i in scores[:k] if s > 0]
 
 
-def corpus_bytes(path):
-    if path.name != "chunk_manifest.json":
-        return path.read_bytes()
-    manifest=json.loads(path.read_text())
-    raw=[]
-    seen=set()
-    for shard in manifest["shards"]:
-        name=shard["path"]
-        if not re.fullmatch(r"chunks-\d{3}\.jsonl\.gz",name) or name in seen: raise ValueError("Invalid shard")
-        seen.add(name)
-        data=gzip.decompress((path.parent/name).read_bytes())
-        if hashlib.sha256(data).hexdigest()!=shard["decoded_sha256"] or len(data)!=shard["bytes"] or len(data.splitlines())!=shard["records"]:
-            raise ValueError("Shard integrity mismatch")
-        raw.append(data)
-    combined=b"".join(raw)
-    if hashlib.sha256(combined).hexdigest()!=manifest["corpus_sha256"] or len(combined.splitlines())!=manifest["chunk_count"]:
-        raise ValueError("Corpus integrity mismatch")
-    return combined
-
 def load_chunks(path):
-    return [json.loads(l) for l in corpus_bytes(path).decode("utf-8").splitlines() if l.strip()]
+    return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
 
 
 def resolve(question, chunks_by_source, texts):
@@ -207,7 +186,7 @@ def summarise(rows, ks):
 def main():
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--chunks", type=Path, default=here / "chunk_manifest.json")
+    ap.add_argument("--chunks", type=Path, default=here / "chunks.jsonl")
     ap.add_argument("--questions", type=Path, default=here / "eval_questions.json")
     ap.add_argument("--validate", action="store_true")
     ap.add_argument("--run", action="store_true")

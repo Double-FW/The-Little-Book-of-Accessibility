@@ -1,213 +1,108 @@
 {
-  "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "c1b46ab23da68dc00ba3401fedc9797f6d5efa5f",
-  "source_count": 18,
-  "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
+  "source_revision": "c3cf35080098f29f10bdb06fbc666e0c6b77fcd3",
+  "source_count": 20,
+  "selection": "Current knowledge-base folder, main book, agent guidance, skill instructions and organisational governance map. Excludes README, workflow code and unrelated repository files.",
   "sources": [
+    {
+      "id": "S001",
+      "path": "AGENTS.md",
+      "git_blob": "f246a9a1b84cd03f9e67b83fa5f1f0199c222abc"
+    },
     {
       "id": "S002",
       "path": "Knowledge Base Documents/A Designed Experience for Everyone.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "886ed599b42078d6f6421e76de6eee10fd43ba4a"
     },
     {
       "id": "S003",
       "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "30b0a905cd1a55416bf6f4ed3fb98d7231be5a57"
     },
     {
       "id": "S004",
       "path": "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
-      "kind": "markdown",
-      "authority": "Historical five-level strategic overview; use the current specialist maturity model for assessment",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "d9cf243a826549a0173a1e4febd5951c9b10bd86"
     },
     {
       "id": "S005",
       "path": "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "4872bb2ea20af1e13ef32c5516d463f706836d13"
     },
     {
       "id": "S006",
       "path": "Knowledge Base Documents/Cognitive Design Principles.md",
-      "kind": "markdown",
-      "authority": "Historical/general cognitive design guidance; use current Cognitive UX specialist evidence for detailed questions",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "25ff25cf4bcaf62986606cc29dc55d6cb7d1963f"
     },
     {
       "id": "S007",
       "path": "Knowledge Base Documents/Culture Eats Compliance for Breakfast.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "7e58fb5fe7733ded077f34f80a0ebda89d6a0cb5"
     },
     {
       "id": "S008",
       "path": "Knowledge Base Documents/Design_Strategy.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "ae68b1b9c4704ebb5bc0371a23f51fe50c3aaeff"
     },
     {
       "id": "S009",
       "path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "4214da2ac0b15da645fd31c50af8ba6dd91d7eea"
     },
     {
       "id": "S010",
       "path": "Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "78cddcf10e6f862ad56ffe635a18a30e6a175634"
     },
     {
       "id": "S011",
       "path": "Knowledge Base Documents/Inclusive_Design_Management.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "0bf88ae7387fc4fa7aa7163cf369ad9486d8bbbc"
     },
     {
       "id": "S012",
       "path": "Knowledge Base Documents/Inclusive_Design_Thinking.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "e76ad57426e47c77295142ccac82c7aa8f733744"
     },
     {
       "id": "S013",
       "path": "Knowledge Base Documents/Little Book Lesson Coverage Map.md",
-      "kind": "markdown",
-      "authority": "Navigation and lesson coverage map; links do not establish completed delivery",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "c8a1efbc32d9c6f5ad6a2ab96433cbf2d03231c3"
     },
     {
       "id": "S014",
       "path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "a4a748d50622764d5f3708916e41ff33eb6c8f89"
     },
     {
       "id": "S015",
       "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "e73e19a56a73b72468bef57ef31cc51886d2b0c9"
     },
     {
       "id": "S016",
       "path": "Knowledge Base Documents/Principles.md",
-      "kind": "markdown",
-      "authority": "Cross-framework explanatory guidance, not amendments to WCAG or legal requirements",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "e6837acd5326592dd4de144cf085f6e84eab9954"
     },
     {
       "id": "S017",
       "path": "Knowledge Base Documents/Who gets to decide what accessibility is for?",
-      "kind": "markdown",
-      "authority": "Advisory programme or design guidance; confirm local applicability and current evidence",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "3f8f750f35664e36d119e63c82610157aa445d51"
     },
     {
       "id": "S018",
       "path": "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
-      "kind": "markdown",
-      "authority": "Proposed programme and agent workflow routing; not an executable or adopted operating model",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "0088053acfb2f291d401a3df7b0c519c997d5f2f"
     },
     {
       "id": "S019",
       "path": "The_Little_Book_Of_Accessibility_Thinking.md",
-      "kind": "markdown",
-      "authority": "Main authored book and reflective examples; not observed evidence of a new host service",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
       "git_blob": "b9e6622d91f12c422620b85799ed80eae1599c57"
+    },
+    {
+      "id": "S020",
+      "path": "The_Little_Book_of_Accessibility_Skill-Instruction.md",
+      "git_blob": "84770d9eb44c8d990126ac2d746a79bcef5f2e2e"
     }
-  ],
-  "dependency_blobs": {
-    "AGENTS.md": "f246a9a1b84cd03f9e67b83fa5f1f0199c222abc",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "84770d9eb44c8d990126ac2d746a79bcef5f2e2e",
-    "huggingface/export-config.json": "f2b92556fa15c90ddc806e98017fc06d37855929"
-  },
-  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+  ]
 }
