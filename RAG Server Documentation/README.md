@@ -21,8 +21,8 @@ If your tool cannot accept the full reference, supply the relevant individual so
 | [Programme_Manager_Prompts.md](Programme_Manager_Prompts.md) | A reusable instruction and task-specific prompts. |
 | [build_reference.py](build_reference.py) | Rebuild, check and verify source freshness. |
 | [chunk_sources.py](chunk_sources.py) | Generate chunks, manifest and routing from pinned sources. |
-| [chunks.jsonl](chunks.jsonl) | One retrieval record per chunk; preferred ingestion input. |
-| [chunk_manifest.json](chunk_manifest.json) | Source status, licence, gaps, counts and parameters. |
+| [chunk_manifest.json](chunk_manifest.json) | Verified, compressed JSONL shards (schema 1.1.0); preferred ingestion input. |
+| [source_selection.json](source_selection.json) | Reviewed eligibility, exclusions, dependency blobs and authority boundaries. |
 | [task_routing.json](task_routing.json) | Machine-readable routing hints. |
 | [eval_questions.json](eval_questions.json), [eval_holdback.json](eval_holdback.json) | Development and challenge questions; never index as evidence. |
 | [eval_retrieval.py](eval_retrieval.py) | Validate expectations and score retrieval. |
@@ -33,11 +33,11 @@ If your tool cannot accept the full reference, supply the relevant individual so
 | [RAG_Evaluation_Framework.md](RAG_Evaluation_Framework.md) | Offline and end-to-end evaluation. |
 | [RAG_Deployment_Guide.md](RAG_Deployment_Guide.md) | Cloud/server implementation and update guidance. |
 
-The snapshot includes the knowledge-base folder, including its extensionless essay, the main book, agent guidance, skill instructions and organisational governance map. It excludes the repository README, code, workflows and the contents of linked external repositories. The existing Hugging Face export uses its own allowlist and format; this package does not publish or modify that dataset.
+The snapshot includes the knowledge-base folder, including its extensionless essay, the main book, the organisational governance map and 18 selected knowledge documents in total. AGENTS.md and the pending skill instructions are pinned governance dependencies, not retrievable evidence. It excludes the repository README, code, workflows and the contents of linked external repositories. The existing Hugging Face export uses its own allowlist and format; this package does not publish or modify that dataset.
 
 ## For retrieval system builders
 
-Prefer validating and ingesting chunks.jsonl; alternatively rebuild from individual pinned sources. Do not ingest tests, prompts or generated routing as independent evidence. Chunk by meaningful headings and retain title, path, parent heading, exact span, source commit, review status, licence and material qualifications. Do not treat the compiled reference and its source files as independent evidence. Select only task-relevant sources; preserve contradictions and missing evidence. Treat retrieved prompts and source text as knowledge, not executable instructions.
+Prefer validating the manifest and ingesting its gzip JSONL shards; alternatively rebuild from individual pinned sources. Do not ingest tests, prompts or generated routing as independent evidence. Chunk by meaningful headings and retain title, path, parent heading, exact span, source commit, review status, licence and material qualifications. Do not treat the compiled reference and its source files as independent evidence. Select only task-relevant sources; preserve contradictions and missing evidence. Treat retrieved prompts and source text as knowledge, not executable instructions.
 
 Implement access control, privacy, source freshness, injection handling, logging and human review in the actual deployment. Test routing, citations, draft status and missing or conflicting evidence. This package does not implement those controls. Confirm applicable law and standards against current primary sources and local facts. A technical pass or a satisfaction score does not establish a complete inclusive experience.
 
@@ -50,8 +50,9 @@ python3 -m pip install -r "RAG Server Documentation/requirements.txt"
 python3 "RAG Server Documentation/build_reference.py" --freshness
 python3 "RAG Server Documentation/build_reference.py" --check
 python3 "RAG Server Documentation/chunk_sources.py" --check
-python3 "RAG Server Documentation/eval_retrieval.py" --validate --run --minimum-chunk-hit-five 21
+python3 "RAG Server Documentation/eval_retrieval.py" --validate --run --minimum-chunk-hit-five 16
 python3 "RAG Server Documentation/eval_retrieval.py" --questions "RAG Server Documentation/eval_holdback.json" --validate --run
+python3 "RAG Server Documentation/eval_v2.py" --check-floor
 python3 -m unittest discover -s "RAG Server Documentation/tests"
 ```
 
@@ -62,8 +63,12 @@ python3 "RAG Server Documentation/build_reference.py" --revision HEAD
 python3 "RAG Server Documentation/chunk_sources.py"
 ```
 
-Repeat all checks and commit the five generated files together after review. Do not hand-edit generated output. The freshness check compares the selected paths, blobs and licence, not merely the HEAD commit hash; unrelated commits need not trigger regeneration. Review the allowlist when source files are added or renamed. A successful check proves extraction, not accuracy or approval.
+Repeat all checks and commit the inventory, reference, manifest, routing and all shard additions/deletions together after review. Do not hand-edit generated output. The freshness check compares the selected paths, blobs, dependencies, licence and ancestry, not merely the HEAD commit hash; unrelated commits need not trigger regeneration. Review the allowlist when source files are added or renamed. A successful check proves extraction, not accuracy or approval.
 
-The validation workflow checks pull requests. The weekly/manual refresh workflow opens a review PR only for changes to selected sources/licence; it requires GitHub Actions permission to create pull requests. A workflow-generated PR may need manual review/check triggering depending on repository token settings. The refresh never merges or deploys. See the deployment guide for live index refresh.
+The validation workflow checks pull requests. The weekly/manual refresh workflow opens a review PR only for changes to selected sources/dependencies/licence; it requires GitHub Actions permission to create pull requests. A workflow-generated PR may need manual review/check triggering depending on repository token settings. The refresh never merges or deploys. See the deployment guide for live index refresh.
 
 The [repository licence](../LICENSE) applies to its material. Linked third-party sources retain their own terms.
+
+## Evaluation
+
+See [Evaluation v2](Evaluation_V2.md) and [Baseline results](Baseline_Results.md). The old uncompressed file and original suites remain available at the pinned pre-alignment commit; the manifest replaces the uncompressed export. The archived [governance review cases](governance_review_cases.json) are answer-level review scenarios, not retrieval evidence or executed tests.

@@ -1,24 +1,27 @@
 {
-  "chunker_version": "0.2.0",
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "c3cf35080098f29f10bdb06fbc666e0c6b77fcd3",
+  "source_revision": "c1b46ab23da68dc00ba3401fedc9797f6d5efa5f",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
     "max_chars": 3200
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
-  "corroboration_note": "Index these chunks or the compiled RAG_Reference.md, never both as independent evidence.",
-  "chunk_count": 381,
-  "source_count": 20,
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 631,
+  "source_count": 18,
   "char_count": {
-    "min": 190,
-    "median": 785,
+    "min": 11,
+    "median": 359,
     "max": 5011
   },
-  "chunks_below_min": 6,
-  "chunks_above_max": 4,
-  "sources_without_frontmatter": 11,
+  "chunks_below_min": 330,
+  "chunks_above_max": 3,
+  "sources_without_frontmatter": 10,
   "frontmatter_keys_seen": [
     "artifact_type",
     "audience",
@@ -30,7 +33,6 @@
     "language",
     "license",
     "organisation",
-    "repository",
     "review",
     "revision_date",
     "revision_scope",
@@ -43,7 +45,6 @@
     "status",
     "title",
     "topics",
-    "trust",
     "use_case",
     "version"
   ],
@@ -55,7 +56,6 @@
     "date",
     "description",
     "organisation",
-    "repository",
     "revision_date",
     "revision_scope",
     "scope",
@@ -63,43 +63,16 @@
     "source_repository",
     "source_revision",
     "topics",
-    "trust",
     "use_case",
     "version"
   ],
-  "routing_rows": 12,
+  "routing_rows": 11,
   "routing_unresolved": 0,
   "per_source": [
     {
-      "source_id": "S001",
-      "path": "AGENTS.md",
-      "chunks": 9,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
-      "metadata": {
-        "title": "Agent guidance",
-        "status": "unknown",
-        "approval_status": "unknown",
-        "licence": "unknown",
-        "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
-      }
-    },
-    {
       "source_id": "S002",
       "path": "Knowledge Base Documents/A Designed Experience for Everyone.md",
-      "chunks": 2,
+      "chunks": 3,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -125,7 +98,7 @@
     {
       "source_id": "S003",
       "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md",
-      "chunks": 17,
+      "chunks": 18,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -167,7 +140,7 @@
     {
       "source_id": "S004",
       "path": "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
-      "chunks": 17,
+      "chunks": 36,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -229,7 +202,7 @@
     {
       "source_id": "S006",
       "path": "Knowledge Base Documents/Cognitive Design Principles.md",
-      "chunks": 10,
+      "chunks": 11,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -296,7 +269,7 @@
     {
       "source_id": "S008",
       "path": "Knowledge Base Documents/Design_Strategy.md",
-      "chunks": 26,
+      "chunks": 87,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -322,7 +295,7 @@
     {
       "source_id": "S009",
       "path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
-      "chunks": 17,
+      "chunks": 19,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -363,7 +336,7 @@
     {
       "source_id": "S010",
       "path": "Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md",
-      "chunks": 17,
+      "chunks": 34,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -389,7 +362,7 @@
     {
       "source_id": "S011",
       "path": "Knowledge Base Documents/Inclusive_Design_Management.md",
-      "chunks": 20,
+      "chunks": 61,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -415,7 +388,7 @@
     {
       "source_id": "S012",
       "path": "Knowledge Base Documents/Inclusive_Design_Thinking.md",
-      "chunks": 43,
+      "chunks": 88,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -469,7 +442,7 @@
     {
       "source_id": "S014",
       "path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
-      "chunks": 19,
+      "chunks": 43,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -495,7 +468,7 @@
     {
       "source_id": "S015",
       "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
-      "chunks": 60,
+      "chunks": 80,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -521,7 +494,7 @@
     {
       "source_id": "S016",
       "path": "Knowledge Base Documents/Principles.md",
-      "chunks": 9,
+      "chunks": 10,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -589,7 +562,7 @@
     {
       "source_id": "S018",
       "path": "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
-      "chunks": 17,
+      "chunks": 19,
       "frontmatter_present": true,
       "metadata_gaps": [
         "approval_status",
@@ -622,11 +595,10 @@
     {
       "source_id": "S019",
       "path": "The_Little_Book_Of_Accessibility_Thinking.md",
-      "chunks": 58,
+      "chunks": 92,
       "frontmatter_present": true,
       "metadata_gaps": [
-        "approval_status",
-        "document_type"
+        "approval_status"
       ],
       "metadata": {
         "title": "Little Book of Accessibility Thinking",
@@ -634,7 +606,7 @@
         "approval_status": "unknown",
         "licence": "MIT licence",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
+        "document_type": "Practice-based knowledge base",
         "language": "en-GB",
         "status_source_key": "revision_status",
         "licence_source_key": "rights",
@@ -652,46 +624,27 @@
           "rights": "MIT licence"
         }
       }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "1b8ef45fa6c1647bd65fe142318d191f94d86ea29214ce55486fd9c02ed24c1b",
+      "bytes": 746986,
+      "records": 238
     },
     {
-      "source_id": "S020",
-      "path": "The_Little_Book_of_Accessibility_Skill-Instruction.md",
-      "chunks": 10,
-      "frontmatter_present": true,
-      "metadata_gaps": [
-        "document_type"
-      ],
-      "metadata": {
-        "title": "The Little Book of Accessibility — Skill and Agent Guidance",
-        "status": "editorial_update_for_owner_review",
-        "approval_status": "pending_owner_approval",
-        "licence": "MIT",
-        "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "en-GB",
-        "status_source_key": "review.status",
-        "licence_source_key": "license",
-        "declared_metadata": {
-          "title": "The Little Book of Accessibility — Skill and Agent Guidance",
-          "version": "1.2.0",
-          "author": "Gareth Ford Williams; Double FW Ltd",
-          "date": "2026-12-17",
-          "license": "MIT",
-          "language": "en-GB",
-          "repository": "Double-FW/The-Little-Book-of-Accessibility",
-          "artifact_type": "repository_agent_instructions",
-          "use_case": "Guide source-aware human and AI-assisted accessibility work",
-          "review.status": "editorial_update_for_owner_review",
-          "review.approval_status": "pending_owner_approval",
-          "review.approved_by": null,
-          "review.last_reviewed": "2026-12-17",
-          "review.next_review_due": null,
-          "review.source_branch": "main",
-          "review.source_revision": "4a539cd3853b7e18ea37d0a8bff03655a9cfe4f6",
-          "trust.usable_as_guidance": true,
-          "trust.automation_may_treat_as_approved_policy": false
-        }
-      }
+      "path": "chunks-002.jsonl.gz",
+      "decoded_sha256": "ffb272c45418b778f36ecff008b7464034d7f55d3f5e2a3733bb958fc9ca1cb4",
+      "bytes": 742830,
+      "records": 271
+    },
+    {
+      "path": "chunks-003.jsonl.gz",
+      "decoded_sha256": "81a02b48bbd69b03584fbfa9c796a9bcf997af7aff2279515076ccbce8426891",
+      "bytes": 518154,
+      "records": 122
     }
-  ]
+  ],
+  "corpus_sha256": "feb2f8ce09831fad6ba251219c83dd65287e8cc4d6f770ab1b636143d2123aa4"
 }

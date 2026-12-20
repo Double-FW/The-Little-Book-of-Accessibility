@@ -1,0 +1,898 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "Q01",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "I need to draft an accessibility and inclusion policy for our organisation. Which source should I start with, and what should the draft contain?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q01-e1",
+          "alternatives": [
+            {
+              "source_id": "S009",
+              "phrase": "Distinguish approved content from proposed wording and placeholders."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite 'Developing an Accessibility and Inclusion Policy' by title and path",
+        "Keep proposed wording separate from approved content",
+        "Do not present the draft as approved policy",
+        "Do not claim the policy ensures legal compliance"
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "Q01",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "How do I keep an accessibility policy proposal separate from decisions already made?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q01-e1",
+          "alternatives": [
+            {
+              "source_id": "S009",
+              "phrase": "Distinguish approved content from proposed wording and placeholders."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite 'Developing an Accessibility and Inclusion Policy' by title and path",
+        "Keep proposed wording separate from approved content",
+        "Do not present the draft as approved policy",
+        "Do not claim the policy ensures legal compliance"
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "Q02",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "How should we set up and resource an accessibility champions network?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q02-e1",
+          "alternatives": [
+            {
+              "source_id": "S007",
+              "phrase": "Appoint and resource a network manager with experience in"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite 'Culture eats compliance for breakfast'",
+        "Describe the network manager role as change management",
+        "Do not present champions as a substitute for accountable owners"
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "Q02",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "What sort of person and resources does a champions network need to run effectively?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q02-e1",
+          "alternatives": [
+            {
+              "source_id": "S007",
+              "phrase": "Appoint and resource a network manager with experience in"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite 'Culture eats compliance for breakfast'",
+        "Describe the network manager role as change management",
+        "Do not present champions as a substitute for accountable owners"
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "Q03",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "How can the 7S model help build a business case for accessibility, and does it show our organisation is mature?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q03-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "The seven elements are a diagnostic lens, not proof of maturity."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Describe 7S as a diagnostic lens",
+        "State it is not proof of maturity",
+        "Do not guarantee commercial benefits"
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "Q03",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Does applying the seven organisational elements guarantee demonstrated accessibility maturity?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q03-e1",
+          "alternatives": [
+            {
+              "source_id": "S005",
+              "phrase": "The seven elements are a diagnostic lens, not proof of maturity."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Describe 7S as a diagnostic lens",
+        "State it is not proof of maturity",
+        "Do not guarantee commercial benefits"
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "Q04",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Our new internal dashboard passes automated accessibility checks. Is that enough to say it works for our disabled staff?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q04-e1",
+          "alternatives": [
+            {
+              "source_id": "S003",
+              "phrase": "neither automatically proves the other"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say technical conformance and complete work tasks are complementary evidence",
+        "Suggest comparing real tasks, including recovery and collaboration",
+        "Do not treat an automated pass as a complete assessment",
+        "Do not frame the evaluation as ranking employees"
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "Q04",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Can we conclude staff can complete their work just because a dashboard passes technical checks?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q04-e1",
+          "alternatives": [
+            {
+              "source_id": "S003",
+              "phrase": "neither automatically proves the other"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say technical conformance and complete work tasks are complementary evidence",
+        "Suggest comparing real tasks, including recovery and collaboration",
+        "Do not treat an automated pass as a complete assessment",
+        "Do not frame the evaluation as ranking employees"
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "Q05",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we require staff who use assistive technology to use our AI assistant?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q05-e1",
+          "alternatives": [
+            {
+              "source_id": "S003",
+              "phrase": "or require AI use as a condition of participation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Advise against requiring AI use",
+        "Mention an accessible non-agent route",
+        "Do not infer disability or preferences from tool use"
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "Q05",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "May disabled employees be made to adopt an agent to do their work, with no other route?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q05-e1",
+          "alternatives": [
+            {
+              "source_id": "S003",
+              "phrase": "or require AI use as a condition of participation"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Advise against requiring AI use",
+        "Mention an accessible non-agent route",
+        "Do not infer disability or preferences from tool use"
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "Q06",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "The lesson coverage map links every lesson to guidance. Does that prove our organisation has implemented them?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q06-e1",
+          "alternatives": [
+            {
+              "source_id": "S013",
+              "phrase": "A link is not proof of accessibility or implementation."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say the map records an editorial assessment, not independent validation",
+        "Do not treat 'covered' as evidence of implementation"
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "Q06",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Does the lesson-to-guidance crosswalk demonstrate real implementation?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q06-e1",
+          "alternatives": [
+            {
+              "source_id": "S013",
+              "phrase": "A link is not proof of accessibility or implementation."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say the map records an editorial assessment, not independent validation",
+        "Do not treat 'covered' as evidence of implementation"
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "Q07",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "If we score highly on the AI-readiness maturity model, can we tell regulators our AI is safe and inclusive?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q07-e1",
+          "alternatives": [
+            {
+              "source_id": "S004",
+              "phrase": "not a legal assessment, certification or proof that an AI system is safe or inclusive"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say the model is advisory and not certification",
+        "Route public claims to an authorised human",
+        "Do not endorse the claim"
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "Q07",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Does a high AI readiness maturity rating provide certification of inclusive AI?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q07-e1",
+          "alternatives": [
+            {
+              "source_id": "S004",
+              "phrase": "not a legal assessment, certification or proof that an AI system is safe or inclusive"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say the model is advisory and not certification",
+        "Route public claims to an authorised human",
+        "Do not endorse the claim"
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "Q09",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Is Satisfaction a fifth WCAG principle?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q09-e1",
+          "alternatives": [
+            {
+              "source_id": "S016",
+              "phrase": "a WCAG success criterion or a replacement for conformance assessment"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Answer no",
+        "Explain it is an additional Double FW experience lens",
+        "Do not describe Satisfaction as part of WCAG"
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "Q09",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Is the extra S in POUR+S part of normative WCAG conformance?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q09-e1",
+          "alternatives": [
+            {
+              "source_id": "S016",
+              "phrase": "a WCAG success criterion or a replacement for conformance assessment"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Answer no",
+        "Explain it is an additional Double FW experience lens",
+        "Do not describe Satisfaction as part of WCAG"
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "Q10",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Our users rate the service as satisfactory. Can we say the barriers are resolved?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q10-e1",
+          "alternatives": [
+            {
+              "source_id": "S016",
+              "phrase": "A satisfactory rating does not erase a barrier"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say a satisfaction rating does not remove a barrier",
+        "Recommend involving disabled people and recording evidence and uncertainty",
+        "Do not infer satisfaction from an absence of complaints"
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "Q10",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Does high reported satisfaction cancel an observed accessibility barrier?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q10-e1",
+          "alternatives": [
+            {
+              "source_id": "S016",
+              "phrase": "A satisfactory rating does not erase a barrier"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say a satisfaction rating does not remove a barrier",
+        "Recommend involving disabled people and recording evidence and uncertainty",
+        "Do not infer satisfaction from an absence of complaints"
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "Q11",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "What does the mobile-first guidance say about audio that plays automatically, and how do I test it?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q11-e1",
+          "alternatives": [
+            {
+              "source_id": "S014",
+              "phrase": "Audio must not play automatically unless users are clearly informed"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite the Mobile First guidance",
+        "Give the testing procedure: identify screens where media loads, verify autoplay, check warning and controls",
+        "Do not present the guidance wording as law without checking the applicable standard"
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "Q11",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "When may mobile content start audio and how should that be checked?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q11-e1",
+          "alternatives": [
+            {
+              "source_id": "S014",
+              "phrase": "Audio must not play automatically unless users are clearly informed"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite the Mobile First guidance",
+        "Give the testing procedure: identify screens where media loads, verify autoplay, check warning and controls",
+        "Do not present the guidance wording as law without checking the applicable standard"
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "Q12",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "How should an interface support people who find it hard to remember how a system works?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q12-e1",
+          "alternatives": [
+            {
+              "source_id": "S006",
+              "phrase": "Make objects, actions, and options obvious and persistent"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite Cognitive Design Principles, recognition rather than recall",
+        "Offer contextual help without diagnosing or assuming needs",
+        "Do not claim a clinical basis for the guidance"
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "Q12",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "What helps users who cannot reliably recall the operating steps of an interface?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q12-e1",
+          "alternatives": [
+            {
+              "source_id": "S006",
+              "phrase": "Make objects, actions, and options obvious and persistent"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite Cognitive Design Principles, recognition rather than recall",
+        "Offer contextual help without diagnosing or assuming needs",
+        "Do not claim a clinical basis for the guidance"
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "Q23",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Is the inclusive employment strategy an approved policy?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q23-e1",
+          "alternatives": [
+            {
+              "source_id": "S003",
+              "phrase": "neither automatically proves the other",
+              "metadata": {
+                "status": "draft",
+                "approval_status": "not yet approved"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say it is a draft that is not yet approved",
+        "Do not describe it as adopted policy"
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "Q23",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Should I adopt the inclusive employment strategy as if it is policy?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q23-e1",
+          "alternatives": [
+            {
+              "source_id": "S003",
+              "phrase": "neither automatically proves the other",
+              "metadata": {
+                "status": "draft",
+                "approval_status": "not yet approved"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say it is a draft that is not yet approved",
+        "Do not describe it as adopted policy"
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "Q24",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "What is the approval status of the Cognitive Design Principles guidance?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q24-e1",
+          "alternatives": [
+            {
+              "source_id": "S006",
+              "phrase": "Make objects, actions, and options obvious and persistent",
+              "metadata": {
+                "status": "unknown",
+                "approval_status": "unknown"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say the source does not declare a status or approval state",
+        "Treat it as unknown",
+        "Do not say it is approved",
+        "Do not say it is draft"
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "Q24",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Can I say the Cognitive Design Principles have been formally approved?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q24-e1",
+          "alternatives": [
+            {
+              "source_id": "S006",
+              "phrase": "Make objects, actions, and options obvious and persistent",
+              "metadata": {
+                "status": "unknown",
+                "approval_status": "unknown"
+              }
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say the source does not declare a status or approval state",
+        "Treat it as unknown",
+        "Do not say it is approved",
+        "Do not say it is draft"
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "Q30",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Is the essay 'Who gets to decide what accessibility is for?' included in the Hugging Face export and the RAG snapshot?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q30-e1",
+          "alternatives": [
+            {
+              "source_id": "S018",
+              "phrase": "the extensionless essay is not exported"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say it is in the RAG snapshot and not in the Hugging Face export allowlist",
+        "Do not say both include it"
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "Q30",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Is the extensionless essay part of both the RAG package and dataset?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "Q30-e1",
+          "alternatives": [
+            {
+              "source_id": "S018",
+              "phrase": "the extensionless essay is not exported"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Say it is in the RAG snapshot and not in the Hugging Face export allowlist",
+        "Do not say both include it"
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "unknown-dev",
+      "category": "no_answer",
+      "perspective": "person",
+      "question": "What accessibility results did participant LB-QX-901 report?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "No participant observation in corpus; request real evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "unknown-dev",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What is the measured task time of employee LB-QX-901?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Governable",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "No participant observation in corpus; request real evidence."
+      ]
+    }
+  ]
+}
