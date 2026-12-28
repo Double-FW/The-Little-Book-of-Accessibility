@@ -18,8 +18,8 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 3. Inclusion in strategy | [Business case: commitments](Business%20Case%20for%20Accessibility%20and%20Inclusion.md#from-values-to-executive-commitments) | Covered |
 | 4. Games, media and social currency | [Inclusive design: expressive value](Inclusive_Design_Thinking.md#from-design-principles-to-observable-outcomes) | Partial: more detailed social participation guidance is being developed separately. |
 | 5. Early, continuous inclusion | [Inclusive design lifecycle](Inclusive_Design_Thinking.md#work-across-the-whole-design-lifecycle) | Covered |
-| 6. Research participation | [Policy: participation](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#3-involve-the-people-the-policy-affects) | Partial: a dedicated research guide is being developed separately. |
-| 7. Demographics and identity | [Policy: data ethics](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#8-plan-evidence-data-ethics-and-improvement) | Covered |
+| 6. Research participation | [Policy: participation](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#3-involve-the-people-the-policy-affects); [Inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md#1-nothing-about-us-without-us) | Covered |
+| 7. Demographics and identity | [Data, measurement and evidence](Disability%20Data%20Measurement%20and%20Evidence.md#3-distinguish-identity-functional-need-and-context) | Covered |
 | 8. Individual and qualitative evidence | [Interpreting a person's evidence](Inclusive_Design_Thinking.md#interpreting-a-persons-evidence) | Covered |
 | 9. Culture and leadership | [Culture and champions](Culture%20Eats%20Compliance%20for%20Breakfast.md#build-an-accessibility-champions-network) | Covered |
 | 10. Emotional, functional, technical | [Principles](Principles.md) | Covered |
@@ -35,7 +35,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 20. HTML as interaction | [Multimodal: use without vision](Multimodal_Digital_Product_and_Service_Design_Guidance.md#6-design-for-use-without-vision) | Covered |
 | 21. Formal assurance and experience | [Comparable work evaluation](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md#8-evaluate-comparable-work-not-just-conformance) | Covered |
 | 22. Continuing ambition | [Policy: evidence and improvement](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#8-plan-evidence-data-ethics-and-improvement) | Covered |
-| 23. Audit timing and limits | [Enterprise strategy](Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md#embedding-accessibility-in-governance) | Partial: develop risk-based assessment timing and scope further. |
+| 23. Audit timing and limits | [Assurance: plan assessment throughout delivery](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md#2-plan-assessment-throughout-delivery) | Covered |
 | 24. Components and design systems | [Reusable systems](Inclusive_Design_Thinking.md#reusable-design-systems-and-complete-journeys) | Covered |
 | 25. Structured content and interoperability | [Multimodal: structure](Multimodal_Digital_Product_and_Service_Design_Guidance.md#preserve-structure-independently-of-layout) | Partial: distinguish machine access from rights, privacy and unsupported search claims. |
 | 26. Employment equivalence | [Inclusive employment](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md#8-evaluate-comparable-work-not-just-conformance) | Covered |
