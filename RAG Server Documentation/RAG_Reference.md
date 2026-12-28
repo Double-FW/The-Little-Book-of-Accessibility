@@ -1,7 +1,7 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: 3805ee32114889ce5a78833a9faeb4c737bcd4ce
+Source revision: d7a95ffbbae31b3b8a39a856b8843ff6510f31b3
 
 Review-only selected passages; neither source text nor examples grant permission or prove policy approval. Read the original guidance and qualifications. Do not ingest this reference and its sources as independent evidence.
 
@@ -2626,7 +2626,7 @@ A person's report or a single observed failure can justify investigation or imme
 
 ## Source S013 — Knowledge Base Documents/Little Book Lesson Coverage Map.md
 
-Git blob: c8a1efbc32d9c6f5ad6a2ab96433cbf2d03231c3
+Git blob: 8655d6774eb43a008c46f14ab5115546cd9c7e36
 
 ---
 title: "Little Book lesson coverage map"
@@ -2648,8 +2648,8 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 3. Inclusion in strategy | [Business case: commitments](Business%20Case%20for%20Accessibility%20and%20Inclusion.md#from-values-to-executive-commitments) | Covered |
 | 4. Games, media and social currency | [Inclusive design: expressive value](Inclusive_Design_Thinking.md#from-design-principles-to-observable-outcomes) | Partial: more detailed social participation guidance is being developed separately. |
 | 5. Early, continuous inclusion | [Inclusive design lifecycle](Inclusive_Design_Thinking.md#work-across-the-whole-design-lifecycle) | Covered |
-| 6. Research participation | [Policy: participation](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#3-involve-the-people-the-policy-affects) | Partial: a dedicated research guide is being developed separately. |
-| 7. Demographics and identity | [Policy: data ethics](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#8-plan-evidence-data-ethics-and-improvement) | Covered |
+| 6. Research participation | [Policy: participation](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#3-involve-the-people-the-policy-affects); [Inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md#1-nothing-about-us-without-us) | Covered |
+| 7. Demographics and identity | [Data, measurement and evidence](Disability%20Data%20Measurement%20and%20Evidence.md#3-distinguish-identity-functional-need-and-context) | Covered |
 | 8. Individual and qualitative evidence | [Interpreting a person's evidence](Inclusive_Design_Thinking.md#interpreting-a-persons-evidence) | Covered |
 | 9. Culture and leadership | [Culture and champions](Culture%20Eats%20Compliance%20for%20Breakfast.md#build-an-accessibility-champions-network) | Covered |
 | 10. Emotional, functional, technical | [Principles](Principles.md) | Covered |
@@ -2665,7 +2665,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 20. HTML as interaction | [Multimodal: use without vision](Multimodal_Digital_Product_and_Service_Design_Guidance.md#6-design-for-use-without-vision) | Covered |
 | 21. Formal assurance and experience | [Comparable work evaluation](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md#8-evaluate-comparable-work-not-just-conformance) | Covered |
 | 22. Continuing ambition | [Policy: evidence and improvement](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#8-plan-evidence-data-ethics-and-improvement) | Covered |
-| 23. Audit timing and limits | [Enterprise strategy](Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md#embedding-accessibility-in-governance) | Partial: develop risk-based assessment timing and scope further. |
+| 23. Audit timing and limits | [Assurance: plan assessment throughout delivery](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md#2-plan-assessment-throughout-delivery) | Covered |
 | 24. Components and design systems | [Reusable systems](Inclusive_Design_Thinking.md#reusable-design-systems-and-complete-journeys) | Covered |
 | 25. Structured content and interoperability | [Multimodal: structure](Multimodal_Digital_Product_and_Service_Design_Guidance.md#preserve-structure-independently-of-layout) | Partial: distinguish machine access from rights, privacy and unsupported search claims. |
 | 26. Employment equivalence | [Inclusive employment](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md#8-evaluate-comparable-work-not-just-conformance) | Covered |
@@ -3939,7 +3939,7 @@ There’s a window now, while teams are deciding what agents can see, who gets t
 
 ## Source S018 — Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
 
-Git blob: 24e52bf55e1fc777f6a662e7a1fc528e61ebdf9b
+Git blob: 852b442269d700736cf8ab4a036d51b31dadedec
 
 ---
 title: "The Little Book of Accessibility: organisational agent and workflow alignment"
@@ -3993,6 +3993,9 @@ Local source links below are relative to this public repository. Labelled specia
 | [Managing an Accessibility and Inclusion Programme](Knowledge%20Base%20Documents/Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md) | Programme management, prioritisation and procurement | Coordinate responsibilities, priorities, procurement, delivery and evidence; use specialist runbooks for execution. |
 | [A Strategic Approach to Inclusive Customer Experiences](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) | Inclusive customer experiences and journeys | Connect functional and emotional POUR+S to lifecycle stages, fair choice, handoffs and evidence. |
 | [Understanding Accessibility Regulation Compliance and Evidence](Knowledge%20Base%20Documents/Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md) | Regulatory scope, compliance evidence and procurement | Identify applicable requirements, distinguish authority and establish traceable evidence; not legal advice. |
+| [Accessibility Testing, Evaluation and Assurance](Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) | Accessibility testing, evaluation and assurance | Plan proportionate technical and experience assessment, coverage, evidence, remediation and review. |
+| [Inclusive Research, Participation and Co-design](Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md) | Inclusive research, participation and co-design | Involve affected people in ordinary research and co-design; retain influence and evidence limits. |
+| [Disability Data, Measurement and Evidence](Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md) | Disability data, measurement and evidence | Measure comparable outcomes and customer reach using proportionate ethical data, uncertainty and traceable evidence. |
 | [Enterprise Accessibility Proactive Strategy Using POURS](Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md) | Accessibility programme management | Use management questions and outcome lenses; confirm regulatory scope, current standards and local applicability separately. |
 | [Inclusive Design Management](Knowledge%20Base%20Documents/Inclusive_Design_Management.md) | Delivery and design management | Integrate design into plans and reviews; record impacts and escalate scope reductions. A record does not resolve a barrier. |
 | [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md) | Design, content and creative production | Develop multimodal intent, editorial alternatives, captions, description, typography and design-system decisions. |
@@ -4714,7 +4717,7 @@ Keep provenance distinct from guidance. Attribution identifies the source of the
 
 ## Source S021 — Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md
 
-Git blob: 6f56b2c39bde96d801263419703facaee62d944c
+Git blob: 052ab60a0544fbef370776a87e3110fb61f241b4
 
 ---
 title: "Managing an Accessibility and Inclusion Programme"
@@ -4860,10 +4863,12 @@ This guide applies the [Double FW principle registry 1.0.0](https://github.com/D
 
 This is original draft guidance for owner review; linked sources retain their individual authority, review status and rights. It is not a deployed programme, legal advice or evidence of implementation.
 
+For assessment planning and release evidence use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md); for study commissioning and interpretation use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
+
 
 ## Source S022 — Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
 
-Git blob: 69483ef50b0da91bb0852bc32055803d60bde2e4
+Git blob: 8aeff860916105fdfd42487f96a69e0df0a3379f
 
 ---
 title: "A Strategic Approach to Inclusive Customer Experiences"
@@ -4993,10 +4998,12 @@ Use [Managing an Accessibility and Inclusion Programme](Managing%20an%20Accessib
 
 This draft follows the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, especially P-101–P-105 (participation, comparable experience, outcome and agency) and P-201–P-205 (evidence and limitations). The specialist lifecycle, customer experience and fairness resources linked above remain their respective owning sources. Preserve their status, licence boundaries and exact revision when retrieving them. This guide is original advisory synthesis, not a legal determination, independently validated measurement instrument or proof of an inclusive service.
 
+For participant involvement and comparative measures use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md); connect them to technical findings via [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
+
 
 ## Source S023 — Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
 
-Git blob: a78c9e894655d4e13d884e79cfb9fbb40068c646
+Git blob: 5707039473045908e5df4bb9c319a81db44caac2
 
 ---
 title: "Understanding Accessibility Regulation, Compliance and Evidence"
@@ -5131,3 +5138,383 @@ This guide applies the [Double FW constitutional principle registry](https://git
 The official starting points above were located during the 28 December 2026 editorial review. The UK primary statutory page for the public-sector regulations was unavailable during that lookup; the government guidance link and specialist routes are starting points, not verified text of every provision. No national EAA adapter, applicable EN edition, UK or US instrument scope, transitional deadline or AI classification is asserted for a real organisation. Verify each current source and exact clause for any decision. External source links are not automatically part of the local RAG or Hugging Face corpus. Linked Double FW practitioner material retains its own review status and licence.
 
 The guide complements [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md), [policy development](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md) and [programme management](Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md). This is original draft guidance for owner review; it does not offer legal advice.
+
+For the operational separation of testing, findings, coverage and decisions, see [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md); for ethical measurement and provenance see [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md). Neither is a legal assessment.
+
+
+## Source S024 — Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md
+
+Git blob: 0c34acda8abdefcf1fa2125cb0c996de50929a44
+
+---
+title: "Accessibility Testing, Evaluation and Assurance"
+description: "Plan proportionate technical assessment, experience evaluation and evidence-led release and improvement decisions throughout delivery."
+status: "draft"
+language: "en-GB"
+document_type: "assurance guidance"
+audience: [programme managers, delivery teams, accessibility specialists, researchers, AI and retrieval systems]
+topics: [risk-based assessment, technical conformance, comparative experience, evidence, remediation, release decisions]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# Accessibility Testing, Evaluation and Assurance
+
+## 1. Start with what people need to achieve
+
+Assurance is an ongoing process of establishing whether the organisation delivers its commitments, not a final-stage audit or a collection of pass rates. Start with the person, the purpose of the service, the tasks and decisions that matter, the actual value offered, and the barriers or consequences if access fails. Include people unable to enter a journey as well as those who finish it.
+
+Accessibility testing examines specified conditions; evaluation investigates the quality of outcomes and experience; assurance brings relevant evidence, scope, limitations, counter-evidence and accountable decisions together. A technically conforming implementation, a positive experience report and an approved release are different things. None independently demonstrates an inclusive experience for everyone.
+
+Use the [programme guide](Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md) for ownership, prioritisation and funding, [Principles](Principles.md) for functional, emotional, cognitive and agentic lenses, and the [regulatory evidence guide](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md) for applicability and formal claims. This document coordinates methods; it does not replace a specialist test inventory, normative standard or approved local release process.
+
+## 2. Plan assessment throughout delivery
+
+It is not good enough to audit shortly before a release when there is too little time or budget to address findings. Arrange assessment at the point when it can influence a decision and repeat when relevant conditions change.
+
+| Point in delivery | What to do | What the evidence supports |
+| --- | --- | --- |
+| Discovery and requirements | Identify intended outcomes, people and contexts, applicable requirements, high-consequence tasks, dependencies and existing barriers. Involve people; define scope and expected outcomes. | A justified evaluation plan and prioritised questions, not a result. |
+| Design and procurement | Evaluate alternative concepts, prototypes, content and patterns; obtain supplier evidence for actual configured journeys. Include access preferences, error recovery and support. | Early identification of barriers and evidence needs; prototypes do not prove final implementation. |
+| Implementation | Test components, states and integration as work proceeds. Use known positive and negative fixtures, repeatable regression checks and manual assessment. | Evidence about the implemented version and observed conditions. |
+| Pre-release | Reconcile relevant requirements, complete journey coverage, outstanding defects, user evidence, untested scope and retest. | A bounded assurance record for the authorised decision maker. |
+| Operation and change | Collect accessible feedback, observe support and recovery, test fixes and re-evaluate affected journeys after changes to content, dependencies, devices, models or policy. | Continued evidence within defined scope, not permanent certification. |
+
+Plan capacity for correction and retest, including third-party integration and supplier updates. Risk-based selection determines effort and timing; it does not make applicable requirements optional. Use both structured representative sampling for coverage and targeted sampling for high-consequence or unusual states. Explain the scope, selection and what was not evaluated. For a formal conformance assessment follow the applicable standard and appropriate methodology; the [W3C WCAG evaluation methodology overview](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/) is a supporting resource, not additional WCAG requirements.
+
+## 3. Combine the four technical assessment layers
+
+The [Double FW Accessibility Assurance Framework and Execution Model](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md) defines four complementary layers. They are not an automatic sequence to conformance. Use the specialist repository's canonical procedures, effective engine profile, applicability and evidence criteria.
+
+| Layer | What to assess | What it cannot establish alone |
+| --- | --- | --- |
+| 1. Automated assessment | Defined rules and configured scans of accessible states, with exact engine/version, native results and scope. | Meaning, unvisited states, all criterion conditions, accessible interaction or complete conformance. |
+| 2. Keyboard and focus assessment | Keyboard operation, focus order, visibility, bypass, escape and relevant state changes within agreed procedures. | All input approaches, semantic accuracy, assistive-technology output or full criterion assessment. |
+| 3. Extended manual assessment | Remaining applicable criterion conditions and exceptions, including meaning, media, presentation, responsive behaviour, gestures, errors and complete processes. | Exhaustive access across all users or technologies without suitable scope and evidence. |
+| 4. Assistive technology validation | Real observations with relevant browsers, devices, settings and assistive technologies on full tasks and states. | Universal compatibility, lived experience or conformance for untested combinations. |
+
+The initial axe-core and keyboard plan implements selected parts of layers 1 and 2, not a full WCAG assessment. Confirm remaining conditions using the [coverage matrix](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/WCAG_2.2_Coverage_Matrix.md) and [gaps register](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/WCAG_2.2_Coverage_Gaps_and_Extended_Assessments.md). Preserve the intended coverage classifications: direct, substantial, partial, incidental, not covered and outside scope. They describe assessment capability, not completed tests, percentages or conformance. Outside scope does not mean not applicable.
+
+For mobile and other platforms, use relevant native and web methods, the current [Mobile First guide](Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md) subject to its pending review, and verify applicable platform and normative requirements separately. For a WCAG claim use the actual [WCAG standard](https://www.w3.org/TR/WCAG22/) and relevant level, complete pages/processes, accessibility-supported use and non-interference conditions. Do not convert a mapping to a claim that a criterion passed.
+
+## 4. Evaluate experiences as well as technical conditions
+
+Technical evidence is necessary for technical requirements but does not describe everything that happens to people. Use the [QA and comparative evaluation evidence map](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/QA_and_Comparative_Evaluation_Evidence_Map.md) and [inclusive research guide](Inclusive%20Research%20Participation%20and%20Co-design.md) to establish complementary evidence.
+
+- Observe whether people can reach, understand, correctly complete and confirm the intended outcome with their chosen access approach, including recovery, support and handoffs.
+- Compare alternatives on actual task, access strategy, familiarity, context and material value. Chosen assistance is different from dependence forced by a barrier.
+- Measure effort, time, comprehension, autonomy, privacy, confidence, trust, dignity and satisfaction alongside completion. Positive satisfaction cannot erase a failed requirement; an efficient but incorrect outcome is not success.
+- Include people who are unable to start, abandon, or use another route. Include evidence of serious individual exclusion even if population prevalence is unknown.
+- Use appropriate comparative methods and define measures before collecting data. Do not require identical interaction or time; investigate material disadvantage in context. See [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+The [Design Thinking outcomes guidance](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/README.md) proposes a migration of the IDSO outcome dataset. Preserve its existing IDs and source status; select outcomes appropriate to the task. Use emotional POUR+S and LGIR+S where relevant without treating them as WCAG or interchangeable scores. The [EAA customer outcomes guide](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) is a draft delivery method, not proof of legal applicability.
+
+### Agent-assisted testing and deceptive experiences
+
+The [AAET testing and evidence guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md) distinguishes requirements, tests, actual observations, findings and decisions. Select tests using their exact catalogue IDs, distinguish executable from proposed tests, and verify the independent expected state. Check what is available to the person, what the agent discovers, what the agent relays and what actually happens. A browser accessibility tree is not screen-reader output. A synthetic scenario or simulated reader response is not observed human experience. Challenge a test with misleading success and unavailable evidence; keep reliable failures even when another observation is missing.
+
+The [Deceptive Patterns evaluation framework](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Framework.md) complements technical checks by examining the real choice, consequences, alternatives and ability to refuse or recover. Record observed mechanisms and outcomes without inferring intent, disability or a legal breach. Never ask participants to encounter a known dangerous or seriously exclusionary condition just to confirm a problem already supported by evidence.
+
+## 5. Establish acceptance evidence independently of the implementation
+
+Before a test, define the intended behaviour, independent expected condition or correct end state, relevant requirement or outcome, task, contributing component and observation method. Specify the actual scope, platform and configuration, sample, access approaches, states and limitations. Select the method that answers the question and use specialist test identifiers where available. Use synthetic accounts or safe test data, not production personal data, unless authorised with appropriate controls.
+
+| Record | Minimum information |
+| --- | --- |
+| Requirement | Stable reference, source edition, applicable condition, expected behaviour/outcome, owner and decision status. |
+| Test | Procedure ID and version, setup, task/state, expected result, method and scoped coverage. |
+| Evidence | Actual dated observations, build, environment, configuration, assessor, relevant source span or protected evidence reference. |
+| Finding | Interpretation of the evidence, applicable requirement and affected people/tasks, severity rationale, doubt and alternative explanations. |
+| Action | Owner, design or implementation change, mitigation, retest criteria, escalation or review. |
+| Decision | Actual authorised decision maker, scope, limitations, unresolved findings and rationale; distinct from all test results. |
+
+Use the owning specialist method's status vocabulary. In the QA framework, `pass`, `fail`, `blocked`, `cannot_tell`, `not_tested`, `not_applicable` and `tool_error` distinguish execution outcomes; explain applicability. AAET has its own bounded pass, fail and inconclusive semantics. The EAA method also separates requirement conclusions from outcome findings. Do not invent a cross-method status or silently map incompatible labels. Unknown, blocked, incomplete, proposal-only and not tested are not passes. Preserve the native results and evidence; a dashboard must not obscure these.
+
+## 6. Review findings and make accountable decisions
+
+Classify a confirmed applicable WCAG defect separately from a best-practice finding, experimental observation or other outcome failure. Record the scope and consequence for people, root-cause hypotheses and uncertainty, rather than deriving severity solely from tool labels. Consolidate repeated instances of a shared component defect without losing affected journeys and observations. A fix is only confirmed after appropriate retest; do not overwrite the original failure.
+
+A proposed release gate should address unmet requirements, significant experience barriers, high-consequence tasks, coverage gaps, mitigations, evidence quality and ability to recover. Establish actual decision authority and escalation in advance. Accepted risk remains an unresolved defect or exposure; acceptance does not change the test result or waive rights, standards or law. An exception within a standard needs its own applicable condition and evidence; a local organisational departure is different. Refer formal statements, ACRs and conformity claims to the [regulatory evidence guide](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md).
+
+Report what is known and what requires further evaluation. Do not present a percentage of passed checks as accessibility or legal compliance. In continuing monitoring, investigate changes in actual journeys and complaints, prioritise serious barriers and arrange immediate alternative access while correcting the cause.
+
+### Example (illustrative only)
+
+A booking flow passes a configured automated scan. Manual review finds that returning from a payment error loses focus. A participant using their chosen technology can reach the confirmation but does not know whether a charge was made. Record the separate native results and scope. Observe the actual booking and payment state with authorised test data; investigate focus, messaging and recovery; correct and retest. A completed booking, a scan pass and someone's satisfaction report each answer a different question. Do not grant a release or assert conformance from this fictional example.
+
+## 7. Sources, authority and review
+
+The specialist [test-led delivery framework](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Test_Led_Delivery_Framework.md), [assurance framework](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md), and canonical test library govern the procedures and decision vocabulary within QA. The [AAET evidence guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md) is review guidance for pilot methods. [W3C involving users in evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) independently supports combining user evaluation and technical assessment, with explicit study limitations; it does not confer authority on Double FW methods. W3C WCAG-EM is a supporting methodology, not an alternative standard.
+
+This guide applies the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Keep source status, actual evidence, assumptions and accountable human judgement visible. There is no actual execution, product result, consent, release approval, legal finding or deployed tool in this draft. Specialist links require separate retrieval and current-version verification.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links above route to the current repositories. Check changes since review.
+
+- [AAET---Agent-assisted-Accessibility-and-Experience-Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/tree/ccb9d6111cc5303d07df8985d28264b0cccb96e9) — reviewed revision `ccb9d6111cc5303d07df8985d28264b0cccb96e9`.
+- [Deceptive_Patterns_and-Inclusive_Experience_Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/tree/76540418e09d9643856b4383eaa516afcab91da9) — reviewed revision `76540418e09d9643856b4383eaa516afcab91da9`.
+- [Design_Thinking](https://github.com/Double-FW/Design_Thinking/tree/1a57a54da643eb21931fb84620d084d68a0ef6e5) — reviewed revision `1a57a54da643eb21931fb84620d084d68a0ef6e5`.
+- [European-Accessibility-Act-EAA-Compliance-Approach](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/tree/99f5f9fca42f6b1203ad144402bdb321e20cf548) — reviewed revision `99f5f9fca42f6b1203ad144402bdb321e20cf548`.
+- [QA_Accessibility_Testing](https://github.com/Double-FW/QA_Accessibility_Testing/tree/26ef770bceb2d4058601400051f806972293f000) — reviewed revision `26ef770bceb2d4058601400051f806972293f000`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
+**Source qualification for owner review:** the QA coverage labels apply to their own assessment profiles, while AAET and EAA have different result semantics. Do not make an automatic crosswalk. The EAA research guide explicitly treats historical 20/50/100% timing bands as illustrations, not release thresholds. Apply this qualification wherever older timing examples are retrieved. No normative conflict has been resolved by rewriting a specialist source.
+
+
+## Source S025 — Knowledge Base Documents/Inclusive Research Participation and Co-design.md
+
+Git blob: 89f68d34fa1071dfb05ea9f664b2d3e6919107cc
+
+---
+title: "Inclusive Research, Participation and Co-design"
+description: "Involve affected people throughout ordinary research and design, ensure their participation has influence, and interpret evidence responsibly."
+status: "draft"
+language: "en-GB"
+document_type: "research and participation guidance"
+audience: [researchers, designers, programme managers, community advisers, AI and retrieval systems]
+topics: [inclusive recruitment, co-design, lived experience, functional segmentation, qualitative evidence, collective personas]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# Inclusive Research, Participation and Co-design
+
+## 1. Nothing about us without us
+
+Inclusive research is about the whole experience, not just finding accessibility defects. Deaf, disabled and neurodivergent people are customers, employees, creators, citizens and participants in culture; their views on desirability, content, value, trust, convenience and quality matter as much as their access requirements.
+
+The [Little Book of Accessibility Thinking](../The_Little_Book_Of_Accessibility_Thinking.md) places participation alongside accumulated knowledge and reality of use. Do not start every project by asking people to rediscover established accessibility barriers. Apply relevant guidance and technical expertise, then invite affected people to shape questions, priorities, designs and interpretation while these can still change. Removing known defects before an evaluative session is not a reason to postpone early participation.
+
+The [Nothing About Us Without Us guide](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Nothing_About_Us_Without_Us.md) is the specialist ethical companion. The [Design Thinking research and co-design guide (DT-08)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md) is proposed consolidated methodology, currently draft for review, not a validated instrument. This Little Book guide helps teams commission and govern such work.
+
+## 2. Make inclusion part of ordinary research
+
+Include people in discovery, product research, brand research, employee research, prototype development and continuous evaluation, even when the study's primary question is not accessibility. If existing customers are the only research population, previous exclusion can become self-reinforcing: people unable to access the service do not appear in the data that shapes the next service.
+
+Start with a research brief and actual decision:
+
+- What is the person trying to achieve and what value do they seek?
+- What can change as a result of this research, and who will decide?
+- Who is affected, including eligible non-users, people unable to start, those using another channel, and people who abandon or rely on chosen support?
+- Which needs, access methods, circumstances, languages, relevant experience and technology matter?
+- Which established guidance, previous research and conflicting evidence must be considered?
+- What questions, methods and outcomes will answer the decision? What will remain unknown?
+
+Budget inclusion from the start: recruiting, fair payment, expenses, accessibility support, participant-friendly materials, flexible facilitation and time to act on findings. Do not depend on volunteers to make a commercial study inclusive.
+
+## 3. Choose the method for the question
+
+| Question | Method | Limits |
+| --- | --- | --- |
+| What do people seek, and why is the current experience difficult or valuable? | Interviews, diaries, contextual inquiry, accessible feedback and discovery. | Rich evidence within the observed context, not a population prevalence estimate. |
+| What alternative might deliver a more comparable experience? | Co-design, shared problem framing, sketches, storyboards and prototypes. | Options and influence, not proof of the final service's quality. |
+| What happens in a realistic task? | Formative evaluation, observation with chosen technology and supported discussion. | Scoped performance and explanatory evidence, not exhaustive technical conformance. |
+| How widespread is an experience? | Accessible survey or quantitative sampling appropriate to the population and question. | Depends on coverage, response bias, measurement quality and uncertainty. |
+| Which approach improves a defined outcome? | Fair comparative study, controlled experiment where justified, longitudinal study. | Comparison and causal inference require appropriate design; a known serious barrier is not a suitable control. |
+| Does a specific normative requirement pass? | Technical and expert assessment alongside appropriate user evaluation. | Research alone does not establish conformance; see [assurance guide](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md). |
+
+Methods can complement one another, not substitute for one another. A small qualitative study may justify correcting a serious barrier without estimating its prevalence. Quantitative work requires sufficient and appropriate data for the planned comparison, not a universal sample size or a token quota. Use open questions to surface unanticipated issues before asking about specific access or brand lenses.
+
+## 4. Recruit with breadth and a reasoned approach to representation
+
+Define the intended population, not merely whoever uses the current website or can respond to an inaccessible invitation. For quantitative studies use credible, dated audience benchmarks where available; plan proportional inclusion and sufficient responses from relevant groups and explain deliberate oversampling and any weighting. Recruitment quotas alone do not produce representative results. For qualitative work seek deliberate breadth over successive rounds with a rationale tied to the decision. Report actual coverage, selection and gaps.
+
+Choose functional needs and circumstances relevant to the task, not diagnoses as substitutes for what a person can or wants to do. Collect self-described identity only when justified, separately from needs/preferences and context. Allow overlapping needs, fluctuating context, no stated need, prefer not to answer and genuine missing data. Ask about arrangements, not medical histories. Do not infer disability from captions, keyboard use or other accessibility features.
+
+Use the EAA Annex I Section VII functional areas as an adaptation for research coverage, not a legally prescribed recruitment method or diagnosis framework. The [EAA customer outcomes and research guide](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) explains the distinction. Preserve the separate areas where relevant: without and limited vision; without colour perception; without and limited hearing; without vocal capability; limited manipulation or strength; limited reach; photosensitive seizure risk; cognition; and privacy across accessible routes. Do not expose anyone to a known hazardous stimulus. Privacy is a cross-cutting condition, not a respondent category.
+
+Explore context such as familiarity, situational or environmental constraints, fatigue, pain, connectivity, language and support. Capability (what someone can do in an interaction) and capacity (the resources available at that time) are working design concepts, not clinical or legal judgements. A successful design for one context may be transferable, but validate the transfer rather than assume it.
+
+## 5. Make the research itself accessible
+
+Provide accessible invitations and consent materials in suitable modes and languages, familiar technology where possible, accessible venues and remote tools, flexible timings, breaks, interpreter or caption support and asynchronous alternatives. Ask what a person needs to participate. Agree payment and expenses up front; do not make payment contingent on a positive finding.
+
+Explain the purpose, use of evidence, recording, access, retention, sharing, withdrawal arrangements and limits in accessible terms. Participation should be voluntary. Obtain review for sensitive topics, consequential experiments or vulnerable contexts; put wellbeing and participant choice ahead of data completeness. Participation consent does not automatically authorise unrelated personal data processing, disclosure or AI training. Follow [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+In a realistic task, describe the goal rather than prescribe the interface route; use safe test data and establish the correct end state independently. Let the participant choose access strategy and whether to narrate. Record interruption, assistance, alternative routes, recovery, comprehension, abandonment and actual outcomes. Distinguish support selected by the person, facilitation required by the session and dependency created by a service barrier. Do not withhold help merely to obtain an unassisted completion metric.
+
+Ask neutral questions: What did you expect? What information was missing? How would you know the task worked? Was the support your choice? What mattered to you? How did the process feel? What would you change? Record the person's account separately from observations and interpretation. Do not infer an emotional state from a pause or a diagnosis from an interaction.
+
+## 6. Co-design means meaningful influence
+
+Consultation collects views, evaluation tests a design, and co-design creates or shapes options together. Each has a legitimate role. Do not call a completed design review co-design simply because disabled people attended. Participatory design also draws attention to power, the influence people have, and the effects of decisions on their lives and work.
+
+1. Agree the problem and the outcomes with affected people while questions remain open. Identify what can and cannot be changed, relevant constraints, responsibilities and actual decision rights.
+2. Invite diverse affected people, disabled designers where relevant, practitioners and delivery owners. Include people who have not entered the existing service and appropriate community advisers, without assuming a representative speaks for everyone.
+3. Select collaboration methods and accessible tools together: small groups, spoken or written input, tactile or other appropriate forms, asynchronous contributions, accessible prototypes and shared journey representations.
+4. Create and explore alternatives. Make every material representation open to inspection and influence. Ask what the options would mean for people in different circumstances.
+5. Record agreement, objections, trade-offs, constraints and unresolved needs without forcing consensus. A majority preference cannot erase exclusion or override applicable requirements.
+6. Explain the resulting decision, owner and rationale. Validate the chosen design, report what changed and what did not, and give participants an accessible account where they want one.
+
+People supply their own experience and expertise, not professional certification, risk acceptance or blanket endorsement. The decision owner remains accountable. Do not present an AI-generated contribution as a participant or imply people endorsed decisions they did not review.
+
+## 7. Interpret findings with people and preserve evidence status
+
+Distinguish direct observations, participant reports, technical measurements, interpretation, hypotheses and decisions. A single credible report can reveal a serious barrier or justify investigation; it may not estimate frequency for a group. Capture contradictory accounts and plausible alternative explanations. Provide opportunities for affected people to challenge interpretations where appropriate, particularly those concerning dignity, identity, emotion and power. Do not manufacture agreement.
+
+Use the [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) and [Principles](Principles.md) to examine functional and emotional outcomes together. Ask about actual brand values and feelings in context, without leading participants into a proposed emotional categorisation. Investigate the experience of the process separately from satisfaction with its substantive result. A difficult life event can have an accessible, respectful service; a positive end result may conceal an inaccessible process.
+
+### Personas, simulation and collective customer views
+
+Follow [DT-08](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md) for the distinction between hypothetical personas, research-informed personas and quantitative collective customer personas.
+
+- A hypothetical or synthetic persona can help generate questions and alternative designs. It is not participant evidence and must never be counted as a response.
+- A qualitative research-informed persona can express scoped patterns from actual accounts, with traceable supporting evidence, contradictory experiences and limits; it is not a population estimate.
+- A quantitative collective persona may represent an evidenced group's outcomes where the study design, sample, validity and uncertainty support the stated comparison and segmentation (including statistically defensible quantitative evidence). Use functional performance lenses and relevant outcome measures: navigation, correct task completion, task time, content access and engagement, expected behaviour, user preferences and satisfaction. Keep the underlying definitions, actual measured distributions, sample and limitations visible. Do not generate fictional testimony or claim that a model is the group's voice. Statistical significance alone does not establish representativeness, equivalence or permission to process personal data.
+
+Use the persona to express insights, not replace future participant involvement. Route meaningful measurement and demographic estimates to the [measurement guide](Disability%20Data%20Measurement%20and%20Evidence.md) and specialist data ethics guidance.
+
+## 8. Convert research into action and learning
+
+A useful finding record includes the decision, actual task and context, observation or protected evidence reference, interpretation, functional/emotional outcomes, limits, missing perspectives, disagreement, candidate action, owner, validation and follow-up. Keep participant identifiers and recordings outside public knowledge assets. Review what was learned against current design knowledge: is the problem a local implementation, a recurring pattern, or a gap in guidance?
+
+Prioritise serious exclusion even when the evidence comes from few people. Correct known barriers, evaluate the new approach across appropriate contexts, retain previous limitations and communicate the change. A research finding may justify proposing an improvement to standards, not rewriting an applicable requirement.
+
+### Illustrative example
+
+A fictional transport service plans its disruption messages with Deaf and disabled travellers, including people who stopped using its current app. Several people describe different challenges obtaining reliable updates while travelling. They shape three alternative notification and recovery designs in an accessible workshop. Later research evaluates whether people can obtain meaning, choose a suitable route, recover and retain control. The study should report participant and context coverage, decisions influenced and unresolved problems, not invent a satisfaction improvement or claim the workshop validates the final product.
+
+## 9. Source boundaries
+
+The principal Double FW sources are [Nothing About Us Without Us](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Nothing_About_Us_Without_Us.md), [Ethical and Inclusive Use of Data](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md), [DT-08](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md), the [AAET user evidence guide](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/AAET_User_Evidence_Guide.md), and [deceptive patterns research guidance](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Research_and_Measurement.md). The latter two are pilot and draft guidance. [W3C user involvement in evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) supports complementary user and standards evaluation, including reporting study limits. It does not prescribe a universal recruitment scheme.
+
+Apply the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review (P-001–P-005, P-101–P-105, P-201–P-205 and P-301). AI can help organise authorised, appropriately protected evidence, propose questions and identify gaps. It may not invent testimony, infer identities, authorise reuse or decide on behalf of affected people. This original guide is a draft; no actual participation, research result, adopted policy or legal conclusion is represented.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links above route to the current repositories. Check changes since review.
+
+- [AAET---Agent-assisted-Accessibility-and-Experience-Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/tree/ccb9d6111cc5303d07df8985d28264b0cccb96e9) — reviewed revision `ccb9d6111cc5303d07df8985d28264b0cccb96e9`.
+- [Data_Ethics_and_Disability](https://github.com/Double-FW/Data_Ethics_and_Disability/tree/edbe677c0b7502a0c591355cbcbd2ee8d1b29fb8) — reviewed revision `edbe677c0b7502a0c591355cbcbd2ee8d1b29fb8`.
+- [Deceptive_Patterns_and-Inclusive_Experience_Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/tree/76540418e09d9643856b4383eaa516afcab91da9) — reviewed revision `76540418e09d9643856b4383eaa516afcab91da9`.
+- [Design_Thinking](https://github.com/Double-FW/Design_Thinking/tree/1a57a54da643eb21931fb84620d084d68a0ef6e5) — reviewed revision `1a57a54da643eb21931fb84620d084d68a0ef6e5`.
+- [European-Accessibility-Act-EAA-Compliance-Approach](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/tree/99f5f9fca42f6b1203ad144402bdb321e20cf548) — reviewed revision `99f5f9fca42f6b1203ad144402bdb321e20cf548`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
+**Source qualification for owner review:** the CUSTOMER RESEARCH FRAMEWORK proposes knowledge graphs and training datasets; that is not data reuse authority. DT-08 is a proposed migration and collective personas must retain the status and limits of real supporting evidence. No simulated responses count as evidence.
+
+
+## Source S026 — Knowledge Base Documents/Disability Data Measurement and Evidence.md
+
+Git blob: e5ffd7f00a558caab69240048d66c5c97521739e
+
+---
+title: "Disability Data, Measurement and Evidence"
+description: "Use proportionate ethical data and meaningful measurements to understand barriers, comparative outcomes, customer reach and organisational progress."
+status: "draft"
+language: "en-GB"
+document_type: "data and evidence guidance"
+audience: [programme managers, researchers, analytics teams, governance owners, AI and retrieval systems]
+topics: [data ethics, functional needs, demographic estimates, evidence quality, outcome measurement, privacy, reporting]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# Disability Data, Measurement and Evidence
+
+## 1. Measure what improves participation
+
+The purpose of accessibility data is to understand barriers, service quality, opportunities for participation and outcomes, not to identify and track disabled people. Without meaningful evidence, decisions can reproduce assumptions; collecting more personal data is not a solution in itself.
+
+The specialist [Ethical and Inclusive Use of Data Relating to Disabled People](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md) prioritises equivalence while protecting privacy, autonomy, dignity and safety. It favours aggregate insight, proportional evidence and meaningful involvement over surveillance. This guide links data decisions to [programme management](Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md), [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md), [assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md), and [customer experience](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md). It does not replace a data protection policy, statistical design or applicable law.
+
+## 2. Identify the question, unit and population before collecting data
+
+Ask what decision is needed, who is affected, which mechanism or outcome is at issue, what data could answer it and what the result could change. Define the unit (people, households, accounts, interactions, attempted tasks, services, defects or sessions), population, period, geography, task and relevant environment. Do not mix counts of people with counts of attempts. Consider who cannot enter the service, who uses alternatives, and who has not responded. Instrumented activity only describes the portion you can observe.
+
+Separate these questions:
+
+| Question | Data needed | Limit |
+| --- | --- | --- |
+| Who might benefit or be affected? | Compatible population and functional-needs evidence, audience definitions, exposure estimates. | Estimated opportunity or need is not observed exclusion, diagnosis or commercial return. |
+| What barriers exist? | Technical evidence, complaints, qualitative research and task observations. | Evidence of a barrier may not estimate prevalence. |
+| What outcomes are delivered? | Correct completion, information, effort, autonomy, dignity, confidence, satisfaction and recovery, with context. | A selected measure is not the whole experience or a normative result. |
+| Is delivery capability improving? | Funded actions, owner, coverage, defects, retest, monitoring, participation and changes in outcomes. | Activity, maturity or policy adoption is not evidence of accessible experience. |
+
+For each field establish purpose, necessity, least intrusive alternative, source/instrument, permitted access/use, risk and retention decision before collection. Use existing trustworthy aggregate evidence where suitable. Separate operational support or individual accommodation from research/analytics and do not repurpose individual support records merely because they exist.
+
+## 3. Distinguish identity, functional need and context
+
+Self-described identity, functional access need or preference and context of use answer different questions. Collect identity only when appropriate for a defined decision; make disclosure voluntary where suitable and do not force disclosure to receive access. Do not infer disability, diagnosis or preferences from feature use, assistive technology, speech, behaviour, account activity or task results.
+
+Use the EAA Annex I Section VII areas as practical functional coverage questions where appropriate, preserving the distinctions between access without or with limited vision, colour perception, without or with limited hearing, speech, manipulation or strength, reach, photosensitive seizure risk and cognition. Evaluate privacy across every relevant access route. Use the [Double FW EAA customer outcomes guide](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) and [QA functional profiles and customer reach](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Persona_Led_Reporting/Functional_Profiles_and_Customer_Reach.md). This research adaptation is not a mandatory legal classification or a medical scheme. Confirm any legal applicability separately using the [regulatory evidence guide](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md).
+
+Allow overlapping needs, alternative approaches, needs that vary with the task, no stated need, declined and missing responses. Environmental and situational constraints can affect anybody; do not count them as disability prevalence. The absence of a declared need is not evidence that someone has no need. Chosen access arrangements do not justify an enduring individual profile.
+
+## 4. Estimate demographic and customer reach responsibly
+
+The specialist [Accessibility Demographics estimation approach](https://github.com/Double-FW/Accessibility_Demographics/blob/main/methods/estimating-demographics.md) and [QA reach guidance](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Persona_Led_Reporting/Functional_Profiles_and_Customer_Reach.md) provide a method, not universal prevalence rates. Use compatible, dated, geography- and age-appropriate rates with definitions matching the actual functional threshold and population. Read the underlying evidence, denominator, question and exclusions. A diagnosis prevalence rate is not equivalent to a functional need, interaction preference or probability of a barrier; label an explicitly justified proxy scenario rather than present it as observed fact.
+
+For disjoint customer strata with known unique people N_i and compatible rates p_i, an estimated count is the sum of N_i multiplied by p_i. Divide by the defined total unique customer base for an estimated proportion. Record assumptions about transporting population estimates to the actual audience, uncertainty, omissions and whether rates and denominators are comparable. Age-standardised rates are not direct headcount multipliers. If suitable evidence is absent, report not estimable.
+
+Illustrative arithmetic only: a hypothetical audience with 6,000 people in one group and 4,000 in another, using invented scenario rates of 5% and 15%, yields 300 + 600 = 900 estimated people (9%). This is not actual population or customer evidence.
+
+Functional groups may overlap. If A and B contain compatible observed counts, the number in either group is count A plus count B minus the intersection. Without intersection evidence, report bounds rather than adding estimates as unique people: at least the larger individual count and at most the smaller of the total population and the sum. Do not assume independence. Avoid equating exposure to a barrier with all people sharing a need; separately estimate task reach, actual exposure, incidence and outcomes. Market opportunity or avoidable service costs require independent assumptions and evidence; do not promise savings or revenue from demographics alone.
+
+## 5. Measure the quality of experiences
+
+Use the intended outcome and context to select measures, not whichever metric is most easily collected. The [Design Thinking meaningful measurement guide](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/measurement/meaningful-measurement.md) proposes complementary technical, behavioural, reported experience and equity evidence; the [IDSO guide](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) preserves the existing 20 outcome IDs in a draft migration. Use the owning frameworks in their stated scope rather than create a new score. Functional and emotional POUR+S, agentic LGIR+S, IDSO and technical criteria are distinct lenses.
+
+| Measure | Definition to agree before collection | What to retain |
+| --- | --- | --- |
+| Reach and inability to start | Eligible people reaching or initiating a task divided by the relevant invited or eligible count; specify which. | Non-response, inaccessible entry, alternative channels, who remains unobserved. |
+| Correct task completion | Confirmed correct outcome divided by task attempts; also show completion among all eligible entrants where available. | Incorrect, partial, abandoned, blocked and assisted outcomes separately; exact end state. |
+| Information and comprehension | Evidence that people obtained relevant information and understood options, consequences and confirmation. | Method, neutral questions, missing information, actual and reported understanding. |
+| Effort and time | Timing boundaries, active effort, elapsed time, waiting, interruptions, errors and recovery. | Distributions and incomplete tasks; preserve chosen assistance and forced dependence separately. |
+| Access preferences and autonomy | Ability to use relevant chosen access strategy, control settings, refuse, revise, recover and choose support. | Scope, alternatives, actual behaviour and reported control; no diagnosis inference. |
+| Confidence, dignity, trust and satisfaction | Clearly defined accessible questions about the process and intended experience. | Scale labels and direction, instrument version, counts, distributions, missing responses and explanations; not evidence of objective safety or compliance. |
+| Continuing impact | Repeat journeys, support contacts, recovery, corrections and later outcomes. | Time window, attrition, comparable conditions, uncertainty and permission; not justification for indefinite tracking. |
+
+Use ordinary research to understand actual brand values and satisfaction. Assess functional and emotional outcomes together; a customer may have completed a task at unreasonable effort or with loss of dignity. Ask about service process separately from satisfaction with its underlying outcome. No universal task-time or satisfaction target follows from these frameworks. Select thresholds before evaluation based on decision consequences, evidence, affected people and actual authority. Do not treat the sighted mouse-user route as a universal baseline.
+
+## 6. Preserve denominators, uncertainty and comparative validity
+
+A measurement record should include decision, exact metric/instrument/version, unit, numerator/denominator, eligible population, selection, sample, missing values and reasons if known, reporting interval, task, conditions, relevant segment definitions, estimate and uncertainty, method and limitations. Include abandoned attempts and inaccessible entry. Report the number of valid responses for each item, not the recruited total if some did not answer. Avoid combining different denominators or double counting overlapping groups.
+
+For a fair comparison agree the same meaningful task and outcome, relevant familiarity, technology and context, independent expected end state, analysis plan and practically important differences. Select an appropriate design and sample for the planned inference. Use distributions and suitable uncertainty intervals when the evidence supports them. A statistically significant difference does not on its own establish practical importance, cause or representative sampling. A non-significant result is not proof of equivalence. Define a justified equivalence or non-inferiority margin and suitable method if claiming statistical equivalence. Do not invent missing variance from a mean and count. Before/after data alone cannot generally distinguish change from other influences.
+
+Averages can conceal substantial disadvantage, especially for smaller or unobserved groups. Compare relevant segments where justified and safe; retain qualitative explanations, conflicting observations and limitations. A credible individual observation can justify remediation without a population estimate. The [deceptive patterns research and measurement guide](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Research_and_Measurement.md) and [EAA customer outcomes guide](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) explain the importance of denominators, unobserved exclusions and appropriate comparison. Neither prescribes a universal sample size or statistical threshold.
+
+## 7. Protect data, privacy and choice
+
+Collect the minimum necessary from the start. Aggregate at the earliest practical point, separate research/contact and access-arrangement details, use controlled storage, protect evidence, restrict access to purposes, and plan deletion or review. Pseudonymisation is not anonymisation. Small cells, combinations, quotations, identifiers and linked activity may allow re-identification. Review disclosure risk before sharing; aggregate or suppress sensitive breakdowns where necessary while preserving accountable action on the issue in restricted records. Do not infer that an unreported segment had no problems.
+
+Do not assume third-party or off-estate collection, hashing, an accessibility feature event, aggregation, or use of a provider automatically makes data anonymous, lawful or safe. Review roles, actual data flows, provider retention, training/reuse, cross-service linkage, permissions and deletion. The [assistive technology data flows guide](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Assistive_Technology_Data_Flows_Risks_and_Review.md) supports this review. Participation consent, processing authority and authorisation of other uses are distinct. Obtain competent privacy review for the relevant jurisdiction and purpose.
+
+The UK ICO's [special category data explanation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/special-category-data/what-is-special-category-data/) and [personal data guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-is-personal-data/) illustrate why identifiable disability or health information, including some inferences, needs particular care and why pseudonymised data can remain personal data. Check current applicable law and authoritative advice with the competent owner. This guide is not legal advice and does not establish lawful basis, conditions, permissions or retention periods.
+
+## 8. Use evidence for decisions, not composite compliance scores
+
+Separate measures of activity, capability, delivered outcomes, technical conformance, economic estimates and public commitments. For example, training counts and resolved tickets may demonstrate activity; task observations and research help establish what changed for people. A maturity profile does not establish accessible experience and vice versa. Retain the evidence behind each claim, unresolved issues and actual owner.
+
+A proposed reporting record for an outcome should state the exact scope and period, measure, results, uncertainty/missing people, qualitative and technical evidence, comparisons, current interpretation, proposed action, decision owner and review trigger. Report both progress and remaining barriers. If using IDSO, preserve its existing outcome IDs and owner-defined findings; if using EAA practitioner guidance, preserve separately the chosen outcome finding and requirement conclusion. Do not convert a composite score to a legal conformance percentage. Corporate reporting models and formal statements require separate analysis; use this guide for evidence quality, not a new corporate reporting schema.
+
+Use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) to connect observations to tests and findings, and [Understanding Accessibility Regulation Compliance and Evidence](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md) for claims. Escalate unresolved barriers, correct them and retest. Preserve old evidence and document why conclusions change.
+
+### Illustrative example
+
+A fictional service surveys 80 people who completed a task. It finds high reported satisfaction, but has no response from people unable to start. Support staff report repeated problems with an inaccessible verification route. The satisfaction result describes respondents only. Commission accessible research across the entry and recovery routes, obtain independent technical observations, define the eligible population and task attempts, and report what cannot be estimated. Do not count the missing users as satisfied or use the survey to claim conformance.
+
+## 9. AI, evidence and knowledge governance
+
+The [CUSTOMER RESEARCH FRAMEWORK](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/CUSTOMER%20RESEARCH%20FRAMEWORK.md) proposes possible outputs such as personas, knowledge graphs and training data. These are formats, not permission for processing or reuse. The data ethics framework and purpose-specific approvals constrain them. A model may aid analysis of appropriately authorised evidence and construct explicitly bounded, statistically supported collective summaries as described in [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md); generated opinions are not survey responses. Do not use a model to infer disability, fabricate counts, assign individual risk or make consequential decisions. No raw participant data, restricted links, disability registers or individual transcripts belong in a public repository, RAG corpus or Hugging Face export.
+
+This guide is aligned editorially with the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Treat source scope, evidence provenance, uncertainty and actual decision rights as first-class information. Linked materials may have distinct statuses and licences; retrieve current versions separately. No actual customer dataset, prevalence rate, validated instrument, legal advice or organisational approval is supplied.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links above route to the current repositories. Check changes since review.
+
+- [Accessibility_Demographics](https://github.com/Double-FW/Accessibility_Demographics/tree/a1c60337fa3a3102507a23f2208b33d7164a2337) — reviewed revision `a1c60337fa3a3102507a23f2208b33d7164a2337`.
+- [Data_Ethics_and_Disability](https://github.com/Double-FW/Data_Ethics_and_Disability/tree/edbe677c0b7502a0c591355cbcbd2ee8d1b29fb8) — reviewed revision `edbe677c0b7502a0c591355cbcbd2ee8d1b29fb8`.
+- [Deceptive_Patterns_and-Inclusive_Experience_Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/tree/76540418e09d9643856b4383eaa516afcab91da9) — reviewed revision `76540418e09d9643856b4383eaa516afcab91da9`.
+- [Design_Thinking](https://github.com/Double-FW/Design_Thinking/tree/1a57a54da643eb21931fb84620d084d68a0ef6e5) — reviewed revision `1a57a54da643eb21931fb84620d084d68a0ef6e5`.
+- [European-Accessibility-Act-EAA-Compliance-Approach](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/tree/99f5f9fca42f6b1203ad144402bdb321e20cf548) — reviewed revision `99f5f9fca42f6b1203ad144402bdb321e20cf548`.
+- [QA_Accessibility_Testing](https://github.com/Double-FW/QA_Accessibility_Testing/tree/26ef770bceb2d4058601400051f806972293f000) — reviewed revision `26ef770bceb2d4058601400051f806972293f000`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
+**Source qualification for owner review:** the ethical framework’s aggregation sequence must not be interpreted as permission to collect unnecessary identifiers first. Minimise before collection, as the EAA research guide explicitly specifies. The demographic method remains exploratory and independent review is pending; example rates are not default estimates. Earlier timing bands are illustrative, not universal thresholds.

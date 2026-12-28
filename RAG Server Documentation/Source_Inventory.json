@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "3805ee32114889ce5a78833a9faeb4c737bcd4ce",
-  "source_count": 20,
+  "source_revision": "d7a95ffbbae31b3b8a39a856b8843ff6510f31b3",
+  "source_count": 23,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
     {
@@ -124,7 +124,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "c8a1efbc32d9c6f5ad6a2ab96433cbf2d03231c3"
+      "git_blob": "8655d6774eb43a008c46f14ab5115546cd9c7e36"
     },
     {
       "id": "S014",
@@ -179,7 +179,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "24e52bf55e1fc777f6a662e7a1fc528e61ebdf9b"
+      "git_blob": "852b442269d700736cf8ab4a036d51b31dadedec"
     },
     {
       "id": "S019",
@@ -201,7 +201,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
       },
-      "git_blob": "6f56b2c39bde96d801263419703facaee62d944c"
+      "git_blob": "052ab60a0544fbef370776a87e3110fb61f241b4"
     },
     {
       "id": "S022",
@@ -212,7 +212,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
       },
-      "git_blob": "69483ef50b0da91bb0852bc32055803d60bde2e4"
+      "git_blob": "8aeff860916105fdfd42487f96a69e0df0a3379f"
     },
     {
       "id": "S023",
@@ -223,13 +223,46 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers."
       },
-      "git_blob": "a78c9e894655d4e13d884e79cfb9fbb40068c646"
+      "git_blob": "5707039473045908e5df4bb9c319a81db44caac2"
+    },
+    {
+      "id": "S024",
+      "path": "Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md",
+      "kind": "markdown",
+      "authority": "Draft assurance coordination; not an executed test, conformance assessment, release approval or certification.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft assurance coordination; not an executed test, conformance assessment, release approval or certification."
+      },
+      "git_blob": "0c34acda8abdefcf1fa2125cb0c996de50929a44"
+    },
+    {
+      "id": "S025",
+      "path": "Knowledge Base Documents/Inclusive Research Participation and Co-design.md",
+      "kind": "markdown",
+      "authority": "Draft research and participation guidance; not participant testimony, consent, an approved study or representative data.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft research and participation guidance; not participant testimony, consent, an approved study or representative data."
+      },
+      "git_blob": "89f68d34fa1071dfb05ea9f664b2d3e6919107cc"
+    },
+    {
+      "id": "S026",
+      "path": "Knowledge Base Documents/Disability Data Measurement and Evidence.md",
+      "kind": "markdown",
+      "authority": "Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
+      },
+      "git_blob": "e5ffd7f00a558caab69240048d66c5c97521739e"
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "76907265c747d1e4cd95e4e66615847790078efc",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "a9e51b0da74cf1f523c59be700cfbaf42316a2ed",
-    "huggingface/export-config.json": "581cb351d056ee38fa7c3bb0efe057829d5cf5df"
+    "AGENTS.md": "926c6f9048d01db438c7a0438d606274313095bb",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "4b04cda1f001a1f863cc029a4e143cc404f9fe3a",
+    "huggingface/export-config.json": "43406b14b8adb07f0f973b92b796d2c1a50ab4be"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }

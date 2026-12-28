@@ -35,3 +35,15 @@ Source revision `3805ee32114889ce5a78833a9faeb4c737bcd4ce`: 20 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.468254 |
 
 All existing development floors pass. Challenge results for fielded lexical and lexical fusion each fell by one hit relative to the preceding checkpoint; no challenge tuning was performed. Three additional source-discovery smoke queries are tested separately (all three pass); they do not demonstrate answer correctness or complete evidence retrieval. No decision-producing adapter, live RAG/MCP service or Hugging Face publication was exercised.
+
+## Phase 1 batch 3 checkpoint
+
+Source revision `d7a95ffbbae31b3b8a39a856b8843ff6510f31b3`: 23 selected sources and 671 chunks. S024–S026 introduce draft technical assurance, inclusive research and ethical measurement guides. Previous development and challenge cases and floors are unchanged. The corpus has expanded; this checkpoint does not establish a general retrieval improvement.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.460714 |
+| Fielded lexical | 14/28 / 14/28 | 6/10 / 6/10 | 0.442744 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.488690 |
+
+All existing development floors pass. Fielded lexical challenge top-five hits declined by one from batch 2; BM25 challenge top-ten evidence hits also fell from 10/10 to 9/10. No challenge tuning or threshold change. Six source-discovery smoke queries pass (including the three new sources); they do not establish complete evidence retrieval or answer quality. No decision-producing adapter, live deployment or Hugging Face publication was exercised.

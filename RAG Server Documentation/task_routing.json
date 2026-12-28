@@ -232,5 +232,50 @@
     ],
     "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers.",
     "unresolved_paths": []
+  },
+  {
+    "task": "Accessibility testing, evaluation and assurance",
+    "start_with": [
+      {
+        "path": "Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md",
+        "source_id": "S024"
+      }
+    ],
+    "required_context": [
+      "person goal, organisation and delivery context",
+      "scope, actual evidence, owner, source status and limitations"
+    ],
+    "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft assurance coordination; not an executed test, conformance assessment, release approval or certification.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Inclusive research, participation and co-design",
+    "start_with": [
+      {
+        "path": "Knowledge Base Documents/Inclusive Research Participation and Co-design.md",
+        "source_id": "S025"
+      }
+    ],
+    "required_context": [
+      "person goal, organisation and delivery context",
+      "scope, actual evidence, owner, source status and limitations"
+    ],
+    "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft research and participation guidance; not participant testimony, consent, an approved study or representative data.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Disability data, measurement and evidence",
+    "start_with": [
+      {
+        "path": "Knowledge Base Documents/Disability Data Measurement and Evidence.md",
+        "source_id": "S026"
+      }
+    ],
+    "required_context": [
+      "person goal, organisation and delivery context",
+      "scope, actual evidence, owner, source status and limitations"
+    ],
+    "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice.",
+    "unresolved_paths": []
   }
 ]
