@@ -16,7 +16,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 1. Emotion and function | [Principles: emotional lens](Principles.md#2-brand-experience-the-emotional-lens) | Covered |
 | 2. Language and otherness | [Design strategy: inclusive language](Design_Strategy.md#inclusive-language-and-tone) | Partial: explicitly address othering while naming disabled people and barriers. |
 | 3. Inclusion in strategy | [Business case: commitments](Business%20Case%20for%20Accessibility%20and%20Inclusion.md#from-values-to-executive-commitments) | Covered |
-| 4. Games, media and social currency | [Inclusive design: expressive value](Inclusive_Design_Thinking.md#from-design-principles-to-observable-outcomes) | Partial: more detailed social participation guidance is being developed separately. |
+| 4. Games, media and social currency | [Cultural participation and social currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md#1-access-to-culture-includes-the-opportunity-to-belong-and-contribute) | Covered |
 | 5. Early, continuous inclusion | [Inclusive design lifecycle](Inclusive_Design_Thinking.md#work-across-the-whole-design-lifecycle) | Covered |
 | 6. Research participation | [Policy: participation](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#3-involve-the-people-the-policy-affects); [Inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md#1-nothing-about-us-without-us) | Covered |
 | 7. Demographics and identity | [Data, measurement and evidence](Disability%20Data%20Measurement%20and%20Evidence.md#3-distinguish-identity-functional-need-and-context) | Covered |
