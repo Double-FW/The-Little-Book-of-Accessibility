@@ -221,6 +221,49 @@ Methodologies include:
 - Tone of voice guidelines aligned with accessibility  
 - Testing comprehension across audience groups  
 
+### Language, disability and otherness
+
+Otherness is created when the ordinary audience is imagined as non-disabled and everyone else is treated as an exception, an accommodation request or a separate market. Language can make this assumption visible. It can also obscure responsibility: saying that someone "struggles with a form" may conceal that its instructions, controls or feedback prevent participation. Design language should describe the relationship between the person, task and barrier, not assign failure to the person.
+
+The [Little Book lesson on language](../The_Little_Book_Of_Accessibility_Thinking.md#2-language-of-accessibility-and-avoiding-otherness) connects inclusion to normal delivery. An inclusive audience includes disabled people from the start; references to "everyone", "our employees" or "customers" should not implicitly mean people without disabilities. Equally, avoiding the word disability is not inclusion. Explicitly name Deaf, disabled and neurodivergent people, or the relevant access need, when it matters to representation, accountability, evidence, discrimination, policy or removal of a barrier. Do not turn universal language into invisibility.
+
+Use identity terms in keeping with the person's or community's own preference and the communication context. In British English, "disabled people" is a useful social-model expression, and "people with disabilities" is also used, especially in different cultural, international and legal contexts. Do not impose one term on everybody or rewrite someone's self-description. Some people identify as Deaf and as members of a linguistic and cultural community; some do not identify as disabled. Neurodivergent is not synonymous with unable to understand, and neurodiversity refers to variety across people rather than a diagnosis. Follow the [Double FW controlled foundations terminology](https://github.com/Double-FW/Terminology-and-Principles/blob/main/glossary/foundations.md) in its stated scope. The [GOV.UK guidance on language about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability) provides complementary UK examples; it is not a universal prescription or permission to override people's own terms.
+
+Describe a functional access need when it is relevant: a person uses a screen reader, needs a non-voice route, or needs time to review an explanation. Do not infer an identity, diagnosis, ability or preference from an interaction, technology or disclosure. Use the person's chosen guidance for communication and respect privacy; do not require someone to explain their impairment to receive ordinary access. Refer to the [social and functional model guidance](Principles.md#who-is-in-scope-a-functional-and-social-model-view) and [data ethics](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+#### Examples of changes to organisational language
+
+These alternatives illustrate more precise language rather than impose a prohibited-word list. Adapt them to the actual context and evidence.
+
+| Instead of | Consider | Why |
+| --- | --- | --- |
+| Normal customers and disabled customers | Customers, including disabled customers; or the actual groups being compared | Avoid assuming one group is standard and the other exceptional. |
+| We add accessibility for people who need it | We design and deliver services so disabled people can participate alongside other customers | Make inclusive delivery an ordinary responsibility. |
+| Special needs user | Person's stated access need, if relevant | Identify a useful requirement rather than labelling someone as a problem. |
+| Wheelchair-bound employee | Employee who uses a wheelchair | Describe the access method without implying confinement. |
+| The user failed to complete the form | The person could not complete the form; the observed barrier was the inaccessible control (when supported by evidence) | Separate observed outcomes and causes; avoid blame and do not invent the cause. |
+| We cater for the vulnerable | Describe the actual people, barriers, choices and support in the context | Avoid paternalism; vulnerability can be contextual and does not define a person. |
+| We gave people a voice | People contributed through accessible routes and influenced the decision (where evidenced) | Recognise agency and distinguish opportunities from actual influence. |
+
+Maintain the organisation's character while making content intelligible. Use natural language, meaningful words, familiar signifiers, clear actions and sufficient context. Avoid unnecessary jargon or euphemism, pity, presumed heroism, diagnosis-as-metaphor, infantilising tone and language that speaks on someone's behalf. Do not police ordinary expressions such as "see you" when there is no exclusionary meaning. Do not remove necessary technical or legal terminology; explain it and preserve its scope. Do not simplify meaning by omitting qualifications, options or consequences. The [brand voice and comprehension guidance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/07-language/voice-tone-and-comprehension.md) and [Cognitive Design Principles](https://github.com/Double-FW/Cognitive-UX-Design/blob/main/Cognitive%20Design%20Principles.md) support clarity, comprehension and brand expression.
+
+#### Evaluation and accountability
+
+Evaluate whether people can recognise themselves as part of the intended audience, find meaning, understand choices, and receive respectful treatment. Ask people about language in context rather than presume uniform preference. Review word choice, imagery, representation and decision-making processes together, including accessible invitations, service messages, complaints, employment and publicity. Preserve individual preferences, disagreement and relevant cultural context; one participant is not a spokesperson for everyone.
+
+For organisational commitments, communicate what is actually delivered, what remains a barrier, what action is planned and who owns it. Track whether inclusive language changes decisions, funding, design, representation, accessibility and responsibility; changing a word alone does not solve a barrier. A statement of inclusion is not evidence of implementation. Use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md) for cross-channel delivery and [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) for functional and emotional outcomes.
+
+AI may help identify unclear or othering language, preserve meaning across formats and propose options. It must not infer identity from appearance or behaviour, overwrite chosen identity terms, remove references to discrimination, fabricate a participant's perspective, or make representation or publication decisions without authority. This proposed extension is aligned editorially with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005 and P-101–P-105. It does not claim an adopted language policy or universal consensus.
+
+
+#### Reviewed sources for this extension
+
+This extension is draft editorial guidance. The specialist paths above were checked at these revisions on 28 December 2026; check changes since review.
+
+- [Accessible_Branding_Systems](https://github.com/Double-FW/Accessible_Branding_Systems/tree/1bdebf72b77b1cf132078e3eadfd222fe7f5c45b) — reviewed revision `1bdebf72b77b1cf132078e3eadfd222fe7f5c45b`.
+- [Cognitive-UX-Design](https://github.com/Double-FW/Cognitive-UX-Design/tree/d9d26463e40e7d7e2c12f5bed1d7e4e8bc08facb) — reviewed revision `d9d26463e40e7d7e2c12f5bed1d7e4e8bc08facb`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
 ---
 
 ## Leveraging Brand Heritage

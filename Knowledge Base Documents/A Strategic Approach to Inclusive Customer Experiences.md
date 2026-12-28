@@ -129,3 +129,5 @@ This draft follows the [Double FW principle registry](https://github.com/Double-
 For participant involvement and comparative measures use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md); connect them to technical findings via [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
 
 For detailed brand expression and agent-mediated journeys, use [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) and [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md).
+
+For accessible transaction, service and relationship communications across formats and channels use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md).
