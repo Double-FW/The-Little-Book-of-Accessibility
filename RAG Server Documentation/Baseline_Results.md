@@ -71,3 +71,15 @@ Source revision `e744ed67e7980933038b8988244c881799b506c8`: 27 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.441667 |
 
 All prior development floors pass, with 12 source-discovery queries passing, including checks for the two exact extended heading paths. Fielded lexical development hit@5 increases by one; its challenge hit@5 decreases by one. Fielded and fusion reciprocal ranks decline; BM25 challenge top-ten evidence remains 9/10. Documented without tuning against challenge or changing thresholds. Offline retrieval is not answer quality or a live deployment. No decision-producing adapter or Hugging Face publication was exercised.
+
+## Phase 1 corporate analysis and reporting checkpoint
+
+Source revision `b1ab024e50f09be9066f2794ff31ee4832d58bf4`: 28 selected sources and 760 chunks. S031 introduces draft strategic management guidance for SWOT, Balanced Scorecard, 7S, Ansoff and GE–McKinsey Nine-Box. Existing development evidence anchors are preserved; Q03's two development cases now also recognise explicitly qualifying 7S evidence in S031. Before recognising that alternative, BM25 MRR was 0.398214 (below the existing 0.413492 floor) because the new guide ranked above the original evidence for both questions. Original development benchmark and holdback still return 17/28 and 8/10 evidence hits at five, respectively. Challenge questions, labels and all floors are unchanged; no challenge tuning.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.442857 |
+| Fielded lexical | 15/28 / 15/28 | 8/10 / 8/10 | 0.443750 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.479167 |
+
+All development floors pass with the expanded evidence labels. Scores are not strictly comparable to the previous v2 development checkpoint because of that label change; no general retrieval improvement is established. BM25 challenge top-ten evidence remains 9/10. Fifteen source-discovery queries pass, including three for the new guide. RAG freshness, inventory, chunks and routing checks, 23 RAG unit tests, 16 export/publishing unit tests (with mocked publishing), and relative link/anchor checks on changed source documents passed. No live RAG/MCP, decision-producing adapter or Hugging Face publication was exercised.
