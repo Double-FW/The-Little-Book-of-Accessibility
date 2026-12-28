@@ -135,5 +135,5 @@ Use the [Double FW Terminology and Principles framework](https://github.com/Doub
 - [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/main/Champions_Resource_Map.md): choosing resources for a barrier and an accountable owner.
 - [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability): ethical data, research and participation.
 - [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles): shared terminology and principles, including their review status.
-- [Business Case for Accessibility, Inclusive Design and Inclusive Brand Values](Business%20Case%20for%20Accessibility,%20Inclusive%20Design%20and%20Inclusive%20Brand%20Values.md): wider organisational opportunities.
-- [Executive Commitments on Disability Inclusion](Executive%20Commitments%20on%20Disability%20Inclusion.md): developing credible commitments.
+- [Business Case for Accessibility and Inclusion](Business%20Case%20for%20Accessibility%20and%20Inclusion.md): wider organisational opportunities.
+- [Executive and Organisational Commitments toolkit](https://github.com/Double-FW/Executive-and-Organisational-Commitments): developing credible commitments.

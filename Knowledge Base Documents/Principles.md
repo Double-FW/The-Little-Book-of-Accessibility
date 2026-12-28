@@ -62,7 +62,7 @@ Digital experiences have continued to evolve and mature. Shopping, socialising, 
 
 For a shopping journey, ask whether someone can compare choices, understand the total cost, place and verify an order and resolve a problem. For a game, also ask whether the person can experience relevant challenge, discovery and enjoyment. For an intranet, ask whether an employee can complete their work and understand the result without disproportionate effort.
 
-**Status:** Satisfaction is an additional Double FW experience principle. It is **not a fifth WCAG principle**, a WCAG success criterion or a replacement for conformance assessment. A satisfactory rating does not erase a barrier, and a technical pass does not prove satisfaction. Involve disabled people, compare experiences in context and record evidence, differences and uncertainty.
+**Status:** Satisfaction is an additional Double FW experience principle. The owning draft uses the principle name **Satisfactory** (POUR+S); this book also uses **Satisfaction** for the outcome lens. A reported satisfaction measure is only one form of outcome evidence. It is **not a fifth WCAG principle**, a WCAG success criterion or a replacement for conformance assessment. A satisfactory rating does not erase a barrier, and a technical pass does not prove satisfaction. Involve disabled people, compare experiences in context and record evidence, differences and uncertainty.
 
 Further guidance: [POUR for Branding Systems and Customer Experience](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX).
 

@@ -553,7 +553,7 @@ When the request completes, state what completed and what follows. Provide coher
 
 # 20 Develop organisational capability
 
-The knowledge base describes five levels of multimodal design maturity. Use these as a discussion framework for improving practice, supported by examples from actual journeys and systems.
+The following five descriptions of multimodal design practice are an illustrative improvement framework, supported by examples from actual journeys and systems. They are not the specialist organisational maturity model, a validated scoring scale or evidence of conformance. For organisational AI-readiness capability, use the current [specialist maturity model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) within its scope; do not translate these descriptions into its scores.
 
 | **Level**                                 | **Character of practice**                                                 | **Improvement focus**                                    |
 | ----------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------- |

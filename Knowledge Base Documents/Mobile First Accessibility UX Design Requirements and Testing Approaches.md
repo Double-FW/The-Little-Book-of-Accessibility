@@ -2,6 +2,8 @@
 
 ---
 
+This is draft mobile UX and test-planning guidance, not an independent conformance standard. The must/should labels express proposed design expectations in this guide; verify applicable requirements, platform behaviour, test conditions and exceptions separately. A checked item is scoped evidence, not confirmation of accessibility across all users or contexts. Use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) for the distinction between test evidence, experience and formal conclusions. The detailed standards and platform comparison is deferred to the dedicated mobile review.
+
 ## Foundational Principles
 
 Accessible mobile applications and websites must be designed and developed using approaches that ensure compatibility, predictability, and inclusivity across different user needs and technologies.
@@ -43,7 +45,7 @@ Provide equivalent information across multiple modalities. Ensure synchronisatio
 Audio must not play automatically unless users are clearly informed and provided with immediate controls to stop, pause, or mute playback.
 
 **Approach**  
-Ensure users initiate audio playback or are given explicit control and warning.
+Prefer user-initiated playback, consistent with [controllable media guidance](Multimodal_Digital_Product_and_Service_Design_Guidance.md#13-provide-controllable-and-equivalent-media). If automatic playback is proposed, verify the applicable restrictions and ensure the user can control it immediately without needing to perceive the sound.
 
 **Testing Procedure**  
 - Identify screens where media loads  
@@ -278,7 +280,7 @@ Avoid visual patterns that may trigger adverse reactions.
 - Measure frequency  
 
 **Outcome**  
-- Content is safe or includes warnings and controls  
+- Assess against the applicable flashing requirements using an appropriate method; a warning or playback control is not evidence that flashing content satisfies those requirements. Do not claim safety from a frequency check alone.
 
 ---
 
@@ -472,7 +474,7 @@ Ensure all elements communicate purpose and state.
 
 ## Outcome-Based Validation
 
-Accessibility is confirmed when:
+Outcome evaluation should investigate whether:
 
 - Users can complete tasks successfully  
 - Content is understandable and usable  
@@ -480,4 +482,4 @@ Accessibility is confirmed when:
 - Assistive technologies function correctly  
 - Users can adapt the experience to their needs  
 
-These outcomes must be consistently achievable across different user capabilities and contexts.
+Evaluate these outcomes across relevant user capabilities, contexts and complete tasks, and record the observed scope, remaining barriers and untested conditions. These results complement technical, manual and assistive technology evidence; they do not independently establish universal accessibility or formal conformance.

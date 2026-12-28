@@ -29,7 +29,7 @@ Brand values related to inclusion must be converted into concrete, actionable re
 To operationalise inclusion:
 - Define clear expectations for how users should perceive, understand, and interact with outputs  
 - Incorporate inclusive design questions directly into briefs and acceptance criteria  
-- Establish measurable success criteria that reflect user outcomes rather than internal compliance  
+- Establish measurable success criteria that reflect user outcomes alongside applicable requirements and delivery evidence
 - Ensure all stakeholders understand how inclusion contributes to quality and effectiveness  
 
 By framing inclusion as a requirement tied to user experience, teams become accountable for delivering outcomes that are both accessible and meaningful.
@@ -83,7 +83,7 @@ Describe how design reviews should support inclusive outcomes.
 Design reviews must expand beyond aesthetics and delivery speed to include evaluation of accessibility and inclusion. This requires establishing clear review criteria that reflect user experience outcomes.
 
 Inclusive reviews should assess:
-- Whether the content is understandable without additional effort  
+- Whether the content is understandable with appropriate effort and chosen support
 - Whether interaction patterns are intuitive and predictable  
 - Whether the design supports user confidence and reduces anxiety  
 
@@ -188,12 +188,12 @@ Describe how a Design Project Manager should evaluate success.
 
 ### Explanation  
 
-Success must be measured in terms of user experience rather than solely by deadlines or outputs. Inclusive success is indicated by whether users can engage without confusion, stress, or additional support.
+Success must be measured in terms of user experience rather than solely by deadlines or outputs. Inclusive success is indicated by whether people have a comparable opportunity to engage with appropriate effort, choice and dignity, including support they choose. Support use is not itself failure; assess avoidable dependence or inability to obtain support.
 
 Evaluation methods include:
 - Observing task completion and error rates  
 - Gathering qualitative feedback on user confidence and satisfaction  
-- Identifying reductions in support requests  
+- Investigating changes in support requests alongside successful access to support, outcome evidence and unresolved barriers
 
 These measures reflect both quality and effectiveness.
 
@@ -245,7 +245,7 @@ Non-negotiable elements are those that prevent exclusion, confusion, or harm. Th
 To identify them:
 - Assess which features are critical for understanding and interaction  
 - Evaluate the consequences of removal  
-- Prioritise elements that support the widest range of users  
+- Prioritise according to the consequences of exclusion, applicable duties, commitments and affected tasks, not audience size alone
 
 Identify the access and dignity outcomes that must be preserved for the affected people and tasks. Do not treat a vague minimum as permission to leave a barrier unresolved or to waive an applicable duty.
 

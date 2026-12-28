@@ -67,7 +67,7 @@ Explain the emotional dimension of accessibility and inclusion in content.
 
 ### Explanation  
 
-Accessibility is not solely about usability or compliance; it is fundamentally emotional. Inclusive content reduces anxiety, cognitive load, and feelings of exclusion, while increasing confidence, trust, and a sense of belonging.
+Accessibility includes technical, functional and emotional experience; none substitutes for another. Inclusive content can reduce unnecessary cognitive effort and uncertainty and support confidence, trust and belonging. Evaluate actual experiences instead of assuming how people feel.
 
 To design for emotional accessibility, practitioners should:
 - Use clear and respectful language that avoids ambiguity or unnecessary complexity  
@@ -198,14 +198,14 @@ Explain how inclusive design creates market and efficiency opportunities.
 
 ### Explanation  
 
-Inclusive design improves operational efficiency by reducing rework, lowering support demand, and minimising fragmentation across channels. It also expands market reach by including disabled users, older audiences, and people in situational constraints.
+Inclusive design can improve operational efficiency by reducing avoidable rework and fragmentation across channels, and may reduce unnecessary support demand. It can also extend participation across existing or new audiences. Measure outcomes before attributing commercial or operational benefits; reduced support contacts do not demonstrate inclusion when people cannot reach support.
 
-Organisations benefit through:
+Potential benefits to investigate include:
 - Higher engagement and conversion rates  
 - Stronger customer loyalty  
 - Enhanced brand reputation  
 
-Accessibility is therefore both a commercial and operational advantage.
+Accessibility can offer commercial and operational advantages, but duties and equitable access do not depend on demonstrating those advantages. See the [Business Case](Business%20Case%20for%20Accessibility%20and%20Inclusion.md).
 
 ---
 
@@ -241,7 +241,7 @@ Techniques include:
 - Reducing unnecessary complexity  
 - Designing with empathy for diverse experiences  
 
-When users feel genuinely considered, they respond with trust, loyalty, and advocacy.
+Feeling genuinely considered may support trust, loyalty and advocacy; investigate this through appropriate research rather than assuming the response.
 
 ---
 
@@ -259,7 +259,7 @@ Approaches include:
 - Standardising practices across teams  
 - Continuously evaluating outcomes  
 
-This reduces long-term costs and ensures resilience.
+This may reduce avoidable long-term costs and support resilience; review actual effectiveness.
 
 ---
 
@@ -288,14 +288,14 @@ Explain the importance of defining “everyone.”
 
 ### Explanation  
 
-Defining “everyone” ensures that design decisions account for all potential users, including those who interact through non-visual means such as screen readers or braille displays.
+Defining “everyone” helps teams identify their intended audience, including people who interact through non-visual means such as screen readers or Braille displays. Identify missing perspectives and unintended exclusion rather than assuming that defining an audience establishes coverage or permits excluding people.
 
 Practitioners must:
 - Identify the full range of users they aim to serve  
 - Consider different modes of interaction  
 - Apply design intent to all experiences, not just visual ones  
 
-This prevents exclusion from being designed into the product.
+This helps identify and prevent exclusion from being designed into the product; evaluate what actually happens.
 
 ---
 
@@ -338,7 +338,7 @@ Compare visual-only design with inclusive design.
 
 ### Explanation  
 
-Designing only for visual experience leaves other interaction modes unsupported, resulting in exclusion. Inclusive design ensures that all users, including those using assistive technologies, receive a complete and intentional experience.
+Designing only for visual experience leaves other interaction modes unsupported, resulting in exclusion. Inclusive design aims to provide a complete and intentional experience across relevant modes, including assistive technologies. Confirm the experience through evaluation.
 
 This involves:
 - Designing for auditory and tactile interactions  
@@ -354,7 +354,7 @@ Summarise the key principle for inclusive design.
 
 ### Explanation  
 
-The core principle is to provide a designed experience for everyone. This means applying intentional design thinking to both visual and non-visual aspects of a product, ensuring that all users can access and engage with the experience.
+The core principle is to provide a designed experience for everyone. This means applying intentional design thinking to both visual and non-visual aspects of a product, seeking comparable opportunities to access and engage with the experience. The principle is an ambition, not proof that everyone can already participate.
 
 By defining what constitutes a designed experience and identifying who is included in “everyone,” organisations establish a strong foundation for inclusive, high-quality design.
 

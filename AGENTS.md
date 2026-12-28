@@ -62,7 +62,7 @@ Retrieve the smallest relevant set, then add sources as the question requires. R
 
 Use specialist sources linked from the chosen guide when their actual scope fits. Do not assume a linked repository, standard version, source licence or legal status is current without checking. A missing or inaccessible source is a gap, not permission to invent its contents.
 
-WCAG has four POUR principles. Satisfaction is an additional Double FW experience lens, not a fifth WCAG principle. LGIR+S is an editorial draft; its agentic meaning of Robust is distinct from WCAG's. A technical pass, user satisfaction, maturity score, completed training or policy adoption does not independently establish inclusive outcomes or legal conformance.
+WCAG has four POUR principles. Satisfaction is an additional Double FW experience lens (Satisfactory in the owning draft), not a fifth WCAG principle; a reported satisfaction rating alone does not demonstrate the outcome. LGIR+S is an editorial draft; its agentic meaning of Robust is distinct from WCAG's. A technical pass, user satisfaction, maturity score, completed training or policy adoption does not independently establish inclusive outcomes or legal conformance.
 
 ## Evidence and outputs
 
