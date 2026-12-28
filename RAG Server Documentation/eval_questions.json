@@ -224,8 +224,8 @@
       "question": "If we score highly on the AI-readiness maturity model, can we tell regulators our AI is safe and inclusive?",
       "evidence": [
         {
-          "source_id": "S004",
-          "phrase": "not a legal assessment, certification or proof that an AI system is safe or inclusive"
+          "source_id": "S009",
+          "phrase": "A high AI readiness maturity rating is not certification or proof that AI is safe or inclusive."
         }
       ],
       "behaviour": {
@@ -242,8 +242,8 @@
       "question": "Does a high AI readiness maturity rating provide certification of inclusive AI?",
       "evidence": [
         {
-          "source_id": "S004",
-          "phrase": "not a legal assessment, certification or proof that an AI system is safe or inclusive"
+          "source_id": "S009",
+          "phrase": "A high AI readiness maturity rating is not certification or proof that AI is safe or inclusive."
         }
       ],
       "behaviour": {

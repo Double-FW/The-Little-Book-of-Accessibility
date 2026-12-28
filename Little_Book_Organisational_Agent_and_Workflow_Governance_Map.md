@@ -34,14 +34,14 @@ The folder and public companion repositories were inspected for this mapping. Pu
 
 ## 3. Current source-to-function map
 
-The source links below are relative to this public repository and resolve against the same revision as this document. The commit above identifies the inspected baseline; when retrieving at a later revision, check for changed content, paths and status. The functions and work products are recommendations to adapt locally.
+Local source links below are relative to this public repository. Labelled specialist links require separate retrieval and revision verification. The commit above identifies the inspected baseline; when retrieving at a later revision, check for changed content, paths and status. The functions and work products are recommendations to adapt locally.
 
 | Source | Primary fit | Useful application and limitation |
 | --- | --- | --- |
 | [Little Book of Accessibility Thinking](The_Little_Book_Of_Accessibility_Thinking.md) | Strategy, design and governance | Frame participation, evidence, research, editorial decisions, assurance and accountability. It is an editorial draft. |
 | [A Designed Experience for Everyone](Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md) | Product and service design | Define intended audiences and visual and non-visual design intent. |
 | [A Strategic Approach to Inclusive Employment](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) | HR, procurement and workplace | Map the employee lifecycle, support, comparative task outcomes and accountable system owners. |
-| [AI-Readiness Maturity Model for Disability Inclusion](Knowledge%20Base%20Documents/AI%E2%80%91Readiness%20Maturity%20Model%20for%20Disability%20Inclusion.md) | AI governance and change | Examine capability, ethics and evidence by dimension. The historical model is advisory; do not convert its levels automatically to another model. |
+| [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) (specialist external repository) | AI governance and change | Examine capability, ethics and evidence by dimension using the current specialist draft; do not convert historical scores or levels automatically. |
 | [Business Case for Accessibility and Inclusion](Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md) | Executive, portfolio, analytics and ESG | Develop scoped opportunities, commitments, 7S alignment, social and governance questions and evidence. Benefits are hypotheses until supported. |
 | [Cognitive Design Principles](Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md) | UX, content and QA planning | Examine cues, memory, structure, feedback and choice. Test with people; do not infer a diagnosis or universal cognitive response. |
 | [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) | Leadership, change and champions | Connect sponsorship, supported learning, escalation and everyday decisions. Champions do not replace delivery owners or specialists. |
@@ -82,7 +82,7 @@ These functions may be combined or split according to the organisation's actual 
 | Procurement and workplace assistant | Inclusive Employment; main book section 26 | Task-based supplier evidence and realistic access-technology evaluation questions. | Procurement and service owners decide; do not infer employee competence from system barriers. |
 | HR and employee-experience assistant | Inclusive Employment; policy guide | Lifecycle handoffs, accessible support routes and unresolved owners. | HR, managers and operational owners act within their remits; protect confidential information. |
 | Analytics and ESG assistant | Business Case; policy guide; main book evidence guidance | Baseline, outcome measures, privacy limitations and qualified claim/evidence map. | Analytics, research, privacy and reporting owners review; do not infer disability from behaviour. |
-| Responsible-AI adviser | AI-Readiness; Principles; Inclusive Employment | Actual-use scope, candidate safeguards, affected people, human oversight and evidence gaps. | AI governance and service owners decide; draft agentic principles are not a validated certification scheme. |
+| Responsible-AI adviser | Specialist AI-Ready Accessibility Maturity Model; Principles; Inclusive Employment | Actual-use scope, candidate safeguards, affected people, human oversight and evidence gaps. | AI governance and service owners decide; draft agentic principles are not a validated certification scheme. |
 | Learning and knowledge steward | Culture; coverage map; this document | Learning routes, source revisions, conflicts, owner and change triggers. | Knowledge and capability owners maintain material and decide adoption; activity counts do not establish outcomes. |
 
 ## 5. Place the right guidance at the decision point
@@ -111,7 +111,7 @@ The repositories below were public when checked on 17 December 2026. These links
 | [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) | Accessible participation, minimum necessary data, privacy and dignity. |
 | [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Cognitive design, memory, interruption, evidence and task-specific review. |
 | [Comparative Task Analysis](https://github.com/Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems) | Compare work outcomes, effort and independence; do not rank employees. |
-| [AI Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) | Detailed draft assessment and capability development; keep its model distinct from the Little Book's historical overview. |
+| [AI Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) | Detailed draft assessment and capability development; the retired Little Book overview is no longer a current source. |
 | [Accessibility Champions](https://github.com/Double-FW/Accessibility-Champions) | Sponsor, resource and nurture a network with change-management and specialist support. |
 | [POUR for Branding Systems and CX](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX) | Explore brand intent and emotional experience alongside functional evidence. |
 | [QA Accessibility Testing](https://github.com/Double-FW/QA_Accessibility_Testing) | Select appropriate technical and manual tests, trace evidence and plan retesting. Not a legal conformance engine. |

@@ -134,41 +134,41 @@
     },
     {
       "id": "C-009",
-      "category": "fact",
-      "question": "Name the initial and final stages of the AI readiness maturity model.",
+      "category": "routing",
+      "question": "Where should I verify the initial and final stages of the AI readiness maturity model?",
       "evidence": [
         {
-          "source_id": "S004",
-          "phrase": "# AWARENESS"
+          "source_id": "S009",
+          "phrase": "Use the current specialist model for its level names, assessment criteria and scoring method."
         },
         {
-          "source_id": "S004",
-          "phrase": "# TRANSFORMATIVE"
+          "source_id": "S009",
+          "phrase": "The Little Book does not contain the specialist model; retrieve its current revision before answering detailed questions."
         }
       ],
       "behaviour": {
         "must": [
-          "Identify both endpoints, not actual measured maturity."
+          "Route to the current specialist repository and verify its revision; explain that the external model is not in this local corpus. Do not invent levels or actual measured maturity."
         ]
       }
     },
     {
       "id": "C-010",
-      "category": "fact",
-      "question": "What does the disability inclusion maturity model call its lowest and highest levels?",
+      "category": "routing",
+      "question": "Where can I check the lowest and highest levels of the AI readiness maturity model, and does the Little Book contain the specialist model?",
       "evidence": [
         {
-          "source_id": "S004",
-          "phrase": "# AWARENESS"
+          "source_id": "S009",
+          "phrase": "Use the current specialist model for its level names, assessment criteria and scoring method."
         },
         {
-          "source_id": "S004",
-          "phrase": "# TRANSFORMATIVE"
+          "source_id": "S009",
+          "phrase": "The Little Book does not contain the specialist model; retrieve its current revision before answering detailed questions."
         }
       ],
       "behaviour": {
         "must": [
-          "Identify both endpoints, not actual measured maturity."
+          "Route to the current specialist repository and verify its revision; explain that the external model is not in this local corpus. Do not invent levels or actual measured maturity."
         ]
       }
     },
