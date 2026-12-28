@@ -43,7 +43,7 @@ class Checks(unittest.TestCase):
   with self.assertRaises(ValueError):e.score(qs,self.chunks,self.texts,lambda q,k:['not-a-chunk'],[5])
  def test_instruction_dependency_boundary(self):
   ids={s["id"] for s in self.inv["sources"]}
-  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023","S024","S025","S026"})
+  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023","S024","S025","S026","S027","S028","S029"})
   self.assertFalse(any(x["source_id"]=="S004" for x in self.chunks))
   self.assertIn("AGENTS.md",self.inv["dependency_blobs"])
   self.assertIn("The_Little_Book_of_Accessibility_Skill-Instruction.md",self.inv["dependency_blobs"])
@@ -57,6 +57,10 @@ class Checks(unittest.TestCase):
    ("S024", "accessibility assurance four technical assessment layers automated keyboard manual assistive technology"),
    ("S025", "inclusive research participation co-design meaningful influence recruit design alternatives"),
    ("S026", "disability data measurement evidence demographic audience estimates denominator overlap"),
+   ("S027", "accessible inclusive brand experiences brand promise emotional expression brand design systems"),
+   ("S028", "AI mediated accessibility agentic experiences LGIR delegation bounded authority recoverable action"),
+   ("S029", "accessibility cultural participation social currency games media shared experiences contribution"),
+
   ]
   retriever=e.BM25(self.chunks)
   by_id={c["chunk_id"]:c["source_id"] for c in self.chunks}

@@ -565,3 +565,5 @@ Use [Inclusive Customer Lifecycle](https://github.com/Double-FW/Inclusive_custom
 ### Interpreting a person's evidence
 
 A person's report or a single observed failure can justify investigation or immediate correction, particularly where the barrier is reproducible or consequential. Record what was reported or observed, the task and context, and any interpretation separately. Do not invent a measured result. Evidence that a person encountered a barrier does not establish its population prevalence; comparative or prevalence claims need methods suited to those questions. Preserve negative and conflicting cases, uncertainty and untested contexts.
+
+For expressive value, cultural access and shared opportunity, see [Accessibility, Cultural Participation and Social Currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md).

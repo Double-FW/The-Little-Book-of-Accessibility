@@ -44,6 +44,9 @@ Retrieve the smallest relevant set, then add sources as the question requires. R
 | Accessibility testing, evaluation and assurance | [Accessibility Testing, Evaluation and Assurance](Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) |
 | Inclusive research, participation and co-design | [Inclusive Research, Participation and Co-design](Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md) |
 | Disability data, measurement and evidence | [Disability Data, Measurement and Evidence](Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md) |
+| Accessible brand experiences, design systems and emotional accessibility | [Accessible and Inclusive Brand Experiences](Knowledge%20Base%20Documents/Accessible%20and%20Inclusive%20Brand%20Experiences.md) |
+| AI-mediated accessibility, delegation and agentic experiences | [AI-mediated Accessibility and Agentic Experiences](Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) |
+| Cultural participation, games, media, social currency and shared experience | [Accessibility, Cultural Participation and Social Currency](Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md) |
 | Culture, champions and change | [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) |
 | Employee experience, HR, procurement and comparable work | [A Strategic Approach to Inclusive Employment](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) |
 | Design, content, creative and design systems | [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md); [Inclusive Design Management](Knowledge%20Base%20Documents/Inclusive_Design_Management.md) |

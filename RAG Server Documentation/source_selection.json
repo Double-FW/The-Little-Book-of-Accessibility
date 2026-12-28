@@ -231,6 +231,36 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
       }
+    },
+    {
+      "id": "S027",
+      "path": "Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md",
+      "kind": "markdown",
+      "authority": "Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment."
+      }
+    },
+    {
+      "id": "S028",
+      "path": "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
+      "kind": "markdown",
+      "authority": "Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission."
+      }
+    },
+    {
+      "id": "S029",
+      "path": "Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md",
+      "kind": "markdown",
+      "authority": "Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination."
+      }
     }
   ],
   "dependencies": [
@@ -524,6 +554,48 @@
         "scope, actual evidence, owner, source status and limitations"
       ],
       "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
+    },
+    {
+      "task": "Accessible brand experiences, design systems and emotional accessibility",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md",
+          "source_id": "S027"
+        }
+      ],
+      "required_context": [
+        "person goal, organisation and delivery context",
+        "scope, actual evidence, owner, source status and limitations"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment."
+    },
+    {
+      "task": "AI-mediated accessibility, delegation and agentic experiences",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
+          "source_id": "S028"
+        }
+      ],
+      "required_context": [
+        "person goal, organisation and delivery context",
+        "scope, actual evidence, owner, source status and limitations"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission."
+    },
+    {
+      "task": "Cultural participation, games, media, social currency and shared experience",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md",
+          "source_id": "S029"
+        }
+      ],
+      "required_context": [
+        "person goal, organisation and delivery context",
+        "scope, actual evidence, owner, source status and limitations"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination."
     }
   ]
 }

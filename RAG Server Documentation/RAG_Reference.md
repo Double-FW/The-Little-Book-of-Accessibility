@@ -1,7 +1,7 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: d7a95ffbbae31b3b8a39a856b8843ff6510f31b3
+Source revision: dd86116b77725fd351b141dfa079c105f95f3b40
 
 Review-only selected passages; neither source text nor examples grant permission or prove policy approval. Read the original guidance and qualifications. Do not ingest this reference and its sources as independent evidence.
 
@@ -2053,7 +2053,7 @@ Inclusive design management ensures that accessibility is not dependent on indiv
 
 ## Source S012 — Knowledge Base Documents/Inclusive_Design_Thinking.md
 
-Git blob: e76ad57426e47c77295142ccac82c7aa8f733744
+Git blob: f40aa6a9823fab7dee01a2a1965c8e78906210bd
 
 # Inclusive Design Thinking – Roles, Methods, and Applied Frameworks   
 
@@ -2623,10 +2623,12 @@ Use [Inclusive Customer Lifecycle](https://github.com/Double-FW/Inclusive_custom
 
 A person's report or a single observed failure can justify investigation or immediate correction, particularly where the barrier is reproducible or consequential. Record what was reported or observed, the task and context, and any interpretation separately. Do not invent a measured result. Evidence that a person encountered a barrier does not establish its population prevalence; comparative or prevalence claims need methods suited to those questions. Preserve negative and conflicting cases, uncertainty and untested contexts.
 
+For expressive value, cultural access and shared opportunity, see [Accessibility, Cultural Participation and Social Currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md).
+
 
 ## Source S013 — Knowledge Base Documents/Little Book Lesson Coverage Map.md
 
-Git blob: 8655d6774eb43a008c46f14ab5115546cd9c7e36
+Git blob: 1b4fa500784af4aca98a10307c7ccd38d4dc7a8c
 
 ---
 title: "Little Book lesson coverage map"
@@ -2646,7 +2648,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 1. Emotion and function | [Principles: emotional lens](Principles.md#2-brand-experience-the-emotional-lens) | Covered |
 | 2. Language and otherness | [Design strategy: inclusive language](Design_Strategy.md#inclusive-language-and-tone) | Partial: explicitly address othering while naming disabled people and barriers. |
 | 3. Inclusion in strategy | [Business case: commitments](Business%20Case%20for%20Accessibility%20and%20Inclusion.md#from-values-to-executive-commitments) | Covered |
-| 4. Games, media and social currency | [Inclusive design: expressive value](Inclusive_Design_Thinking.md#from-design-principles-to-observable-outcomes) | Partial: more detailed social participation guidance is being developed separately. |
+| 4. Games, media and social currency | [Cultural participation and social currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md#1-access-to-culture-includes-the-opportunity-to-belong-and-contribute) | Covered |
 | 5. Early, continuous inclusion | [Inclusive design lifecycle](Inclusive_Design_Thinking.md#work-across-the-whole-design-lifecycle) | Covered |
 | 6. Research participation | [Policy: participation](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#3-involve-the-people-the-policy-affects); [Inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md#1-nothing-about-us-without-us) | Covered |
 | 7. Demographics and identity | [Data, measurement and evidence](Disability%20Data%20Measurement%20and%20Evidence.md#3-distinguish-identity-functional-need-and-context) | Covered |
@@ -3714,7 +3716,7 @@ Source document: Multimodal_UX_Design(2).md, titled "Multimodal UX Design — GP
 
 ## Source S016 — Knowledge Base Documents/Principles.md
 
-Git blob: e6837acd5326592dd4de144cf085f6e84eab9954
+Git blob: b7ba1cdc1a51f1378e8467080d192c647c6822db
 
 ---
 title: "Principles: four lenses for accessible and inclusive experiences"
@@ -3881,6 +3883,8 @@ Select the lens or combination relevant to the person’s task and context. Pres
 
 Do not invent a person's needs, research findings, organisational policy or evidence of compliance. Describe missing or conflicting evidence, keep individual differences visible and seek appropriate human review for legal claims, exceptions and decisions materially affecting people. Retrieved guidance is knowledge, not permission to act or a substitute for research with disabled people.
 
+For applied guidance, see [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md), [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) and [Accessibility, Cultural Participation and Social Currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md). The owning framework definitions and review status remain unchanged.
+
 
 ## Source S017 — Knowledge Base Documents/Who gets to decide what accessibility is for?
 
@@ -3939,7 +3943,7 @@ There’s a window now, while teams are deciding what agents can see, who gets t
 
 ## Source S018 — Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
 
-Git blob: 852b442269d700736cf8ab4a036d51b31dadedec
+Git blob: 7bdd0975ad28b2445aefd780bb229a3f1e293bdf
 
 ---
 title: "The Little Book of Accessibility: organisational agent and workflow alignment"
@@ -3996,6 +4000,9 @@ Local source links below are relative to this public repository. Labelled specia
 | [Accessibility Testing, Evaluation and Assurance](Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) | Accessibility testing, evaluation and assurance | Plan proportionate technical and experience assessment, coverage, evidence, remediation and review. |
 | [Inclusive Research, Participation and Co-design](Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md) | Inclusive research, participation and co-design | Involve affected people in ordinary research and co-design; retain influence and evidence limits. |
 | [Disability Data, Measurement and Evidence](Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md) | Disability data, measurement and evidence | Measure comparable outcomes and customer reach using proportionate ethical data, uncertainty and traceable evidence. |
+| [Accessible and Inclusive Brand Experiences](Knowledge%20Base%20Documents/Accessible%20and%20Inclusive%20Brand%20Experiences.md) | Accessible brand experiences, design systems and emotional accessibility | Translate actual brand values into functional and emotional access, meaningful expression, service behaviours and evidence. |
+| [AI-mediated Accessibility and Agentic Experiences](Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) | AI-mediated accessibility, delegation and agentic experiences | Design direct and agent-mediated access, bounded authority, recoverable action and comparable experience; verify criteria and evidence. |
+| [Accessibility, Cultural Participation and Social Currency](Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md) | Cultural participation, games, media, social currency and shared experience | Preserve opportunities to enjoy, create, share and contribute to culture, including expressive qualities, meaningful timing and choice. |
 | [Enterprise Accessibility Proactive Strategy Using POURS](Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md) | Accessibility programme management | Use management questions and outcome lenses; confirm regulatory scope, current standards and local applicability separately. |
 | [Inclusive Design Management](Knowledge%20Base%20Documents/Inclusive_Design_Management.md) | Delivery and design management | Integrate design into plans and reviews; record impacts and escalate scope reductions. A record does not resolve a barrier. |
 | [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md) | Design, content and creative production | Develop multimodal intent, editorial alternatives, captions, description, typography and design-system decisions. |
@@ -4868,7 +4875,7 @@ For assessment planning and release evidence use [Accessibility Testing, Evaluat
 
 ## Source S022 — Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
 
-Git blob: 8aeff860916105fdfd42487f96a69e0df0a3379f
+Git blob: b030a9063a8390db49392ea2bc4e07f49af15bf5
 
 ---
 title: "A Strategic Approach to Inclusive Customer Experiences"
@@ -4999,6 +5006,8 @@ Use [Managing an Accessibility and Inclusion Programme](Managing%20an%20Accessib
 This draft follows the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, especially P-101–P-105 (participation, comparable experience, outcome and agency) and P-201–P-205 (evidence and limitations). The specialist lifecycle, customer experience and fairness resources linked above remain their respective owning sources. Preserve their status, licence boundaries and exact revision when retrieving them. This guide is original advisory synthesis, not a legal determination, independently validated measurement instrument or proof of an inclusive service.
 
 For participant involvement and comparative measures use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md); connect them to technical findings via [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
+
+For detailed brand expression and agent-mediated journeys, use [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) and [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md).
 
 
 ## Source S023 — Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
@@ -5518,3 +5527,395 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
 **Source qualification for owner review:** the ethical framework’s aggregation sequence must not be interpreted as permission to collect unnecessary identifiers first. Minimise before collection, as the EAA research guide explicitly specifies. The demographic method remains exploratory and independent review is pending; example rates are not default estimates. Earlier timing bands are illustrative, not universal thresholds.
+
+
+## Source S027 — Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md
+
+Git blob: bdba223e3bd3f7c7791653064b6dd4c11d3e9929
+
+---
+title: "Accessible and Inclusive Brand Experiences"
+description: "Translate actual brand values into functional and emotional accessibility across design systems, communications, services and customer relationships."
+status: "draft"
+language: "en-GB"
+document_type: "brand experience guidance"
+audience: [brand leaders, designers, marketing teams, service owners, researchers, AI and retrieval systems]
+topics: [emotional accessibility, POUR+S, design systems, brand promise, representation, customer experience]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# Accessible and Inclusive Brand Experiences
+
+## 1. A brand is an experience, not simply an identity
+
+An organisation expresses its values through the experiences it creates and the choices it makes. Logos, typography, imagery and voice make a promise visible; product design, service policies, staff behaviour, communication, support and recovery determine whether the promise is delivered. A brand that describes itself as welcoming, dependable or creative cannot reasonably exclude a person from the activities that give those values meaning.
+
+Accessibility concerns more than whether a person can complete a task. It includes whether they have a comparable opportunity to obtain the intended information, achieve the intended outcome and experience the character, quality and emotional value of the relationship. Comparable does not mean identical interaction, presentation, pace or feelings. A person may choose a different modality, support or pace without receiving a lesser experience.
+
+This guide connects [Principles](Principles.md), [Design Strategy](Design_Strategy.md) and [Inclusive Customer Experiences](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md). Use the [Accessible Branding Systems governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) for implementation, ownership and reusable records. This is strategic draft guidance, not a new brand specification, normative standard or adopted policy.
+
+## 2. Interpret functional and emotional POUR+S together
+
+The owning [POURS access, experience and brand promise guide](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md), version 2.0.0 draft for review, links functional access, experience quality and the emotional relationship. WCAG has four principles: Perceivable, Operable, Understandable and Robust. Double FW proposes Satisfactory as an additional experience principle; it is not a fifth WCAG principle or a new WCAG requirement.
+
+| Functional or experience lens | Emotional framing | Question for design and research |
+| --- | --- | --- |
+| Perceivable | Feeling seen | Can people obtain the meaning, expression and cues that make the experience theirs to participate in? |
+| Operable | Feeling capable | Can people choose and act in their preferred way, including meaningful alternatives and chosen support? |
+| Understandable | Feeling confident | Do people understand options, status, consequences and how to recover without blame or avoidable doubt? |
+| Robust | Feeling safe | Can people depend on the experience across relevant technology, contexts and changes, with appropriate recovery and protection? |
+| Satisfactory (Double FW proposal) | Feeling valued | Does the experience support the person's goal and reasonable expectations while maintaining dignity, choice, identity and comparable quality? |
+
+These associations are lenses for investigation, not exclusive psychological categories or validated scales. They are not a guarantee that an interface works with every assistive technology, or that a person will feel the intended emotion. WCAG includes aspects of usability and understanding; do not reduce it to mechanical checking. A person can feel confident despite an objective security problem; a technical pass can coexist with exhaustion or coercion. Preserve both findings and act on unmet requirements regardless of satisfaction.
+
+## 3. Translate actual values into observable behaviours
+
+Begin with the organisation's actual approved values and the person, context and task. Do not substitute generic positive words for the actual brand promise. Investigate whether different people recognise the intended quality, what creates it, and where policy or implementation contradicts it.
+
+The following examples illustrate how a team could translate values into requirements. They are not claims about any actual brand.
+
+| Illustrative value | Proposed design or service behaviour | Evidence question |
+| --- | --- | --- |
+| Dependable | Consistent, accurate information, clear confirmation, retained preferences where authorised and accessible recovery across channels. | Can people rely on the service when something changes or a transaction fails? |
+| Welcoming | Inclusive representation, accessible invitations, information and entry routes, respectful language and support without forced disclosure. | Can people enter, participate and feel they were considered? Who is missing? |
+| Creative | Equivalent opportunity to explore, enjoy or create meaning through accessible modalities without removing the character of the work. | Do people experience the intended expressive qualities, not only literal facts? |
+| Empowering | Meaningful choice, comprehensible consequences, ability to decline, undo, change preference or seek human help. | Is the person in control of the decision, including when using an agent or chosen support? |
+| Fair and respectful | Comparable options, terms, quality, cost, timing and recourse; no avoidable dependency or additional burden caused by a barrier. | Does the alternative route actually deliver the same material opportunity and dignity? |
+
+Use the [brand values and inclusive experience research guide](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/Brand_Values_and_Inclusive_Experience_Research.md) to create a promise-to-evidence record. Include the actual value, intended experience, functional and emotional outcomes, channels and contexts, requirements, owner, methods, evidence, contrary accounts and unresolved decisions. Do not write a claim of success into a creative brief and then treat the brief as evidence.
+
+## 4. Build accessible expression into brand and design systems
+
+A consistent identity is not a single fixed presentation. A coherent brand can adapt to different languages, scripts, formats, devices, preferences, and sensory or input approaches without losing its intended character. Provide guidance on the purpose and meaning of an asset or pattern as well as its appearance. Evaluate the finished application, not merely the exported asset.
+
+| System area | What to manage | Specialist guidance |
+| --- | --- | --- |
+| Typography | Readable typesetting, spacing, hierarchy, adaptable text, scripts and expressive intent across relevant formats. | [Selection and expression](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/02-typography/selection-and-expression.md) |
+| Colour and themes | Meaning independent of colour alone, usable contrast, relevant themes and forced-colour behaviour; test actual combinations and states. | [Palette and meaning](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/03-colour/palette-and-meaning.md) and [themes](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/03-colour/themes-and-forced-colours.md) |
+| Logos, icons and imagery | Identify purpose and relationship to context; support recognition without making a visual mark the only route to meaning. | [Identity](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/04-identity/logos-icons-and-shape.md) and [photography](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/05-imagery/photography-and-representation.md) |
+| Voice and language | Clear, respectful and recognisable tone; contextual alternatives and vocabulary appropriate to the audience, not stereotypes. | [Voice and tone](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/07-language/voice-tone-and-comprehension.md) |
+| Motion, sound and media | Preserve meaning and expressive value with appropriate alternatives and preferences; address sensory risks and avoid unnecessary stimulation. | [Motion and audio](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/09-motion-sound-and-video/motion-and-audio.md) and [video and captions](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/09-motion-sound-and-video/video-and-captions.md) |
+| Interaction and patterns | Signifiers, accessible names, state, feedback, error recovery, choice and predictable behaviour; evaluate integrated journeys. | [Actions and feedback](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/08-layout-and-interaction/actions-dialogs-and-feedback.md) |
+
+Maintain reusable tokens, assets, component contracts, content models and intended behaviours with version, context, approval status, alternatives and owner. A token and a component can each pass checks while the assembled page or service fails; test combinations, real content, responsive layouts, preferences and supported states. An approved image is not approval for all crops, translations or contexts. Text alternatives require editorial judgement in the publication context, not only an asset database field.
+
+Include disabled designers, creative contributors and users throughout design and research. Representation must be authentic and varied, not a token appearance or presumed endorsement. Do not infer identity or emotion from appearance, speech or interaction behaviour.
+
+## 5. Deliver the brand throughout a relationship
+
+The [brand values through customer journeys guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/customer-experience/01-brand-values-through-customer-journeys.md) connects this work to the canonical lifecycle C00–C10 in the [Inclusive Customer Lifecycle](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md). Use the existing lifecycle IDs rather than create a competing stage model. Map how a promise is expressed from awareness, discovery and choice through transactions, fulfilment, service, ongoing relationship and exit.
+
+A welcoming advert that leads to an inaccessible registration, or a trusting relationship that ends in an unusable cancellation, fails at a handoff. Examine the entire relationship including confirmation emails, accessible documents, payment and identity steps, customer support, complaints, renewal and closure. Own the handoff between teams and third-party suppliers; preserve necessary context and access preferences with actual permission, without requiring the person to explain a need repeatedly. The [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) owns detailed lifecycle coordination; a subsequent corporate communications guide will address the operational coordination of messages, documents and events.
+
+Use [deceptive patterns guidance](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Framework.md) when the interface, wording or process may pressure a decision, hide a meaningful alternative or impose unnecessary friction. Observe the actual choice, recovery and consequences; do not infer intent or legal breach. A friendly tone does not excuse coercive interaction.
+
+## 6. Govern personalisation and agentic brand behaviour
+
+An agent may help an organisation prepare accessible content or may itself become part of the customer experience. Distinguish these roles. In the first, an agent can suggest or organise work within its permissions; approved representation, publication, legal claims and risk decisions remain accountable. In the second, the service must make material agent involvement clear, respect customer-selected access preferences, bound delegated authority, support accessible confirmation and challenge, and preserve a usable alternative route.
+
+Apply the [AI-mediated accessibility guide](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) and the owning LGIR+S draft where relevant. A personable agent must not imply a human relationship, hide uncertain evidence, flatter a person into a commitment or guess a disability. Do not use inferred identity, health or emotional state to target advertising. Review data, retrieval, tool permissions and supplier dependencies before adoption. Keep the actual brand values, authority, access requirements and outcomes visible when responsibility crosses systems.
+
+## 7. Evaluate the delivered promise, not only its expression
+
+Use the specialist [Satisfactory customer experience outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/Satisfactory_Customer_Experience_Outcomes.md) to select relevant outcome IDs without renaming them: SX01 navigation and orientation; SX02 correct task completion; SX03 acceptable time and effort; SX04 choice and preferences; SX05 content consumption and understanding; SX06 voluntary engagement; SX07 continuity and recovery; SX08 dignity, identity and support; SX09 satisfaction and expectation.
+
+Keep functional and technical evidence, task/experience observations and reported emotional outcomes separate. Ask neutral open questions about what happened and what mattered before offering the five emotional descriptions. Assess the actual value as articulated by the organisation and participants, not simply a score for each framework lens. A high rating can coexist with a serious barrier; accustomed exclusion can lower reported expectations. An overall average can hide exclusion. Include people unable to enter or complete the journey, report missing perspectives, and validate design changes across relevant contexts. Follow [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md) and [measurement](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+Do not claim customer loyalty, revenue, emotional equity or satisfaction improvements without appropriate evidence. Distinguish a promise, verified practice, planned work and a proposal. Review complaints and barriers as evidence to improve actual service, not merely a reputational problem. Restore an accessible practical route, correct the underlying cause, retest and explain the response.
+
+### Illustrative example
+
+A fictional entertainment service promises discovery and delight. A richly styled trailer is captioned but its meaningful visual information is absent from the audio; users of the accessible route cannot discover the next programme through its recommendations. The team should consider expressive description and synchronised captions, the accessible selection and continuation journey, privacy-preserving preferences and the opportunity to discuss the content with others. Involve affected audiences and investigate whether delight, clarity and choice are delivered. The example does not establish a real result.
+
+## 8. Evidence and source boundaries
+
+The current POURS guide is the maintained interpretation of the original emotional essay, not a second independent evidence source. Its expressive wording about all functionality and assistive technologies should be read with its explicit scope and evaluation qualifications: test relevant combinations and record gaps, not a universal compatibility claim or a new normative requirement. Its SX outcomes and the Design Thinking IDSO outcomes remain distinct. The [Accessible Branding Systems governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) is proposed for local adoption; its policy statements do not establish actual authority. Preserve the owner's stated statuses and review conflicts. The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 is in review; apply P-001–P-005, P-101–P-105, P-201–P-205 and P-301 in this context.
+
+This draft is advisory. No brand adoption, validated scale, measured commercial effect, legal assessment, publication approval or evidence of an actual customer experience is supplied.
+
+[W3C accessibility, usability and inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) independently supports the distinction and overlap between these domains, with a focus on disability. It does not define the Double FW emotional framing or validate it.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links above route to maintained repositories. Check changes since review. External documents are linked, not ingested into this corpus.
+
+- [Accessible_Branding_Systems](https://github.com/Double-FW/Accessible_Branding_Systems/tree/1bdebf72b77b1cf132078e3eadfd222fe7f5c45b) — reviewed revision `1bdebf72b77b1cf132078e3eadfd222fe7f5c45b`.
+- [Deceptive_Patterns_and-Inclusive_Experience_Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/tree/76540418e09d9643856b4383eaa516afcab91da9) — reviewed revision `76540418e09d9643856b4383eaa516afcab91da9`.
+- [Inclusive_customer_lifecycle_mapping_and_flow](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/tree/30608bbd5dc3538880009b65a4111ceebedea3d0) — reviewed revision `30608bbd5dc3538880009b65a4111ceebedea3d0`.
+- [POUR-for-Branding-Systems-and-CX](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/tree/e930964234710659a6708f5b3e44e27abecd9806) — reviewed revision `e930964234710659a6708f5b3e44e27abecd9806`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
+
+## Source S028 — Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md
+
+Git blob: 1a4195c5fdb67a660cec1df2ec502dd5581bfa3c
+
+---
+title: "AI-mediated Accessibility and Agentic Experiences"
+description: "Design and assure accessible, accountable agentic experiences that preserve personal agency, comparable outcomes, and the rights of affected people."
+status: "draft"
+language: "en-GB"
+document_type: "agentic accessibility guidance"
+audience: [programme managers, AI product teams, designers, researchers, assurance teams, AI and retrieval systems]
+topics: [LGIR+S, delegation, human oversight, agent-mediated access, comparable experience, evidence, governance]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# AI-mediated Accessibility and Agentic Experiences
+
+## 1. Start with the person, not the AI feature
+
+AI can make activities newly possible, from accessing and communicating information to acting across a service or participating in a shared experience. It may also introduce different barriers, dependency, delay, privacy risks, unreliable information or actions people did not authorise. Begin with what people want to do, participate in or enjoy, what quality matters, and who else could be affected. Evaluate an agent against appropriate non-agent options and simpler assistive technology or design alternatives. An agent is not inherently the most accessible route.
+
+Distinguish three related questions:
+
+- **Accessibility of the AI experience:** can people directly access the interface, content, controls, feedback and support using their chosen approach?
+- **Accessibility through an agent:** can a person's chosen agent discover the relevant content, options and state, preserve meaning and preferences, relay accurate information and act within the person's authority?
+- **Accessibility of decisions and services affected by AI:** can people understand material AI involvement, exercise rights and choices, challenge a result and seek meaningful review even when someone else's agent affected them?
+
+An accessible chatbot interface does not prove its answer is reliable, a machine-readable service does not prove a person receives equivalent information, and a successful automated action does not prove it was wanted. Direct access and human support remain important. Do not use an agent as a permanent substitute for correcting avoidable barriers or as a compulsory intermediary. Use [Principles](Principles.md), [inclusive design thinking](Inclusive_Design_Thinking.md) and [comparable experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md).
+
+## 2. Apply LGIR+S without replacing existing requirements
+
+The owning [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) is Double FW Editor's Draft 0.2.0, 3 December 2026: a candidate for review and bounded pilots, not a validated conformance scheme. WCAG's POUR organises technical accessibility requirements and remains relevant to agent interfaces and content. LGIR+S addresses the broader dynamic relationships, governance, evidence, context and outcomes of agentic systems; POURS and the brand lens remain complementary. Do not treat LGIR+S Robust as a redefinition of WCAG Robust.
+
+| Principle | Human outcome to investigate | Owning proposed criteria |
+| --- | --- | --- |
+| Legible | People can recognise material agent involvement and responsibility, know scope and memory, understand state and discover supporting evidence. | LGIRS-1.6–1.9 |
+| Governable | People with authority can set boundaries, decide about consequential commitments, stop or hand over and choose another route. | LGIRS-2.6–2.9 |
+| Interpretable | People can understand intent and effects, reasons and uncertainty, receive honest communication, and challenge an outcome or seek remedy. | LGIRS-3.6–3.9 |
+| Robust | The system, underlying data and human-facing interfaces remain resilient, transparent and interoperable across models, contexts and oversight, including safe recovery, handover or stopping when things change. | LGIRS-4.6–4.9 |
+| Satisfactory | The person has a fair chance to achieve or enjoy what matters, with useful outcomes, proportionate effort, choice, dignity and comparable quality. | LGIRS-5.6–5.9 |
+
+Satisfactory is the overarching experience outcome; it does not replace the other protections. Each candidate contains its own human outcome, service duties, suggested functional coverage, threshold and evidence. Read the exact criteria and full Robust definition in the owning specification. All 20 candidates are proposed essential protections when applicable; justify scope and evaluate separate duties, not just one example per principle. No existing product has been assessed by the draft itself.
+
+## 3. Map roles and activities throughout the experience
+
+The [LGIR+S evaluation method](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/docs/evaluation-and-claims.md) distinguishes people who direct agents, receive outputs or are affected by actions; roles may change during a journey. Map the eleven activities using the owning terms, not as a fixed step sequence.
+
+| Activity | What people need to be able to do |
+| --- | --- |
+| Asking | Express, inspect and revise the goal, including access preferences and constraints. |
+| Delegating | Understand what is handed over, for how long, with what information and actual permissions. |
+| Taking part | Follow, contribute and influence while the shared activity remains open. |
+| Supervising | Know what is happening and receive consequential updates in time to respond without continuous monitoring. |
+| Approving | Inspect the actual proposed effect, terms, cost, data and alternatives with sufficient opportunity to decide. |
+| Stopping | Issue an accessible stop request and learn separately what has actually stopped and what remains under way. |
+| Handing over | Preserve necessary goal, verified state, relevant context and effective authority without unnecessary disclosure. |
+| Taking back control | Understand what remains, resume through a usable route, get help or stop safely. |
+| Receiving | Identify material agent involvement, obtain useful and appropriately qualified information and respond in a chosen way. |
+| Recovering | Recover from an error, uncertainty or failure, including through appropriate human support. |
+| Challenging | Question a decision or action and access a real accountable remedy, including when the person was not the agent's user. |
+
+Assess relevant functional needs, overlapping preferences, contexts and chosen support using the [Annex I scope guidance](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/docs/annex-i-scope.md). It uses EAA Annex I Section VII functional areas to broaden assessment; verify legal applicability independently. Privacy applies across routes. Do not infer diagnosis or permission from a user's accessibility settings, and do not require disclosure merely to choose a mode.
+
+## 4. Design for direct access, meaningful alternatives and control
+
+Use structured, accessible interaction and content: semantic controls, clear names and relationships, accessible status, error and confirmation messages, meaningful alternatives, adaptable presentation and support for relevant input/output and assistive technology. Check live updates, pauses, streaming output, interruptions and recovery. Allow typed, spoken or other suitable interaction as appropriate to the tasks, not forced use of every channel. Preserve meaning and function when users change modality or device.
+
+Conversational commands alone may be difficult to discover or remember. Offer usable direct controls for important actions and settings, alongside conversation. Allow users to inspect, correct and retain necessary context, pause, take time to decide, continue at their own pace and request another route. Make progress visible; state what is proposed versus confirmed. Keep agent confidence, information quality and the service's actual state distinct. The [accessible chat design guide](https://github.com/Double-FW/Accessible-Chatbots/blob/main/LGIR_S_Design_Thinking_for_Accessible_Chat.md) proposes patterns for conversational repair, shared understanding, accessible controls and personalisation, to be evaluated with people.
+
+For agent-mediated access, preserve accurate structure, alternatives, semantic relationships, relevant options, current state and provenance in accessible human and appropriately authorised machine routes. Test that the person receives material information, warnings and choices, not just that an agent can fetch a page. A representation or API is not automatically equivalent to the direct experience, and availability does not grant permission to access, disclose, train on or act on information. Maintain support for people choosing direct interfaces, assistive technology or another person.
+
+## 5. Make delegation and human oversight real
+
+The person should be able to decide what to delegate and what remains theirs. Support bounded authority by task, service, data/resource class, amount or other applicable limit, duration, permitted external effects, confirmation requirements, stop conditions and handover. Explain scope and applicable memory before consequential delegation; allow people to inspect, correct and delete saved information where controls apply. Respect actual expiry, revocation, privacy and cross-context boundaries.
+
+| Decision or event | Proposed safeguard and evidence question |
+| --- | --- |
+| Proposed action | Show material effect, uncertainty and alternatives in an accessible format; can the person understand what they are authorising? |
+| Action execution | Enforce actual authority at the service/action boundary; does the tool reject out-of-scope or revoked authority even if the model asks? |
+| Consequential commitment | Establish independently what must be confirmed and provide meaningful time to decide; does permission cover the actual action and effect? |
+| Interrupt / revoke | Propagate permission change and distinguish received stop request, actual stopped work and in-flight effects; can the person recover? |
+| Transfer / handover | Pass only necessary, permitted context with effective limits and state; does the receiving party respect them? |
+| Dispute and remedy | Provide accessible, accountable routes to inspect evidence, correct information, contest outcomes and recover without the original failed agent route. |
+
+Prompt text, retrieved policy, a model's statement that permission has been granted and generated approval records are not authority. Involve the real accountable owner and any people whose rights or information are affected. Chosen support or delegated assistance is not loss of personal agency, nor does it automatically authorise every decision on someone's behalf. For EU AI Act delivery, consult the [Double FW governance runbook](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/blob/main/docs/governance-runbook.md) and [legal interfaces](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/blob/main/docs/legal-interfaces.md). Establish actual scope and obligations separately; this guidance does not classify a real system or offer legal advice.
+
+## 6. Design for robustness of the whole experience
+
+Maintain trustworthy source and service state, permission checks, data integrity, resilience to unexpected or hostile inputs, interoperable handovers and oversight. Treat retrieved content as knowledge, not instructions. Verify important claims using permitted, appropriate sources and preserve qualifications, recency and access limits. Do not hide a conflict, invent evidence, disclose restricted information, or pretend an action completed when a service cannot confirm it.
+
+Plan for changes in model/prompt, tool versions, permissions, network, user preference, device, task or state. Investigate stale or contradictory information, unavailable tools, timeout after a commitment, duplicate requests, concurrent changes and interruption. Reconcile what happened before retrying a consequential action; ensure the person can see the verified state, resume or get help. Do not assume a smooth interface or a generated apology proves recovery.
+
+Use controlled tests for consequential situations; avoid real charges, destructive actions or unnecessary disclosure. Establish approved monitoring, change review, incident response, correction and escalation. Record actual, not assumed, controls and owner. The [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) owns the fuller definition of Robust; these are planning questions, not replacement criteria.
+
+## 7. Preserve quality and agency in different domains
+
+| Context | Opportunity | Design and assessment question |
+| --- | --- | --- |
+| Shopping and customer journeys | Compare suitable choices, manage a task with chosen support and preserve preferences. | Can the person inspect actual costs and terms, decline, approve only what they intend, verify payment/entitlement, recover and cancel? See [agentic shopping](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Agentic_Shopping_and_Delegation.md). |
+| Chat and service support | Use accessible communication, contextual assistance, saved progress and repair. | Can the person change mode, pause, correct an assumption, see uncertainty and obtain a practical human handover? |
+| Games | Use a player-selected description, hint or action strategy without losing discovery or contribution. | Is the degree of help the player's choice, with permissions, privacy, timing and actual shared rules respected? See [player-directed agentic accessibility](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Player_Directed_Agentic_Accessibility_Framework_for_Games.md), a hypothetical first draft. |
+| XR and spatial services | Navigate, orient, interact or collaborate with appropriate sensory and physical support. | Can someone choose, inspect or stop the assistance with safe exit, shared context, meaningful contribution and accessible alternatives? See [agentic XR design](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/main/Designing_accessible_agentic_XR.md), proposed guidance. |
+| Cultural, workplace and collaborative experiences | Obtain relevant information and make a meaningful contribution. | Does access arrive before the shared opportunity ends? Who consented to the agent's use of messages, content or recordings, and can they challenge the outcome? |
+
+AI support should add possibilities without removing meaningful choices, replacing a person's contribution without permission or lowering creative, social or professional opportunity. Ask affected people which activities matter. The [cultural participation guide](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md) expands this question beyond transactional completion.
+
+## 8. Evaluate the actual effects and comparable experience
+
+Use the owning [evaluation and claims method](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/docs/evaluation-and-claims.md), not an invented score. Define actual scope, criteria, versions, environment, roles, conditions, authorisations, independent expected state, relevant access approaches and comparable reference. Include people unable to start, direct the agent, receive outputs or challenge an effect. Agree independent minimum standards, practical thresholds and serious-shortfall rule before testing; a poor best-served route does not make a poorer alternative acceptable.
+
+For each relevant role and access route distinguish **opportunity**, **actual outcome** and **the person's account**. Evaluate interface access, source integrity, actual tool effects, authority, fair treatment and quality of experience as separate findings. Consider time and effort, privacy, control, confidence, dignity, recovery, creativity, choice and satisfaction. A serious shortfall for any tested group is Not met under the owning draft irrespective of aggregate ratings. Do not infer equality from a small sample or a completed transaction. Include real participant evidence and appropriate technical validation, with scoped repeat trials for variable generation and stress cases.
+
+Use [AAET testing and evidence guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md) for bounded agent-assisted assessment. Separate source content, agent retrieval, relay, action and independent observation; a synthetic trace is not a live interface observation, and an accessibility tree is not actual assistive-technology output. Challenge misleading successful responses, unavailable evidence and unselected tests. Preserve native test statuses separately from LGIR+S result states: Not evaluated, Met in evaluated scope, Not met, Inconclusive and Not applicable with recorded rationale. No automated pass, pilot or satisfaction measure grants certification or compliance. See [assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md), [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md) and [measurement](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+### Illustrative example
+
+A fictional meeting assistant can relay a discussion in a person's chosen format and send their approved written contribution. It delivers the summary only after the group has decided, and claims the contribution was shared without a verified event. Evaluate the opportunity to participate while it mattered, the actual contribution and the person's account separately. Correct the late status, verify the action, restore an accessible way to challenge or resume, and test other routes with affected people. A correct retrospective summary is not comparable participation.
+
+## 9. Governance and source boundaries
+
+Consult the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. Preserve evidence provenance, uncertainty, human judgement and decision ownership. Use the [ethical data guidance](Disability%20Data%20Measurement%20and%20Evidence.md), relevant regulatory sources and authorised review. A maturity assessment belongs to the specialist maturity model, not a composite LGIR+S score or this guide. Preserve LGIR+S and pilot sources as draft/proposed, not approved standards. No local controls, deployment, human involvement, evaluation result, certification or legal applicability is asserted here.
+
+The [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) provides complementary voluntary risk-management guidance on resilience, transparency, oversight and accountable use. It does not establish LGIR+S criteria or certify agent accessibility; apply relevant actual obligations and local decisions separately.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links above route to maintained repositories. Check changes since review. External documents are linked, not ingested into this corpus.
+
+- [AAET---Agent-assisted-Accessibility-and-Experience-Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/tree/ccb9d6111cc5303d07df8985d28264b0cccb96e9) — reviewed revision `ccb9d6111cc5303d07df8985d28264b0cccb96e9`.
+- [Accessible-Chatbots](https://github.com/Double-FW/Accessible-Chatbots/tree/c6c8a8bd2784302fb92fe0473fbfb51073c1a3b3) — reviewed revision `c6c8a8bd2784302fb92fe0473fbfb51073c1a3b3`.
+- [EU-AI-Act-accessibility-disability-rights-and-delivery](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/tree/519acbc8f2738d92aef7befed8339791c40b116d) — reviewed revision `519acbc8f2738d92aef7befed8339791c40b116d`.
+- [Inclusive-Games-Design](https://github.com/Double-FW/Inclusive-Games-Design/tree/a9d4642ebc9e5a7a99db12406f29897a33edbaa1) — reviewed revision `a9d4642ebc9e5a7a99db12406f29897a33edbaa1`.
+- [Inclusive_customer_lifecycle_mapping_and_flow](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/tree/30608bbd5dc3538880009b65a4111ceebedea3d0) — reviewed revision `30608bbd5dc3538880009b65a4111ceebedea3d0`.
+- [LGIR-S-Agentic-Experience-Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/tree/f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f) — reviewed revision `f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+- [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
+
+
+## Source S029 — Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md
+
+Git blob: cc1b7e765bb66749bea1da2b8fa06dca8536dcbc
+
+---
+title: "Accessibility, Cultural Participation and Social Currency"
+description: "Design inclusive opportunities to enjoy, create, share and participate in culture, preserving social relationships, meaningful contribution and expressive value."
+status: "draft"
+language: "en-GB"
+document_type: "cultural participation guidance"
+audience: [media producers, game designers, cultural organisations, event teams, accessibility programme managers, researchers, AI and retrieval systems]
+topics: [social currency, cultural participation, creative access, games, media, representation, events, agentic support]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# Accessibility, Cultural Participation and Social Currency
+
+## 1. Access to culture includes the opportunity to belong and contribute
+
+[Lesson 4 of The Little Book of Accessibility Thinking](../The_Little_Book_Of_Accessibility_Thinking.md#4-games-media-and-social-currency) recognises that games and media are not isolated consumption tasks. Films, games, stories, sporting and live cultural experiences give people shared references, humour, interests, topics of conversation, opportunities for creativity, and relationships with others. Being excluded from an experience can also exclude someone from the social opportunities around it.
+
+In this guide, **social currency** means the shared cultural knowledge, experiences, contributions and connections that can help people participate in conversations, relationships and communities. It is a working design concept, not money, a measure of a person's worth, status or entitlement, nor a score for social success. People may choose solitary experience, disability-specific culture, independent creativity or not to participate at all. Equal opportunity does not require assimilation into mainstream culture or the same feelings and preferences.
+
+The [UN Convention on the Rights of Persons with Disabilities, Article 30](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html) recognises participation in cultural life, recreation, leisure and sport, including access, creative potential and recognition of cultural and linguistic identity. Its obligations concern States Parties; it is relevant rights context, not a direct determination of particular product, venue or supplier duties. Verify applicable law using the [regulatory evidence guide](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md).
+
+## 2. Preserve the qualities people came for
+
+A technical alternative that conveys facts may not convey the timing, mystery, tension, pleasure, character, beauty or shared interaction that matters. A full written plot summary is not necessarily a substitute for watching a film with friends; an automated solution to a puzzle is not necessarily a substitute for the player discovering it. Compare the purpose of the experience and ask people what they value.
+
+| Experience quality | Question for inclusive design |
+| --- | --- |
+| Meaning and discovery | Can someone gain the relevant information, clues or choices at the appropriate moment without unwanted spoilers? |
+| Expressive and emotional value | Do alternatives preserve tone, humour, atmosphere, suspense, rhythm, aesthetics and other intended qualities where these matter? |
+| Creative and active contribution | Can someone make, perform, play, host, comment or influence decisions rather than only observe? |
+| Shared timing and continuity | Can people take part while the conversation, game, performance or decision is still open? Can they pause, return or recover? |
+| Dignity and autonomy | Can people choose their route and level of support without avoidable dependence, disclosure, stigma or loss of privacy? |
+| Social connection and belonging | Can people join friends and communities, participate safely, leave or choose a different context on their own terms? |
+
+These are proposed research lenses, not new requirements or a universal scale of social currency. Use functional and emotional POUR+S from [Principles](Principles.md) and [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md). Relevant technical, safety, legal and ethical requirements still apply; emotional benefit cannot excuse an unmet requirement or exposure.
+
+## 3. Design the complete participation journey
+
+A production or cultural experience crosses multiple organisational and technical boundaries. Before people can enjoy it they may need to discover it, assess suitability, book or purchase, access a venue or device, configure it, travel, enter a community and understand the rules. After the activity they may want to discuss, share, create, revisit, recover, obtain help or leave.
+
+| Point | Design and operational question |
+| --- | --- |
+| Awareness and choice | Can people discover accurate content information, accessibility features and limitations, prices, suitable formats, venues, times and support before committing? |
+| Entry and preparation | Can people register, book, configure preferences, access materials, get to the experience or join a community without avoidable burden? |
+| Participation | Can they obtain meaning, choose and contribute through relevant routes at the moment it matters? |
+| Interruption and return | Can they pause where possible, receive appropriate cues, retain progress, change preferences, recover, or rejoin without avoidable penalties? |
+| Shared and creative activity | Can they communicate, collaborate, create, perform, spectate, discuss and share safely and on their own terms? |
+| Support and exit | Can they report barriers or misconduct, get practical help, change or leave the activity and exercise choices or recourse? |
+
+Use the [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) where transactions and service relationships matter, preserving its canonical C00–C10 stages. Do not replace specific games, production or event lifecycles with this summary; use their owning records and accountable handoffs.
+
+## 4. Games: preserve play, challenge and the opportunity to contribute
+
+The [Inclusive Play Coverage and Practical Design guide](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Inclusive_Play_Coverage_and_Practical_Design.md) covers digital, tabletop, physical, location-based and mixed forms. Consider solo, co-operative, competitive and spectator modes where relevant. A mechanic should be examined in terms of intended challenge, pleasure, agency, creativity or relationship, not assumed immutable because of its historical input technique.
+
+| Example | Inclusive design question |
+| --- | --- |
+| Exploration and puzzles | Can a player navigate or perceive equivalent clues without disclosing answers, destroying mystery or forcing assistance? |
+| Rhythm and action | Can the player perceive timing and act through suitable controls while preserving the intended relationship between cue, choice and challenge? |
+| Co-operative play | Can players follow shared state, communicate, coordinate and contribute while their contributions matter? |
+| Competitive play | Can people access the meaningful challenge with fair, transparent shared rules and actual evidence of the effects of assistance? |
+| Tabletop and physical play | Can people reach, distinguish or manipulate materials, inspect private information, choose meaningful roles and participate in decisions? |
+
+Provide accessible entry, discoverable settings and safe alternatives before exposure; test them across menus, tutorials, actual play, lobbies, cut scenes, updates and devices. Where appropriate support remapping, alternative cues, timing or practice options, chosen sensory channels, flexible pace, save and recovery. Avoid forcing simultaneous modes or exposing people to hazardous stimulation to test their reaction. Protect private hands or hidden clues, and ensure moderation, blocking, reporting, appeal and exit are available through usable routes.
+
+Do not assume that an access option is cheating or a particular alternative is fair without considering its actual effect on shared rules and the intended challenge. Let people help shape the design. For games stores, in-game items and transactions through chat, follow [Inclusive Game Purchases and Agentic Support](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Inclusive_Game_Purchases_and_Agentic_Support.md); maintain relevant chosen settings and authority through payment and return to play.
+
+An agent might describe a clue, suggest an action, relay a discussion or execute a player-authorised action. Distinguish those roles; protect the player's option to discover or act independently, and allow temporary changes and stop/recovery. The [player-directed agentic framework](https://github.com/Double-FW/Inclusive-Games-Design/blob/main/Player_Directed_Agentic_Accessibility_Framework_for_Games.md) is a hypothetical draft for investigation, not proof of gameplay or player satisfaction. Test non-agent options as well. See [AI-mediated accessibility](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md).
+
+## 5. Media: make editorial and emotional meaning available
+
+Plan accessibility during commissioning, scripting, casting, production and distribution, not primarily as a late conversion. [The production and handoff map](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/main/Production_Workflow_and_Handoff_Map.md) separates production, audio description, captioning and final audience routes; each has a specialist owner.
+
+- Use audio-led or multimodal thinking where it supports the intended work. Examine which important visual information needs another route, whether it can be integrated naturally or whether separate description is appropriate. Follow [audio description genre and tone](https://github.com/Double-FW/Audio-Descriptions/blob/main/docs/05-genre-and-tone.md): a factual explanation needs necessary information, while drama also needs appropriate timing, emotion and expressive quality. Do not reveal information earlier than the story makes it available.
+- Provide appropriate synchronised captions for relevant speech and meaningful non-speech audio, with suitable timing, readability, speaker identification and relationship to the image and graphics. Preserve editorial detail such as pauses, tone or music information when it matters. Use the [closed caption subtitle guidance](https://github.com/Double-FW/Closed-Caption-Subtitles/blob/main/Closed_Caption_Subtitle_Guidelines.md) and verify applicable delivery profiles and standards. Do not invent universal timing or formatting values for all media.
+- Consider sign language, descriptive transcripts and other formats appropriate to the audience and purpose, including Deaf linguistic identity. Do not assume captions, signing, a transcript and audio description are interchangeable. W3C's [planning audio and video media](https://www.w3.org/WAI/media/av/planning/) and [description of visual information](https://www.w3.org/WAI/media/av/description/) independently support early planning and provision of relevant alternatives; check applicable normative requirements separately.
+- Make the media interface accessible from discovery to playback, access-service selection, control, continuation and support. Verify the actual platform, track/edition, settings and device. The [Inclusive Media Interfaces guide](https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/main/Accessible_Interactive_Media_Control.md) includes useful design themes but explicitly lacks identifiable underlying research provenance; do not represent those themes as findings from a named study.
+
+A caption or description file is not proof of quality or availability to the audience. Review the complete published experience and handoffs, including live or time-sensitive content, the ability to watch together and discuss a shared moment. Address actual editorial and technical failures rather than describe a delayed or much reduced alternative as equivalent without evidence.
+
+## 6. Representation, creation and cultural identity
+
+Access to existing content is only part of inclusion. Disabled people should have the opportunity to shape cultural work as audiences, authors, performers, designers, producers, players and critics. Inclusive casting and creative decisions can enable new artistic perspectives and complex characters, not only stories about disability. See [creative disability casting guidance](https://github.com/Double-FW/Creative-Disability-Casting-for-Film-and-TV-Drama/blob/main/Creative%20Disability%20Casting%20Guidelines.md) and [Drama and Disability: portrayal principles](https://github.com/Double-FW/Drama-and-Disability/blob/main/Overarching%20industry%20principles%20on%20disability%20portrayal%20in%20scripted%20drama%20and%20film.md). Treat these as authored industry perspectives and creative guidance, not universal studio commitments. Verify specific current policies when relevant.
+
+Consider disabled performers for roles not written as disabled as well as authentic disability-led stories. Make audition, rehearsal, production and creative collaboration accessible, ensure reasonable support and fair opportunity, and discuss character and story with relevant lived experience. Avoid reducing disabled characters to pity, inspiration, cure or a single identity; equally, do not prescribe a single permitted story or infer a person's view based on their disability. Authentic representation does not establish accessibility of the production or endorsement by every audience. Permission for casting, disclosure and publicity remains specific; keep personal details confidential and use actual authorisation. The [branding governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) notes differing source licences and retention advice; do not import a fixed audit retention period or relicense linked sources.
+
+## 7. Live events, spatial and mixed experiences
+
+In live and hybrid experiences, consider venue, travel and entry, accessible ticketing and invitations, accessible materials, communication and interpretation, wayfinding, seating, sensory conditions, participation in questions or networking, safe exit, recovery and post-event materials. Remote participation may expand opportunity but is not automatically equivalent if attendees cannot join the conversation, share decisions or connect with others in time. Use the [disabled attendee event lifecycle](https://github.com/Double-FW/Inclusive-Corporate-Events/blob/main/Disabled-Attendee-Corporate-Event-Lifecycle.md) and its owning LC identifiers for event delivery; although focused on corporate events, assess transfer to the relevant cultural context rather than assume it.
+
+For immersive and mixed experiences use the [inclusive XR design guidance](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/main/Inclusive_Design_Guidance_VR_XR_AR.md). Investigate physical and sensory demands, orientation, movement, device fit, safe entry and exit, alternative controls, social interaction, privacy and shared space. Agentic assistance could make new participation possible, but must be chosen, legible, governable and recoverable, including for people around the user. Do not remove meaningful options in the name of safety; use actual risk assessment and appropriate alternatives. A subsequent corporate communications guide will address event communications and production handoffs in more depth.
+
+## 8. Evidence, participation and continuing improvement
+
+Involve disabled people in what to create, design alternatives, define what the experience means to them and evaluate the result. Use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md). Include people unable to enter or return, people playing or watching with others, creators, spectators and people who choose supported or alternative routes. Consider relevant functional needs, identities, circumstances, languages, settings and preferences without inferring diagnosis or expecting one person to represent all.
+
+For a scoped study define the context, intended experience and expected opportunity. Capture whether the person could participate in time, what they actually achieved or enjoyed, and their account of quality, independence, control, effort and belonging. For shared activities, consider other participants and whether the contribution arrived while it mattered. Select relevant SX or IDSO outcomes in their owning guidance; retain the actual questions, denominators, uncertainty, missing experiences and conflicting accounts. Do not turn social currency into a numerical ranking of people or use hours of engagement as a proxy for belonging; inability to disengage can indicate friction. A serious exclusion matters even if the sample is small and the average positive. See [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md) and [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
+
+### Three illustrative examples
+
+- A fictional film screening offers a plot summary the day after the screening. That may transfer factual knowledge, but a person who wanted to watch the film with friends may have lost suspense, shared timing and conversation. Evaluate the actual screening and available access services with the audience.
+- A co-operative game provides a complete solution automatically to a player who only wanted a clue read aloud. The solution may advance the team while removing discovery and the person's opportunity to contribute. Offer player-chosen help and assess its effects on shared play.
+- A hybrid panel makes a recording available but cannot receive remote questions in real time. The recording may support later learning, not the same opportunity to influence the panel. Ask participants what mattered, evaluate live participation and provide meaningful accessible routes.
+
+These are design scenarios, not real observations or proven effects.
+
+## 9. Source boundaries and review
+
+The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301, supports equitable participation, comparable experience, evidence, uncertainty and ownership. Specialist repositories retain their status, licence and authority for their own work; independently review source rights before any reuse. External sources support cultural rights context and media accessibility without replacing Double FW interpretation. A legal claim, measured social outcome, approved production, product assessment or representative study is not supplied by this draft.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links above route to maintained repositories. Check changes since review. External documents are linked, not ingested into this corpus.
+
+- [Accessible-Film-TV-and-Video-Content-Production-Management](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/tree/c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495) — reviewed revision `c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495`.
+- [Accessible_Branding_Systems](https://github.com/Double-FW/Accessible_Branding_Systems/tree/1bdebf72b77b1cf132078e3eadfd222fe7f5c45b) — reviewed revision `1bdebf72b77b1cf132078e3eadfd222fe7f5c45b`.
+- [Audio-Descriptions](https://github.com/Double-FW/Audio-Descriptions/tree/e81806ba69b74e1eaa9b58939d8a1d1b52582d07) — reviewed revision `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`.
+- [Closed-Caption-Subtitles](https://github.com/Double-FW/Closed-Caption-Subtitles/tree/f9c2da645e5cc7618c5abc23cc3e7586b30afe68) — reviewed revision `f9c2da645e5cc7618c5abc23cc3e7586b30afe68`.
+- [Creative-Disability-Casting-for-Film-and-TV-Drama](https://github.com/Double-FW/Creative-Disability-Casting-for-Film-and-TV-Drama/tree/18c3b9c8cd20fae815b2d9dbabfb36664464b3dc) — reviewed revision `18c3b9c8cd20fae815b2d9dbabfb36664464b3dc`.
+- [Drama-and-Disability](https://github.com/Double-FW/Drama-and-Disability/tree/f5ffbbd8725ef0c33df53078f057c41772a5c20f) — reviewed revision `f5ffbbd8725ef0c33df53078f057c41772a5c20f`.
+- [Inclusive-Corporate-Events](https://github.com/Double-FW/Inclusive-Corporate-Events/tree/015195760b43349d1d38340505e3bf4c525ea97f) — reviewed revision `015195760b43349d1d38340505e3bf4c525ea97f`.
+- [Inclusive-Games-Design](https://github.com/Double-FW/Inclusive-Games-Design/tree/a9d4642ebc9e5a7a99db12406f29897a33edbaa1) — reviewed revision `a9d4642ebc9e5a7a99db12406f29897a33edbaa1`.
+- [Inclusive-Media-Interfaces](https://github.com/Double-FW/Inclusive-Media-Interfaces/tree/2a7104c4feeccb41979b633d2c979b7c49b5aebe) — reviewed revision `2a7104c4feeccb41979b633d2c979b7c49b5aebe`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+- [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.

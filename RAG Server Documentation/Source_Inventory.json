@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "d7a95ffbbae31b3b8a39a856b8843ff6510f31b3",
-  "source_count": 23,
+  "source_revision": "dd86116b77725fd351b141dfa079c105f95f3b40",
+  "source_count": 26,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
     {
@@ -113,7 +113,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "e76ad57426e47c77295142ccac82c7aa8f733744"
+      "git_blob": "f40aa6a9823fab7dee01a2a1965c8e78906210bd"
     },
     {
       "id": "S013",
@@ -124,7 +124,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "8655d6774eb43a008c46f14ab5115546cd9c7e36"
+      "git_blob": "1b4fa500784af4aca98a10307c7ccd38d4dc7a8c"
     },
     {
       "id": "S014",
@@ -157,7 +157,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "e6837acd5326592dd4de144cf085f6e84eab9954"
+      "git_blob": "b7ba1cdc1a51f1378e8467080d192c647c6822db"
     },
     {
       "id": "S017",
@@ -179,7 +179,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "852b442269d700736cf8ab4a036d51b31dadedec"
+      "git_blob": "7bdd0975ad28b2445aefd780bb229a3f1e293bdf"
     },
     {
       "id": "S019",
@@ -212,7 +212,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
       },
-      "git_blob": "8aeff860916105fdfd42487f96a69e0df0a3379f"
+      "git_blob": "b030a9063a8390db49392ea2bc4e07f49af15bf5"
     },
     {
       "id": "S023",
@@ -257,12 +257,45 @@
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
       },
       "git_blob": "e5ffd7f00a558caab69240048d66c5c97521739e"
+    },
+    {
+      "id": "S027",
+      "path": "Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md",
+      "kind": "markdown",
+      "authority": "Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment."
+      },
+      "git_blob": "bdba223e3bd3f7c7791653064b6dd4c11d3e9929"
+    },
+    {
+      "id": "S028",
+      "path": "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
+      "kind": "markdown",
+      "authority": "Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission."
+      },
+      "git_blob": "1a4195c5fdb67a660cec1df2ec502dd5581bfa3c"
+    },
+    {
+      "id": "S029",
+      "path": "Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md",
+      "kind": "markdown",
+      "authority": "Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination."
+      },
+      "git_blob": "cc1b7e765bb66749bea1da2b8fa06dca8536dcbc"
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "926c6f9048d01db438c7a0438d606274313095bb",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "4b04cda1f001a1f863cc029a4e143cc404f9fe3a",
-    "huggingface/export-config.json": "43406b14b8adb07f0f973b92b796d2c1a50ab4be"
+    "AGENTS.md": "ae3f3ae095d1b08a730b62158daa26fd3c61c780",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "1fe04370eb042e9d013c50c6062edb6bc3b6cbf2",
+    "huggingface/export-config.json": "c5c55b5e99f5386c5ddecd438f668c76918f9942"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }
