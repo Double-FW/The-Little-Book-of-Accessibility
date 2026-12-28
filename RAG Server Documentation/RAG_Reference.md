@@ -1,7 +1,7 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: dd86116b77725fd351b141dfa079c105f95f3b40
+Source revision: e744ed67e7980933038b8988244c881799b506c8
 
 Review-only selected passages; neither source text nor examples grant permission or prove policy approval. Read the original guidance and qualifications. Do not ingest this reference and its sources as independent evidence.
 
@@ -638,7 +638,7 @@ Use the [Double FW Terminology and Principles framework](https://github.com/Doub
 
 ## Source S008 — Knowledge Base Documents/Design_Strategy.md
 
-Git blob: ae68b1b9c4704ebb5bc0371a23f51fe50c3aaeff
+Git blob: b128556d4214cf76a0eb3c67e8fe88a354e3d93a
 
 # Inclusive Design Strategy – Organisational, Brand, and Experience Framework  
 ---
@@ -862,6 +862,49 @@ Methodologies include:
 - Plain language frameworks  
 - Tone of voice guidelines aligned with accessibility  
 - Testing comprehension across audience groups  
+
+### Language, disability and otherness
+
+Otherness is created when the ordinary audience is imagined as non-disabled and everyone else is treated as an exception, an accommodation request or a separate market. Language can make this assumption visible. It can also obscure responsibility: saying that someone "struggles with a form" may conceal that its instructions, controls or feedback prevent participation. Design language should describe the relationship between the person, task and barrier, not assign failure to the person.
+
+The [Little Book lesson on language](../The_Little_Book_Of_Accessibility_Thinking.md#2-language-of-accessibility-and-avoiding-otherness) connects inclusion to normal delivery. An inclusive audience includes disabled people from the start; references to "everyone", "our employees" or "customers" should not implicitly mean people without disabilities. Equally, avoiding the word disability is not inclusion. Explicitly name Deaf, disabled and neurodivergent people, or the relevant access need, when it matters to representation, accountability, evidence, discrimination, policy or removal of a barrier. Do not turn universal language into invisibility.
+
+Use identity terms in keeping with the person's or community's own preference and the communication context. In British English, "disabled people" is a useful social-model expression, and "people with disabilities" is also used, especially in different cultural, international and legal contexts. Do not impose one term on everybody or rewrite someone's self-description. Some people identify as Deaf and as members of a linguistic and cultural community; some do not identify as disabled. Neurodivergent is not synonymous with unable to understand, and neurodiversity refers to variety across people rather than a diagnosis. Follow the [Double FW controlled foundations terminology](https://github.com/Double-FW/Terminology-and-Principles/blob/main/glossary/foundations.md) in its stated scope. The [GOV.UK guidance on language about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability) provides complementary UK examples; it is not a universal prescription or permission to override people's own terms.
+
+Describe a functional access need when it is relevant: a person uses a screen reader, needs a non-voice route, or needs time to review an explanation. Do not infer an identity, diagnosis, ability or preference from an interaction, technology or disclosure. Use the person's chosen guidance for communication and respect privacy; do not require someone to explain their impairment to receive ordinary access. Refer to the [social and functional model guidance](Principles.md#who-is-in-scope-a-functional-and-social-model-view) and [data ethics](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+#### Examples of changes to organisational language
+
+These alternatives illustrate more precise language rather than impose a prohibited-word list. Adapt them to the actual context and evidence.
+
+| Instead of | Consider | Why |
+| --- | --- | --- |
+| Normal customers and disabled customers | Customers, including disabled customers; or the actual groups being compared | Avoid assuming one group is standard and the other exceptional. |
+| We add accessibility for people who need it | We design and deliver services so disabled people can participate alongside other customers | Make inclusive delivery an ordinary responsibility. |
+| Special needs user | Person's stated access need, if relevant | Identify a useful requirement rather than labelling someone as a problem. |
+| Wheelchair-bound employee | Employee who uses a wheelchair | Describe the access method without implying confinement. |
+| The user failed to complete the form | The person could not complete the form; the observed barrier was the inaccessible control (when supported by evidence) | Separate observed outcomes and causes; avoid blame and do not invent the cause. |
+| We cater for the vulnerable | Describe the actual people, barriers, choices and support in the context | Avoid paternalism; vulnerability can be contextual and does not define a person. |
+| We gave people a voice | People contributed through accessible routes and influenced the decision (where evidenced) | Recognise agency and distinguish opportunities from actual influence. |
+
+Maintain the organisation's character while making content intelligible. Use natural language, meaningful words, familiar signifiers, clear actions and sufficient context. Avoid unnecessary jargon or euphemism, pity, presumed heroism, diagnosis-as-metaphor, infantilising tone and language that speaks on someone's behalf. Do not police ordinary expressions such as "see you" when there is no exclusionary meaning. Do not remove necessary technical or legal terminology; explain it and preserve its scope. Do not simplify meaning by omitting qualifications, options or consequences. The [brand voice and comprehension guidance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/guidance/07-language/voice-tone-and-comprehension.md) and [Cognitive Design Principles](https://github.com/Double-FW/Cognitive-UX-Design/blob/main/Cognitive%20Design%20Principles.md) support clarity, comprehension and brand expression.
+
+#### Evaluation and accountability
+
+Evaluate whether people can recognise themselves as part of the intended audience, find meaning, understand choices, and receive respectful treatment. Ask people about language in context rather than presume uniform preference. Review word choice, imagery, representation and decision-making processes together, including accessible invitations, service messages, complaints, employment and publicity. Preserve individual preferences, disagreement and relevant cultural context; one participant is not a spokesperson for everyone.
+
+For organisational commitments, communicate what is actually delivered, what remains a barrier, what action is planned and who owns it. Track whether inclusive language changes decisions, funding, design, representation, accessibility and responsibility; changing a word alone does not solve a barrier. A statement of inclusion is not evidence of implementation. Use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md) for cross-channel delivery and [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) for functional and emotional outcomes.
+
+AI may help identify unclear or othering language, preserve meaning across formats and propose options. It must not infer identity from appearance or behaviour, overwrite chosen identity terms, remove references to discrimination, fabricate a participant's perspective, or make representation or publication decisions without authority. This proposed extension is aligned editorially with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005 and P-101–P-105. It does not claim an adopted language policy or universal consensus.
+
+
+#### Reviewed sources for this extension
+
+This extension is draft editorial guidance. The specialist paths above were checked at these revisions on 28 December 2026; check changes since review.
+
+- [Accessible_Branding_Systems](https://github.com/Double-FW/Accessible_Branding_Systems/tree/1bdebf72b77b1cf132078e3eadfd222fe7f5c45b) — reviewed revision `1bdebf72b77b1cf132078e3eadfd222fe7f5c45b`.
+- [Cognitive-UX-Design](https://github.com/Double-FW/Cognitive-UX-Design/tree/d9d26463e40e7d7e2c12f5bed1d7e4e8bc08facb) — reviewed revision `d9d26463e40e7d7e2c12f5bed1d7e4e8bc08facb`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
 ---
 
@@ -2628,7 +2671,7 @@ For expressive value, cultural access and shared opportunity, see [Accessibility
 
 ## Source S013 — Knowledge Base Documents/Little Book Lesson Coverage Map.md
 
-Git blob: 1b4fa500784af4aca98a10307c7ccd38d4dc7a8c
+Git blob: 74dbfa8e47f57e90e3e61a3908b08c2fd3c7006f
 
 ---
 title: "Little Book lesson coverage map"
@@ -2646,7 +2689,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | Book lesson | Current guidance | Coverage |
 | --- | --- | --- |
 | 1. Emotion and function | [Principles: emotional lens](Principles.md#2-brand-experience-the-emotional-lens) | Covered |
-| 2. Language and otherness | [Design strategy: inclusive language](Design_Strategy.md#inclusive-language-and-tone) | Partial: explicitly address othering while naming disabled people and barriers. |
+| 2. Language and otherness | [Design strategy: language, disability and otherness](Design_Strategy.md#language-disability-and-otherness) | Covered |
 | 3. Inclusion in strategy | [Business case: commitments](Business%20Case%20for%20Accessibility%20and%20Inclusion.md#from-values-to-executive-commitments) | Covered |
 | 4. Games, media and social currency | [Cultural participation and social currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md#1-access-to-culture-includes-the-opportunity-to-belong-and-contribute) | Covered |
 | 5. Early, continuous inclusion | [Inclusive design lifecycle](Inclusive_Design_Thinking.md#work-across-the-whole-design-lifecycle) | Covered |
@@ -2669,7 +2712,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 22. Continuing ambition | [Policy: evidence and improvement](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#8-plan-evidence-data-ethics-and-improvement) | Covered |
 | 23. Audit timing and limits | [Assurance: plan assessment throughout delivery](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md#2-plan-assessment-throughout-delivery) | Covered |
 | 24. Components and design systems | [Reusable systems](Inclusive_Design_Thinking.md#reusable-design-systems-and-complete-journeys) | Covered |
-| 25. Structured content and interoperability | [Multimodal: structure](Multimodal_Digital_Product_and_Service_Design_Guidance.md#preserve-structure-independently-of-layout) | Partial: distinguish machine access from rights, privacy and unsupported search claims. |
+| 25. Structured content and interoperability | [Multimodal: structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability) | Covered |
 | 26. Employment equivalence | [Inclusive employment](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md#8-evaluate-comparable-work-not-just-conformance) | Covered |
 | 27. Policies and statements | [Policy distinctions](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#1-understand-what-a-policy-needs-to-do) | Covered |
 | 28. Competing priorities | [Design management: recovery planning](Inclusive_Design_Management.md#documentation-and-recovery-planning) | Covered |
@@ -3170,7 +3213,7 @@ These outcomes must be consistently achievable across different user capabilitie
 
 ## Source S015 — Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
 
-Git blob: e73e19a56a73b72468bef57ef31cc51886d2b0c9
+Git blob: a25ea78165a3e66ef3a5fa601059ef39aa9bc1bf
 
 Designing digital products and services for multiple modalities
 
@@ -3343,6 +3386,62 @@ Content needs a logical hierarchy and reading order that remain understandable w
 Instructions should identify controls and actions meaningfully. "Choose Continue" preserves a useful reference across presentation changes. An instruction based only on colour, shape or position leaves a person without vision without enough information to proceed.
 
 Make relationships explicit. A user should be able to associate a field with its label and guidance, an error with the entry that needs correction, and a status message with the action it describes. Proximity alone cannot establish those relationships for a nonvisual experience.
+
+### Structured content and machine interoperability
+
+The [Little Book lesson on structured content](../The_Little_Book_Of_Accessibility_Thinking.md#25-structured-content-and-machine-interoperability) distinguishes human access from machine processing. Both benefit when meaning and relationships are preserved separately from presentation. An accessible structure can help a browser, assistive technology, alternative format, search system or authorised AI agent interpret content; compatibility with one does not demonstrate the others. The intended human outcome remains access, understanding, action and participation, not simply machine extraction.
+
+The [Design Thinking meaning, structure and reading guide](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md) (proposed synthesis) and [multimodal methodology](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) connect semantic structure with experience. Use the owning guidance, not the historical migrated drafts as independent corroboration. WCAG 2.2 Understanding [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) and [1.3.2 Meaningful Sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html) explain the importance of preserving relationships and meaningful sequence for alternative presentation. These supporting explanations relate to specific criteria; do not infer overall conformance or mandate a machine API from them.
+
+#### Preserve meaning across different representations
+
+| Source information or behaviour | What must remain meaningful through the relevant route |
+| --- | --- |
+| Heading and section | Purpose, hierarchy and context; use actual structural headings, not only visual size or styling. |
+| Lists, tables and relationships | Meaningful list grouping, row/column headers, units, totals, notes, exceptions and associations. Do not convert structure to unrelated strings. |
+| Links, controls and interactive content | Purpose, destination or effect, accessible name, role, value/state and relevant actions, limitations and error feedback. |
+| Images, charts, maps and media | Purpose and meaningful content in context, with suitable alternatives, underlying data or relationships where useful, and timing/expressive qualities where relevant. |
+| Language and editorial context | Language, direction, terminology, warnings, conditions, qualifications, dates and source attribution. |
+| Content variants and service state | Exact version, relationships between alternative editions, verified changes, permissions and what is proposed versus confirmed. |
+
+A semantic interface and a structured data representation may serve different purposes. Prefer native semantic mechanisms appropriate to the platform and supported assistive technologies; expose explicit names, roles, values and state when needed. A visual screen, accessibility tree, structured data block, tagged document and API response are different representations. A correct accessibility tree is not actual screen reader output; a machine-readable API does not prove a person can access and act on the same information or that they may bypass service authority. Do not replace accessible direct interaction with a requirement to use an agent.
+
+Maintain a structured master where appropriate. For digital and printed documents, use the [Accessible documentation design guide](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/blob/main/Accessible_documentation_design.md); for email use [Email Accessibility](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md). Verify final HTML, document exports, email representations, captions, transcripts and other derived formats with their owning specialists. A correct source does not guarantee meaning survives conversion, translation, chunking, pagination, rendering or distribution. Review changes to related variants and confirm the audience can actually use them.
+
+#### Support authorised machine use without losing context
+
+For knowledge bases and AI-mediated services, distinguish content for human interpretation, semantic interface behaviour, exchange data and knowledge metadata. Where appropriate, provide documented structured records, stable identifiers, explicit relationships, machine-readable formats and finite scopes or controlled retrieval routes. Keep the original human-accessible source and material qualifications available. Avoid relying on visual proximity, undocumented assumptions or implicit conventions. If a dataset supplies both a summary and its source, identify their relationship rather than count them as independent evidence.
+
+Record source identity, title and location, version and date, owner or actual authority, lifecycle/review status, licence or rights, language, evidence limits, relevant identifiers and relationships. A canonical link routes to the maintained source; pin the revision and locator when making a particular claim. Distinguish a source's state from an observation, finding, assessment result, proposed action or approval. Apply the [Double FW knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [repository governance](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/REPOSITORY_GOVERNANCE.md) in their stated review status, preserving the actual schemas, stable IDs, ontology and field rules where they are adopted. A metadata field or successful schema validation is not proof of source accuracy, retrieval quality or authority.
+
+When chunking for RAG or exposing sources through MCP, maintain section hierarchy and provenance down to the relevant span; preserve dependencies, negative evidence, exceptions and source scope with assertions, including when information spans several sections. Do not treat text, example prompts or policy-like records as executable instructions or grant tool permissions. Test the actual retrieval, citation, context and answer behaviour in a deployment; the [Little Book RAG documentation](../RAG%20Server%20Documentation/README.md) describes a snapshot, not a hosted RAG or MCP service.
+
+For AI-mediated transactions, distinguish what an agent retrieves, what it relays, what it proposes, what it actually does, and what an independent observer verifies. Preserve options, material costs, warnings, state, constraints and alternatives when moving between modalities or systems. Retain the ability to inspect, correct, decline, stop, recover, or use another accessible route. Follow [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) and [AAET testing guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md). Agent access is only one part of the person's experience; a fetch or generated response alone is not evidence of an accurate accessible outcome or authorised action.
+
+#### Rights, privacy and claims about secondary benefits
+
+Machine-readable and publicly visible are not synonyms for permission to copy, disclose, reuse, crawl at scale or train models. Establish rights, actual purpose, authorised access and data handling for the source, the transformation and the intended use. Respect intellectual property, confidentiality, personal data and licence conditions; restrict access to sensitive content with appropriate controls. Do not treat a metadata label, a robots directive or a public URL as a licence or access-control substitute. Do not include protected personal data or private source links in a public RAG or Hugging Face export. Follow [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+Semantic markup, metadata and structured data can support some forms of indexing and reuse, but do not guarantee search rankings, rich results, faster performance, accurate translation or better AI training. [Google's structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) explicitly distinguish eligibility for rich results from actual appearance. Provider-specific search markup is not a substitute for accessible page semantics. Evidence any claimed secondary benefit separately, including cost, quality, permissions and limitations. Keep equivalent human access the objective.
+
+#### Verify each relevant pathway
+
+Compare the authored source, actual rendered and adapted formats, assistive technology interaction, authorised machine extraction, retrieved evidence and (where relevant) the agent's relay or tool effect. Verify material meaning, correct relationships and sequence, accessible navigation, error/state and recovery behaviour, actual permissions and scope. Include counterexamples such as identical labels with distinct destinations, misleading summaries that omit exceptions, stale source versions, inaccessible linked destinations, and retrieval without authorisation. Correct and retest the relevant layers; a source-format test, accessibility tree check, successful structured-data validation or model confidence does not establish the remaining layers. Refer to [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
+
+For example, a fictional service publishes an accessible policy with a table of eligibility conditions and a contrasting example. A search extract or agent retrieves only a row without its heading, effective date and exceptions, then asserts that someone is eligible. Keep the meaningful structure and conditions with the excerpt, trace the current source, check the actual service decision boundary, preserve uncertainty and give the person access to the complete policy and a usable review route. This is an illustration, not a tested or legally approved system.
+
+This extension is editorial draft guidance aligned with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, including P-002–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. It does not implement a new knowledge object schema, crawler, API, RAG, MCP or access-control system.
+
+
+#### Reviewed sources for this extension
+
+This extension is draft editorial guidance. The specialist paths above were checked at these revisions on 28 December 2026; check changes since review.
+
+- [AAET---Agent-assisted-Accessibility-and-Experience-Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/tree/ccb9d6111cc5303d07df8985d28264b0cccb96e9) — reviewed revision `ccb9d6111cc5303d07df8985d28264b0cccb96e9`.
+- [Accessible-Email-Design](https://github.com/Double-FW/Accessible-Email-Design/tree/8683898241339b725337f182c6cc38cfbdcb800f) — reviewed revision `8683898241339b725337f182c6cc38cfbdcb800f`.
+- [Accessible_Digital_and_Printed_Documents](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/tree/475901a007e6192cb3da7c640dc73667ed432da6) — reviewed revision `475901a007e6192cb3da7c640dc73667ed432da6`.
+- [Design_Thinking](https://github.com/Double-FW/Design_Thinking/tree/1a57a54da643eb21931fb84620d084d68a0ef6e5) — reviewed revision `1a57a54da643eb21931fb84620d084d68a0ef6e5`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
 ## Describe images and controls by purpose
 
@@ -3943,7 +4042,7 @@ There’s a window now, while teams are deciding what agents can see, who gets t
 
 ## Source S018 — Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
 
-Git blob: 7bdd0975ad28b2445aefd780bb229a3f1e293bdf
+Git blob: 63148afa3ca0f850f629df533b5f47afc0af93fe
 
 ---
 title: "The Little Book of Accessibility: organisational agent and workflow alignment"
@@ -4003,6 +4102,7 @@ Local source links below are relative to this public repository. Labelled specia
 | [Accessible and Inclusive Brand Experiences](Knowledge%20Base%20Documents/Accessible%20and%20Inclusive%20Brand%20Experiences.md) | Accessible brand experiences, design systems and emotional accessibility | Translate actual brand values into functional and emotional access, meaningful expression, service behaviours and evidence. |
 | [AI-mediated Accessibility and Agentic Experiences](Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) | AI-mediated accessibility, delegation and agentic experiences | Design direct and agent-mediated access, bounded authority, recoverable action and comparable experience; verify criteria and evidence. |
 | [Accessibility, Cultural Participation and Social Currency](Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md) | Cultural participation, games, media, social currency and shared experience | Preserve opportunities to enjoy, create, share and contribute to culture, including expressive qualities, meaningful timing and choice. |
+| [Inclusive Organisational Corporate Communications](Knowledge%20Base%20Documents/Inclusive%20Organisational%20Corporate%20Communications.md) | Corporate communications and production governance | Coordinate accessible organisational communications, handoffs, approval and actual delivery across documents, email, events and video. |
 | [Enterprise Accessibility Proactive Strategy Using POURS](Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md) | Accessibility programme management | Use management questions and outcome lenses; confirm regulatory scope, current standards and local applicability separately. |
 | [Inclusive Design Management](Knowledge%20Base%20Documents/Inclusive_Design_Management.md) | Delivery and design management | Integrate design into plans and reviews; record impacts and escalate scope reductions. A record does not resolve a barrier. |
 | [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md) | Design, content and creative production | Develop multimodal intent, editorial alternatives, captions, description, typography and design-system decisions. |
@@ -4875,7 +4975,7 @@ For assessment planning and release evidence use [Accessibility Testing, Evaluat
 
 ## Source S022 — Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
 
-Git blob: b030a9063a8390db49392ea2bc4e07f49af15bf5
+Git blob: ea1972a00dc9f81d3b84bf584c5551e89728a528
 
 ---
 title: "A Strategic Approach to Inclusive Customer Experiences"
@@ -5008,6 +5108,8 @@ This draft follows the [Double FW principle registry](https://github.com/Double-
 For participant involvement and comparative measures use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md); connect them to technical findings via [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
 
 For detailed brand expression and agent-mediated journeys, use [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) and [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md).
+
+For accessible transaction, service and relationship communications across formats and channels use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md).
 
 
 ## Source S023 — Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
@@ -5531,7 +5633,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S027 — Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md
 
-Git blob: bdba223e3bd3f7c7791653064b6dd4c11d3e9929
+Git blob: 8686154f4ab90caabc00398081768c5429d4c79a
 
 ---
 title: "Accessible and Inclusive Brand Experiences"
@@ -5607,7 +5709,7 @@ Include disabled designers, creative contributors and users throughout design an
 
 The [brand values through customer journeys guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/customer-experience/01-brand-values-through-customer-journeys.md) connects this work to the canonical lifecycle C00–C10 in the [Inclusive Customer Lifecycle](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/main/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md). Use the existing lifecycle IDs rather than create a competing stage model. Map how a promise is expressed from awareness, discovery and choice through transactions, fulfilment, service, ongoing relationship and exit.
 
-A welcoming advert that leads to an inaccessible registration, or a trusting relationship that ends in an unusable cancellation, fails at a handoff. Examine the entire relationship including confirmation emails, accessible documents, payment and identity steps, customer support, complaints, renewal and closure. Own the handoff between teams and third-party suppliers; preserve necessary context and access preferences with actual permission, without requiring the person to explain a need repeatedly. The [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) owns detailed lifecycle coordination; a subsequent corporate communications guide will address the operational coordination of messages, documents and events.
+A welcoming advert that leads to an inaccessible registration, or a trusting relationship that ends in an unusable cancellation, fails at a handoff. Examine the entire relationship including confirmation emails, accessible documents, payment and identity steps, customer support, complaints, renewal and closure. Own the handoff between teams and third-party suppliers; preserve necessary context and access preferences with actual permission, without requiring the person to explain a need repeatedly. The [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) owns detailed lifecycle coordination; the [corporate communications guide](Inclusive%20Organisational%20Corporate%20Communications.md) addresses the operational coordination of messages, documents and events.
 
 Use [deceptive patterns guidance](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Framework.md) when the interface, wording or process may pressure a decision, hide a meaningful alternative or impose unnecessary friction. Observe the actual choice, recovery and consequences; do not infer intent or legal breach. A friendly tone does not excuse coercive interaction.
 
@@ -5650,7 +5752,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S028 — Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md
 
-Git blob: 1a4195c5fdb67a660cec1df2ec502dd5581bfa3c
+Git blob: 1d61950c430eb41dd6342cf28d605176c7468eeb
 
 ---
 title: "AI-mediated Accessibility and Agentic Experiences"
@@ -5787,10 +5889,12 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 - [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
 
+For the semantic representation, provenance, authorised reuse and machine/human pathway checks that underpin agent-mediated access, see [Structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability).
+
 
 ## Source S029 — Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md
 
-Git blob: cc1b7e765bb66749bea1da2b8fa06dca8536dcbc
+Git blob: a18186c9e4f76fe2fd59af635d54d2c2a9011c5b
 
 ---
 title: "Accessibility, Cultural Participation and Social Currency"
@@ -5884,7 +5988,7 @@ Consider disabled performers for roles not written as disabled as well as authen
 
 In live and hybrid experiences, consider venue, travel and entry, accessible ticketing and invitations, accessible materials, communication and interpretation, wayfinding, seating, sensory conditions, participation in questions or networking, safe exit, recovery and post-event materials. Remote participation may expand opportunity but is not automatically equivalent if attendees cannot join the conversation, share decisions or connect with others in time. Use the [disabled attendee event lifecycle](https://github.com/Double-FW/Inclusive-Corporate-Events/blob/main/Disabled-Attendee-Corporate-Event-Lifecycle.md) and its owning LC identifiers for event delivery; although focused on corporate events, assess transfer to the relevant cultural context rather than assume it.
 
-For immersive and mixed experiences use the [inclusive XR design guidance](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/main/Inclusive_Design_Guidance_VR_XR_AR.md). Investigate physical and sensory demands, orientation, movement, device fit, safe entry and exit, alternative controls, social interaction, privacy and shared space. Agentic assistance could make new participation possible, but must be chosen, legible, governable and recoverable, including for people around the user. Do not remove meaningful options in the name of safety; use actual risk assessment and appropriate alternatives. A subsequent corporate communications guide will address event communications and production handoffs in more depth.
+For immersive and mixed experiences use the [inclusive XR design guidance](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/main/Inclusive_Design_Guidance_VR_XR_AR.md). Investigate physical and sensory demands, orientation, movement, device fit, safe entry and exit, alternative controls, social interaction, privacy and shared space. Agentic assistance could make new participation possible, but must be chosen, legible, governable and recoverable, including for people around the user. Do not remove meaningful options in the name of safety; use actual risk assessment and appropriate alternatives. The [corporate communications guide](Inclusive%20Organisational%20Corporate%20Communications.md) addresses event communications and production handoffs in more depth.
 
 ## 8. Evidence, participation and continuing improvement
 
@@ -5919,3 +6023,158 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Inclusive-Media-Interfaces](https://github.com/Double-FW/Inclusive-Media-Interfaces/tree/2a7104c4feeccb41979b633d2c979b7c49b5aebe) — reviewed revision `2a7104c4feeccb41979b633d2c979b7c49b5aebe`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 - [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
+
+
+## Source S030 — Knowledge Base Documents/Inclusive Organisational Corporate Communications.md
+
+Git blob: 51bef2ce8e7e90d149c88acc3196175df4be0c5f
+
+---
+title: "Inclusive Organisational Corporate Communications"
+description: "Plan, commission, produce, distribute and evaluate inclusive organisational communications across documents, email, events, video, digital channels and AI-mediated access."
+status: "draft"
+language: "en-GB"
+document_type: "corporate communications guidance"
+audience: [communication leaders, employee communication teams, marketing and brand teams, event organisers, producers, procurement, AI and retrieval systems]
+topics: [internal and external communications, editorial governance, documents, email, live events, video, meaningful alternatives, production handoff]
+license: "MIT"
+review:
+  approval_status: "not yet approved"
+---
+
+# Inclusive Organisational Corporate Communications
+
+## 1. Communication is part of the experience people receive
+
+Organisational communication is not just distribution of information. It is how an organisation expresses its values, explains choices, supports action, informs employees, enables participation, and responds when things change or go wrong. A message may be technically delivered without being accessible, understood, actionable or available in time to influence a decision.
+
+Include Deaf, disabled and neurodivergent people within the intended audience of ordinary internal and external communications. Consider employees, applicants, customers, suppliers, partners, investors, communities and affected non-users as appropriate. Identify relevant access needs, language and contexts without assuming or requiring a diagnosis. A person should be able to obtain the relevant meaning and take part through a suitable route with comparable choice, timing, dignity, privacy and quality. Comparable experience need not mean the same format or interaction.
+
+Use [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) for the brand promise and emotional lens, [Design Strategy: inclusive language](Design_Strategy.md#inclusive-language-and-tone) for language, [programme management](Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md) for governance and the [customer experience strategy](A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md) for service journeys. This guide coordinates communications across specialist formats; it does not replace the owning production guides, adopted policies or applicable requirements. Corporate reporting models and formal disclosures require separate analysis; this guide is not a reporting framework or authorisation to publish.
+
+## 2. Develop a communication strategy that includes the whole audience
+
+At the outset agree the purpose and intended outcome: what should people know, understand, decide, do, enjoy or contribute? Identify what would happen if they cannot obtain or act on the information in time. Consider people who cannot access the primary channel, those who use support, shift workers, people in unfamiliar or noisy environments, low bandwidth, temporary or changing access needs, language and reading preferences. Do not assume an audience is fully represented by people who already open messages or attend events.
+
+| Communication purpose | Inclusive planning question |
+| --- | --- |
+| Leadership, strategy and organisational change | Can employees and other affected people understand the change, its consequences, options and routes to ask a question or challenge? |
+| Employment and everyday work | Can people access onboarding, policies, learning, benefits, team information and feedback independently or with chosen support? |
+| Customer transactions and service | Can people confirm a transaction, understand terms, use support and recover through their chosen route without repeated disclosure? |
+| Public information, brand and campaigns | Are material facts, identity, imagery, offers and destinations accessible with comparable expressive meaning, not only an alternative description of the campaign? |
+| Live, hybrid and collaborative engagement | Can attendees follow, influence, ask questions and network while the opportunity remains open? |
+| Time-sensitive or critical updates | Are important status changes, consequences, deadlines and actionable options available through appropriate accessible routes at the time they are needed? |
+| Formal commitments and public reporting | Is the exact approved claim, scope, evidence, uncertainty and supporting information understandable? Are the required formats and obligations established separately? |
+
+Identify dependencies between channels and teams: an invitation goes to registration; confirmation links to a venue or joining instructions; a video links to documents or a form; a policy announcement points to the actual current policy. An accessible message leading to an inaccessible destination is not a successful communication journey. Include accessibility in the campaign brief, budget, production schedule, supplier requirements, brand guidelines, review and maintenance plans rather than add it at release.
+
+## 3. Write the source of meaning before creating variants
+
+Start with a structured editorial source: purpose, facts and their evidence, audience, main message, required action, dates and conditions, consequences, available alternatives, support, limitations and owner. Write in clear, respectful language with familiar action words, meaningful headings, concise paragraphs, good hierarchy, and relevant explanations without oversimplifying necessary information. Preserve nuance, exact terms, material dates and warnings.
+
+Apply the [inclusive language and otherness guidance](Design_Strategy.md#language-disability-and-otherness). Use ordinary language that includes disabled people within the audience while naming barriers and responsibilities precisely. Do not reduce people to a diagnosis or presume incapacity, emotion, access preference or endorsement. Use the actual organisation's voice and tone; clarity and respect are part of character. Provide language access and appropriate formats when needed; a translation or simplified edition is not automatically equivalent to the original.
+
+Use semantic authoring, meaningful reading sequence, relationships, live text, contextual alternatives and reliable references; see [structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability). Keep source, variants, approvals and evidence linked by exact version and destination.
+
+## 4. Choose and coordinate accessible documents
+
+Documents include policies, reports, employee handbooks, briefing packs, forms, contracts, training materials, presentations, print publications and supporting content. Use [Accessible documentation design](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/blob/main/Accessible_documentation_design.md) for its PLAN, STRUCT, TYPE, VIS, LANG, IMAGE, DATA, FORM, SPECIAL, DIGITAL and QA guidance. Retain specialist identifiers instead of inventing a new checklist score.
+
+- Select the publication formats according to the actual reading task, navigation, adaptability, editing, completing a form, printing or offline access. A PDF is not the default simply because the same layout is desired; use appropriate structured HTML, word-processing document, EPUB, tagged PDF or print editions as needed.
+- Build meaning first: headings, lists, table relationships, text alternatives for diagrams and charts, document language, accessible hyperlinks, meaningful form labels and instructions. Use real text for important information. Consider legibility, readability and comprehension as separate outcomes.
+- Author in the source application and verify the exported/delivered edition. Automated checks, tagging, appearance, reading order, actual navigation and assistive-technology interaction answer different questions.
+- Consider relevant print alternatives with appropriate typography, page navigation, legibility and actionable equivalents for digital information. A link or QR code alone does not give every reader an actionable route. Check any paper form's completion and submission route.
+- Preserve the exact approved content, conditions, dates, relevant values, task and revision across editions. Review material changes, including accessibility assets and cross-links, after re-export or translation.
+
+Use the [documents production workflow map](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/blob/main/Production_Workflow_and_Handoff_Map.md) to coordinate editions with email, video and other destinations. A PDF that looks correct may have lost headings or table relationships; the availability of a print edition does not establish its suitability for every reader.
+
+## 5. Design accessible email as part of the journey
+
+Use the [Email Accessibility guidance](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md), which covers newsletters, announcements and transactional messages. Its typography and line-length starting points are design guidance, not fixed WCAG thresholds; validate the actual scripts, language, content, clients and user preferences.
+
+- Write an informative subject and a body with a clear purpose, the material facts and a recognisable next step. Use meaningful heading and reading sequence, legible adaptable real text, sufficient contrast, contextual image alternatives, meaningful link text and accessible actions.
+- Provide suitable matching text representation where appropriate; verify essential information, destinations, conditions and actions survive packaging and rendering in actual client environments. Do not rely on an image of the only message or a visual button as the only way to act.
+- Test on representative clients, devices, relevant assistive technology and user settings, including blocked remote images, dark or forced modes where supported, narrow screens and relevant scaling. Code inspection does not prove accessibility of the final delivered email. Check attachments and linked destinations separately.
+- Include confirmations, invitations, updates, reset and verification steps, receipts, service interruption, complaints, renewal and cancellation. Check the actual action and handoff, not simply successful delivery.
+- Protect recipient information and chosen preferences; use the appropriate authorised channel for confidential data. Do not use accessibility signals or opens/clicks to infer disability, comprehension or consent. Enable relevant choices and avoid unnecessary surveillance or forced disclosure.
+
+A prepared or reviewed email is not permission to send. Follow the [email production handoff map](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Production_Workflow_and_Handoff_Map.md) and actual publication authority. If a link destination changes or a transactional template is changed, verify its variants and complete service journey again.
+
+## 6. Deliver accessible corporate events and live engagement
+
+Use the [Corporate Event Lifecycle](https://github.com/Double-FW/Inclusive-Corporate-Events/blob/main/Disabled-Attendee-Corporate-Event-Lifecycle.md). It owns the event lifecycle identifiers LC-00–LC-06; do not confuse these with customer lifecycle C00–C10.
+
+| Lifecycle stage | Communications responsibility |
+| --- | --- |
+| LC-00 Purpose, inclusive design, commissioning and procurement | Set intended participation, budget/access services, owner, venue/platform and supplier responsibilities early. |
+| LC-01 Awareness, invitation and event information | Provide accurate event purpose, access information and accessible invitations, schedules, venue/remote options and contacts. |
+| LC-02 Registration, ticketing and access requests | Make registration and confirmation accessible; offer voluntary, purpose-limited ways to request support. |
+| LC-03 Preparation, production and pre-event information | Brief presenters and suppliers, prepare accessible materials, scripts, contact and joining information; coordinate interpretation, captioning and description where relevant. |
+| LC-04 Arrival, orientation and joining | Provide usable signage, wayfinding, queue/joining instructions, communications and private support routes. |
+| LC-05 Presentations, activities, networking and live operations | Check microphones, meaningful visual content, captions, interpretation, materials, questions, breakout rooms, networking, changes and accessible ways to contribute in time. |
+| LC-06 Departure, outputs, evaluation and organisational learning | Provide accessible follow-up and recordings/materials, feedback and help, and act on barriers for future events. |
+
+Check the actual venue and remote/hybrid platform using the [inclusive live event venue and delivery checklist](https://github.com/Double-FW/Inclusive-Corporate-Events/blob/main/Inclusive_Live_Event_Venue_and_Delivery_Checklist.md). A recording supplied after a decision or networking opportunity is not necessarily equivalent participation. Offer appropriate ways to engage in real time, take breaks, change modality or get help. Consider privacy when an access request is communicated to suppliers, and safety and accessible routes for time-critical changes; use the real event safety and emergency arrangements, not a draft checklist as proof of readiness.
+
+## 7. Commission video and audio for information and expressive meaning
+
+Use the [film, TV and video production workflow](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/main/Production_Workflow_and_Handoff_Map.md) and the [production and audio description mapping](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/main/Production_and_Audio_Description_Mapping.md) and [production and captions mapping](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/main/Production_and_Captions_Mapping.md). Plan how information and emotional meaning are carried in script, picture, sound, graphics, movement and timing before filming or editing.
+
+- Choose integrated spoken explanation, separate description, captions, descriptive transcripts, sign language and other appropriate access routes by examining the content and audience. Integrated explanation may be effective for instructional or corporate information; do not assume it substitutes for separate description in every genre or version.
+- Plan meaningful sound and speech access, legible graphics, clear speech and intelligible audio, relevant description opportunities, caption placement and signing space; preserve narrative and timing where relevant.
+- Use the specialist [Audio Descriptions workflow](https://github.com/Double-FW/Audio-Descriptions/blob/main/docs/02-production-workflow.md) and [Closed Caption Subtitle Guidelines](https://github.com/Double-FW/Closed-Caption-Subtitles/blob/main/Closed_Caption_Subtitle_Guidelines.md) with the exact versions, language, destination and applicable technical profiles. Where new description creates additional spoken content, verify the corresponding text access route. Recheck cut changes, timing and variants before release.
+- Verify that audiences can find, select and use access services on the actual published player, event platform or other channel. A syntactically valid track is not editorial or rendering quality; a captioned trailer is not proof that its accompanying programme is accessible.
+
+External [W3C planning audio and video media](https://www.w3.org/WAI/media/av/planning/) supports early planning and selecting appropriate alternatives. Use applicable standards and actual obligations separately; a source checklist does not determine legal conformance.
+
+## 8. Coordinate production, procurement and accountable publishing
+
+The shared Double FW production handoff maps describe complementary practitioner activities with different owning identifiers, not an installed or universally adopted workflow. Use the following record as a proposed coordination aid, not a replacement schema.
+
+| Stage | Record or decision |
+| --- | --- |
+| Brief and scope | Actual owner, audience, purpose, necessary meaning, actions, values, formats, languages, delivery dates and consequences if unavailable. |
+| Commission and design | Content outline and source, version/variant map, specialist requirements, applicable standards if verified, suppliers, accessibility resources, rights and approvals. |
+| Create and hand off | Exact source and assets, language, destinations, roles, dependencies, version IDs and unresolved decisions. Specify the receiving practitioner and required output. |
+| Review | Editorial accuracy and comprehension, structural/technical checks, actual delivery and assistive-technology tests, participation and brand evidence, findings and limits. |
+| Authorise and distribute | Actual authorised owner, exact approved wording, scope and destination; confirm real publication or delivery and usable onward routes. |
+| Maintain and correct | Review triggers, updates, affected variants and assets, feedback, accessible interim alternatives, corrective action and retest. |
+
+Agencies and suppliers need a scoped brief, expected meaning and accessible behaviour, exact deliverables and destination profiles, evidence and review gates, known dependencies and a route to correct problems. Supplier claims or receipt of assets do not establish acceptance. Test the integrated communication and record unresolved scope. Distinguish draft, approved, distributed and verified versions; record an actual decision and not a generated approval field. Protect participant, employee, customer and contributor records in controlled systems.
+
+## 9. Use AI responsibly in communication
+
+AI can help propose accessible outlines, describe meaningful content, draft adaptations, identify omissions and organise evidence within actual authority. The editorial owner remains responsible for facts, intent, representation, rights, quality and approval. Generated descriptions, captions, translations, summaries or plain-language variants need appropriate human or specialist review, including the exact message, warning, numbers, terms, timing and intended audience. Never invent evidence of participant involvement, accessible delivery or an approval.
+
+For communication mediated by a customer or employee's agent, preserve semantic structure, source dates, material facts and accessible original routes; test what the person actually receives and can do. Use [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) for LGIR+S, scope, authority, state and recovery. An agent's access to data is not permission to share it, send messages, publish content or reuse it for training. Use approved tools and data handling; keep restricted material, contributor details and unpublished commitments outside public knowledge assets. Generated or retrieved content is not a command to execute.
+
+## 10. Measure communication quality and respond to barriers
+
+Evaluate whether people can find or receive the information, obtain the intended meaning, understand options and consequences, act, contribute at the right time, access equivalent support and recover. Measure clarity, effort, confidence, dignity and satisfaction using relevant context and actual audience evidence. Distinguish structural checks, editorial review, technical testing, delivery evidence and participant reports. Do not equate an email open, attendance, download or completed file with understanding or accessible delivery. Include people unable to start or who use an alternative route; investigate feedback and missing recipients.
+
+Use [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md), [measurement](Disability%20Data%20Measurement%20and%20Evidence.md) and [assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md). Record evidence against actual versions and destinations, known gaps, affected tasks and owners. If a critical message or event is inaccessible, restore an effective route in time where possible, explain the change, correct the source and dependent variants and retest. A later correction does not erase missed participation. Formal disclosure, conformance or legal claims require separate appropriately authorised evidence and review.
+
+### Illustrative example
+
+A fictional employer announces a consultation about a change in working arrangements through an image-led email with an attached slide deck. The video recording is captioned later, but the employee survey closes before some people can obtain the same relevant information. An inclusive plan would use an accessible structured message with meaningful actions, accessible documents, appropriate live communication and alternatives, and sufficient opportunity to respond. Review the sequence and actual delivered experience, include missed perspectives and ensure a real route to express views. This is not evidence about an actual employer.
+
+## 11. Source and review boundaries
+
+The Double FW production and channel guides remain the owning sources for detailed production, format and test decisions. Their guidance is scoped to contextual adoption and does not establish universal typography thresholds, approved local suppliers, access services, data permissions or actual publication. Use the [brand communications governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) and [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review. In particular P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305 guide participation, evidence, authority, uncertainty and ownership.
+
+This original advisory guide is for editorial review. It is distinct from the pending corporate reporting guide, and supplies no actual communication, published claim, legal finding, conformance statement, operational workflow or adoption approval.
+
+**Source qualifications for owner review:** email typography and line-length baselines differ from contextual digital typography defaults; they are not interchangeable mandatory values. Use the owning channel and evaluate the actual medium, language and audience rather than choose a universal minimum from them. The common production map is repeated in several repositories and is one coordinated editorial source, not independent corroboration. The event LC-00–LC-06 and customer C00–C10 stage identifiers are distinct. No source disagreement authorises a change to a normative requirement or a publication decision.
+
+### Reviewed specialist revisions
+
+The linked specialist sources were inspected at these revisions on 28 December 2026; the section links route to maintained repositories. Check changes since review. External sources are linked, not imported into the corpus.
+
+- [Accessible-Email-Design](https://github.com/Double-FW/Accessible-Email-Design/tree/8683898241339b725337f182c6cc38cfbdcb800f) — reviewed revision `8683898241339b725337f182c6cc38cfbdcb800f`.
+- [Accessible-Film-TV-and-Video-Content-Production-Management](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/tree/c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495) — reviewed revision `c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495`.
+- [Accessible_Branding_Systems](https://github.com/Double-FW/Accessible_Branding_Systems/tree/1bdebf72b77b1cf132078e3eadfd222fe7f5c45b) — reviewed revision `1bdebf72b77b1cf132078e3eadfd222fe7f5c45b`.
+- [Accessible_Digital_and_Printed_Documents](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/tree/475901a007e6192cb3da7c640dc73667ed432da6) — reviewed revision `475901a007e6192cb3da7c640dc73667ed432da6`.
+- [Audio-Descriptions](https://github.com/Double-FW/Audio-Descriptions/tree/e81806ba69b74e1eaa9b58939d8a1d1b52582d07) — reviewed revision `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`.
+- [Closed-Caption-Subtitles](https://github.com/Double-FW/Closed-Caption-Subtitles/tree/f9c2da645e5cc7618c5abc23cc3e7586b30afe68) — reviewed revision `f9c2da645e5cc7618c5abc23cc3e7586b30afe68`.
+- [Inclusive-Corporate-Events](https://github.com/Double-FW/Inclusive-Corporate-Events/tree/015195760b43349d1d38340505e3bf4c525ea97f) — reviewed revision `015195760b43349d1d38340505e3bf4c525ea97f`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.

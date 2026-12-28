@@ -322,5 +322,50 @@
     ],
     "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination.",
     "unresolved_paths": []
+  },
+  {
+    "task": "Inclusive organisational corporate communications, documents, email, events and video",
+    "start_with": [
+      {
+        "path": "Knowledge Base Documents/Inclusive Organisational Corporate Communications.md",
+        "source_id": "S030"
+      }
+    ],
+    "required_context": [
+      "person goal, organisation and delivery context",
+      "scope, actual evidence, owner, source status and limitations"
+    ],
+    "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Language, disability and otherness",
+    "start_with": [
+      {
+        "path": "Knowledge Base Documents/Design_Strategy.md",
+        "source_id": "S008"
+      }
+    ],
+    "required_context": [
+      "person goal, organisation and delivery context",
+      "scope, actual evidence, owner, source status and limitations"
+    ],
+    "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Use the Inclusive Language and Tone section, especially Language, disability and otherness; identity preference and inclusion are contextual; no adopted language policy.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Structured content, semantic interoperability and machine access",
+    "start_with": [
+      {
+        "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
+        "source_id": "S015"
+      }
+    ],
+    "required_context": [
+      "person goal, organisation and delivery context",
+      "scope, actual evidence, owner, source status and limitations"
+    ],
+    "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Use Preserve structure independently of layout and Structured content and machine interoperability. Machine-readable content is not reuse authority or evidence of actual human access; no deployed API, RAG or MCP service.",
+    "unresolved_paths": []
   }
 ]

@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "dd86116b77725fd351b141dfa079c105f95f3b40",
+  "source_revision": "e744ed67e7980933038b8988244c881799b506c8",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 707,
-  "source_count": 26,
+  "chunk_count": 731,
+  "source_count": 27,
   "char_count": {
     "min": 18,
-    "median": 482,
-    "max": 7902
+    "median": 499,
+    "max": 8237
   },
-  "chunks_below_min": 315,
+  "chunks_below_min": 316,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 9,
   "frontmatter_keys_seen": [
@@ -66,7 +66,7 @@
     "use_case",
     "version"
   ],
-  "routing_rows": 20,
+  "routing_rows": 23,
   "routing_unresolved": 0,
   "per_source": [
     {
@@ -243,7 +243,7 @@
     {
       "source_id": "S008",
       "path": "Knowledge Base Documents/Design_Strategy.md",
-      "chunks": 87,
+      "chunks": 91,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -442,7 +442,7 @@
     {
       "source_id": "S015",
       "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
-      "chunks": 80,
+      "chunks": 86,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -981,33 +981,79 @@
           "review.approval_status": "not yet approved"
         }
       }
+    },
+    {
+      "source_id": "S030",
+      "path": "Knowledge Base Documents/Inclusive Organisational Corporate Communications.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Inclusive Organisational Corporate Communications",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "corporate communications guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Inclusive Organisational Corporate Communications",
+          "description": "Plan, commission, produce, distribute and evaluate inclusive organisational communications across documents, email, events, video, digital channels and AI-mediated access.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "corporate communications guidance",
+          "audience": [
+            "communication leaders",
+            "employee communication teams",
+            "marketing and brand teams",
+            "event organisers",
+            "producers",
+            "procurement",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "internal and external communications",
+            "editorial governance",
+            "documents",
+            "email",
+            "live events",
+            "video",
+            "meaningful alternatives",
+            "production handoff"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "061739a018808d26e372ecf941e4d42960c43bf58258e4ca4e29fa2746771aad",
-      "bytes": 749514,
-      "records": 249
-    },
-    {
-      "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "1430f377e10135b769f4cdb8bf3b9ab2c432dce8f016a200aebc4e226f67de2c",
-      "bytes": 734080,
+      "decoded_sha256": "7c0261b81de39b901bc78038ba0c29c8f19136fd351ccabc2360ca52b6d9f10d",
+      "bytes": 748622,
       "records": 241
     },
     {
+      "path": "chunks-002.jsonl.gz",
+      "decoded_sha256": "fcb9d943516d77c6bf12e284c1ec76e70c88a69fa334fba4660a7bb3ae021263",
+      "bytes": 747785,
+      "records": 250
+    },
+    {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "45c22a07a209151dc95f77bc1c1c0c41b37426a310ff3395c22f5952bb6f4311",
-      "bytes": 745708,
-      "records": 164
+      "decoded_sha256": "b296367ffc7e711ed17bd521ca1162f319d912ae9d4dc18fabf7954c98c54ff3",
+      "bytes": 749445,
+      "records": 165
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "86533e01ed24b1856ac42ce287159fdbaab37c3c5eaccb0172c972ec04649270",
-      "bytes": 311097,
-      "records": 53
+      "decoded_sha256": "ab5ed0c8be04fa71ad1ab545d72112b5f9723ca491d99d49711a6a7c5a467a7a",
+      "bytes": 443211,
+      "records": 75
     }
   ],
-  "corpus_sha256": "dc73167c654636149d28e70a15b2748c61fb43c9b4680f92239b38da8a902fa7"
+  "corpus_sha256": "0382f8f8b406ec2f63e2b4dc2f1c0c03bf62a1c5fa1469361850c6f71c39f51b"
 }
