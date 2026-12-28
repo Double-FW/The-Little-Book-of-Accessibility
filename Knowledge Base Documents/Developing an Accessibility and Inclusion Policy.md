@@ -166,6 +166,8 @@ Use [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Di
 
 ## 9. Connect policy to commitments, culture and reporting
 
+The [corporate analysis and reporting models](Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md) explain how corporate diagnostics and scorecards can identify implementation gaps and support policy review without setting policy or replacing evidence.
+
 Trace the path from a commitment to daily work:
 
 **Authority → intended outcome → activity → delivery process → accountable owner → evidence → decision and reporting → review.**

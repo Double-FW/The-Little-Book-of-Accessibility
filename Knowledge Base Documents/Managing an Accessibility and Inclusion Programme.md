@@ -56,6 +56,8 @@ Use the [commitments toolkit](https://github.com/Double-FW/Executive-and-Organis
 
 ## 3. Establish a baseline that explains participation
 
+Use the [corporate analysis and reporting models](Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md) to connect baseline evidence and capability dependencies to strategic diagnosis, governance and performance reporting; do not delay barrier resolution for portfolio scoring.
+
 Inventory current services, staff activities, content, physical interfaces, design systems, procurement contracts, dependencies and responsible owners. Prioritise real activities with a meaningful consequence rather than enumerate pages in isolation. Identify which contexts are observed, which are untested and where people are missing from existing data.
 
 Use several distinct evidence streams: capability assessment, policy and operating controls, technical tests, task observations, feedback and research. A maturity profile describes organisational capability; it does not establish actual accessibility of a service. Consult the [specialist maturity model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model), currently draft for practitioner pilot, for assessment criteria and evidence requirements. Do not translate historical scores into its scale or average unrelated dimensions.

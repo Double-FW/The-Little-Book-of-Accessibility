@@ -43,7 +43,7 @@ class Checks(unittest.TestCase):
   with self.assertRaises(ValueError):e.score(qs,self.chunks,self.texts,lambda q,k:['not-a-chunk'],[5])
  def test_instruction_dependency_boundary(self):
   ids={s["id"] for s in self.inv["sources"]}
-  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023","S024","S025","S026","S027","S028","S029","S030"})
+  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023","S024","S025","S026","S027","S028","S029","S030","S031"})
   self.assertFalse(any(x["source_id"]=="S004" for x in self.chunks))
   self.assertIn("AGENTS.md",self.inv["dependency_blobs"])
   self.assertIn("The_Little_Book_of_Accessibility_Skill-Instruction.md",self.inv["dependency_blobs"])
@@ -61,6 +61,9 @@ class Checks(unittest.TestCase):
    ("S028", "AI mediated accessibility agentic experiences LGIR delegation bounded authority recoverable action"),
    ("S029", "accessibility cultural participation social currency games media shared experiences contribution"),
    ("S030", "inclusive organisational corporate communications documents email events video production handoff"),
+   ("S031", "corporate reporting SWOT balanced scorecard McKinsey 7S Ansoff GE nine box governance"),
+   ("S031", "GE McKinsey nine box discretionary portfolio attractiveness business strength low rating access"),
+   ("S031", "Ansoff market penetration product development market development diversification accessibility growth"),
    ("S008", "language disability and otherness ordinary audience disabled people identity terms organisational language"),
    ("S015", "structured content and machine interoperability semantics content provenance reuse authority structured data"),
 

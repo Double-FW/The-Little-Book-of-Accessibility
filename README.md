@@ -183,6 +183,7 @@ This catalogue links to the current guidance and the main book. The essay withou
 | [Enterprise Accessibility Proactive Strategy Using POURS.md](Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md) | Enterprise strategy built around Perceivable, Operable, Understandable, Robust, and Satisfaction outcomes. |
 | [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) (external Double FW guidance) | Current specialist assessment method; draft for practitioner pilot, not certification. |
 | [Business Case for Accessibility and Inclusion](Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md) | Strategic opportunities, commitments, culture, ESG and inclusion analytics. |
+| [Corporate Analysis and Reporting Models for Accessibility and Inclusion](Knowledge%20Base%20Documents/Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md) | Apply SWOT, Balanced Scorecard, 7S, Ansoff and GE–McKinsey Nine-Box to evidence-led strategy, programme and governance decisions. |
 
 ### Design strategy and practice
 | Document | Primary role |
@@ -206,6 +207,7 @@ Do not retrieve the entire collection for every task. Start with one foundationa
 | --- | --- | --- |
 | General accessibility reasoning | `The_Little_Book_Of_Accessibility_Thinking.md` | `A Designed Experience for Everyone.md` |
 | Board, strategy, or transformation advice | `Business Case for Accessibility and Inclusion.md` | POURS, ESG, 7S, business case, and maturity model |
+| Corporate analysis, strategy reporting and portfolio options | [Corporate Analysis and Reporting Models for Accessibility and Inclusion](Knowledge%20Base%20Documents/Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md) | Choose the model for the decision; protect essential access action from discretionary investment scoring. |
 | Inclusive design strategy | `Design_Strategy.md` | Inclusive Design Thinking and Design Management |
 | Project planning and delivery | `Inclusive_Design_Management.md` | Task-specific product guidance |
 | Cognitive accessibility | `Cognitive Design Principles.md` | Mobile or Multimodal UX guidance |

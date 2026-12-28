@@ -86,6 +86,8 @@ The UK ICO's [special category data explanation](https://ico.org.uk/for-organisa
 
 ## 8. Use evidence for decisions, not composite compliance scores
 
+The [corporate analysis and reporting models](Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md) provide examples of evidence-qualified measures, decision records and strategic reporting; the data safeguards in this guide apply to all five models.
+
 Separate measures of activity, capability, delivered outcomes, technical conformance, economic estimates and public commitments. For example, training counts and resolved tickets may demonstrate activity; task observations and research help establish what changed for people. A maturity profile does not establish accessible experience and vice versa. Retain the evidence behind each claim, unresolved issues and actual owner.
 
 A proposed reporting record for an outcome should state the exact scope and period, measure, results, uncertainty/missing people, qualitative and technical evidence, comparisons, current interpretation, proposed action, decision owner and review trigger. Report both progress and remaining barriers. If using IDSO, preserve its existing outcome IDs and owner-defined findings; if using EAA practitioner guidance, preserve separately the chosen outcome finding and requirement conclusion. Do not convert a composite score to a legal conformance percentage. Corporate reporting models and formal statements require separate analysis; use this guide for evidence quality, not a new corporate reporting schema.
