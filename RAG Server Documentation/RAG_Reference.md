@@ -1,7 +1,7 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: b1ab024e50f09be9066f2794ff31ee4832d58bf4
+Source revision: 31cdf24ae3f0ef28c24c9e5821a7b085982d5618
 
 Review-only selected passages; neither source text nor examples grant permission or prove policy approval. Read the original guidance and qualifications. Do not ingest this reference and its sources as independent evidence.
 
@@ -396,11 +396,11 @@ Do not invent evidence, organisational commitments, participation, financial ret
 
 ## Source S006 — Knowledge Base Documents/Cognitive Design Principles.md
 
-Git blob: 25ff25cf4bcaf62986606cc29dc55d6cb7d1963f
+Git blob: a14745e33a693f4cf8754b59ba33d6aeb91db13c
 
 # Cognitive Design Principles
 
-Cognitive design as a practice came out of studies in user interaction with consumer products in the 1970s, and by the 80s their use was commonplace in the product design industry. Parts of these principles have transferred into the digital space as “Usability Heuristics” but they have an issue. They are like all the other principal frameworks; they are relevant but only from a rather neurotypical perspective. Why? Because they predate the recent upsurge in interest and appreciation of neurodiversity within user groups.
+Cognitive design as a practice came out of studies in user interaction with consumer products in the 1970s, and by the 80s their use was commonplace in the product design industry. Parts of these principles have transferred into the digital space as “Usability Heuristics” but they have an issue. They are like all the other principal frameworks; they may not sufficiently account for the diversity of cognitive needs and contexts. Why? Because they predate the recent upsurge in interest and appreciation of neurodiversity within user groups.
 
 ## Standard Elements
 
@@ -408,7 +408,7 @@ Many user errors are actually caused by design inconsistencies in how things 
 
 Users should not have to re-learn the interactions of common tasks locally when they have already learned them universally.
 
-All functional designs should have audio and visual consistency from both interactive and informational perspectives.
+Maintain consistency of interaction and meaning across relevant sensory routes, without requiring every person to use both audio and visual output.
 
 ## Affordances and Signifiers
 
@@ -426,7 +426,7 @@ There should always be a strong relationship between the perception of the need
 
 There is such a thing as too much information and this can either be an issue of volume, or information provided in too complex a fashion. In general, visual and UX design best practice strives to simplify both presentation and interactions.
 
-Clutter divides attention and increases cognitive load reducing user response time and accuracy.
+Clutter can divide attention and increase cognitive effort, affecting task performance. Evaluate in context; removing useful structure, labels or choice can also increase effort.
 
 ## Clear Communication
 
@@ -462,7 +462,7 @@ Patterns enable people to learn, relate and engage as their comprehension is bu
 
 ## Recognition Rather than Recall
 
-Most users can build up a mental map and understanding of a system to enable them to use it ever more efficiently however some users neither have the short or long-term memory to be able to support this. Make objects, actions, and options obvious and persistent so the user is not dependant on having to remember information from. Help and instruction should be easily identifiable, contextual and easily retrievable, Offer contextual help when useful, without diagnosing the person, making assumptions about their needs or advancing without their control.
+Most users can build up a mental map and understanding of a system to enable them to use it ever more efficiently however people vary in memory, attention and recall, including across contexts and interruptions. Make objects, actions, and options obvious and persistent so the user is not dependent on having to remember information unnecessarily. Help and instruction should be easily identifiable, contextual and easily retrievable, Offer contextual help when useful, without diagnosing the person, making assumptions about their needs or advancing without their control.
 
 ## Variable Stimuli and the Pop-Out Effect
 
@@ -486,16 +486,12 @@ Notifications shouldn’t compete with each other for attention but instead sh
 
 Products should always be designed in a way that enables users to choose how they control the interface and what mode they wish to consume content.
 
-From a control perspective, this covers all standard modes of user input: pointing device, keyboard, touch screen, and voice command.
-
-As well as all modes of output: Static Text, Video, Audio, Timed Text or Braille.
-
-All text must be able to be heard; all dialogue should be able to be read and complex interactions such as games should be able to be re-configured.
+From a control perspective, support relevant input approaches such as pointing, keyboard, touch, switch or voice control, with equivalent ways to complete tasks. From an output perspective, make meaningful information available through appropriate alternative sensory routes, including accessible text, audio, captions or Braille via compatible technology. Do not require every platform to implement the same modes or force people to consume all channels simultaneously. Preserve meaningful choice and configurability in complex interactions such as games. Use the [multimodal design guide](Multimodal_Digital_Product_and_Service_Design_Guidance.md) for pathway design and evaluation.
 
 
 ## Source S007 — Knowledge Base Documents/Culture Eats Compliance for Breakfast.md
 
-Git blob: 7e58fb5fe7733ded077f34f80a0ebda89d6a0cb5
+Git blob: 69ef2202789053aa641a388c05439be85ce346b2
 
 ---
 title: "Culture eats compliance for breakfast"
@@ -634,13 +630,13 @@ Use the [Double FW Terminology and Principles framework](https://github.com/Doub
 - [Champions Resource Map](https://github.com/Double-FW/Accessibility-Champions/blob/main/Champions_Resource_Map.md): choosing resources for a barrier and an accountable owner.
 - [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability): ethical data, research and participation.
 - [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles): shared terminology and principles, including their review status.
-- [Business Case for Accessibility, Inclusive Design and Inclusive Brand Values](Business%20Case%20for%20Accessibility,%20Inclusive%20Design%20and%20Inclusive%20Brand%20Values.md): wider organisational opportunities.
-- [Executive Commitments on Disability Inclusion](Executive%20Commitments%20on%20Disability%20Inclusion.md): developing credible commitments.
+- [Business Case for Accessibility and Inclusion](Business%20Case%20for%20Accessibility%20and%20Inclusion.md): wider organisational opportunities.
+- [Executive and Organisational Commitments toolkit](https://github.com/Double-FW/Executive-and-Organisational-Commitments): developing credible commitments.
 
 
 ## Source S008 — Knowledge Base Documents/Design_Strategy.md
 
-Git blob: b128556d4214cf76a0eb3c67e8fe88a354e3d93a
+Git blob: 35fa19672b8507c3d14cc2a8523e3bd9b6850b69
 
 # Inclusive Design Strategy – Organisational, Brand, and Experience Framework  
 ---
@@ -662,7 +658,7 @@ A practical methodology involves embedding inclusion into:
 - Review processes that evaluate exclusion risk  
 - Training programmes that build shared capability  
 
-When inclusion is systemic, it scales naturally across teams and projects.
+Systemic inclusion can support repeatable practice across teams and projects; evaluate whether it is actually delivered.
 
 ---
 
@@ -692,7 +688,7 @@ Explain how success should be measured.
 
 ### Explanation  
 
-Success in inclusive design must be measured through user outcomes rather than internal compliance metrics. This requires a shift from process validation to impact evaluation.
+Success in inclusive design must be evaluated through user outcomes as well as evidence of applicable requirements and effective delivery controls. Process validation and impact evaluation answer different questions; neither substitutes for the other. See the [assurance guide](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) and [measurement guide](Disability%20Data%20Measurement%20and%20Evidence.md).
 
 Key quantitative metrics include:
 - Reduction in user errors during task completion  
@@ -788,7 +784,7 @@ Explain how to position inclusion to executives.
 
 ### Explanation  
 
-Inclusion should be framed as a strategic investment rather than a cost. It improves product quality, reduces rework, increases engagement, and strengthens brand credibility.
+Inclusion should be framed as a responsibility and a strategic investment, not just a cost. It can improve product quality, reduce rework, increase engagement and strengthen brand credibility. These benefits are opportunities to investigate, not guarantees or conditions for providing access. See the [Business Case](Business%20Case%20for%20Accessibility%20and%20Inclusion.md).
 
 Effective communication to leadership should emphasise:
 - Efficiency gains through reduced remediation  
@@ -840,7 +836,7 @@ Describe how emotional accessibility affects trust.
 
 ### Explanation  
 
-Emotional accessibility ensures that users feel welcomed, respected, and confident when interacting with a brand. Confusing language, inconsistent tone, and overwhelming design can erode trust.
+Emotional accessibility seeks to give people a comparable opportunity to feel welcomed, respected and confident when interacting with a brand. No design guarantees a specific emotional response; explore actual experiences with people. Confusing language, inconsistent tone, and overwhelming design can erode trust.
 
 Techniques include:
 - Simplified communication  
@@ -1407,7 +1403,7 @@ Route legal conclusions, sensitive data use, public claims, policy adoption, exc
 
 ## Source S010 — Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md
 
-Git blob: 78cddcf10e6f862ad56ffe635a18a30e6a175634
+Git blob: 1e0405369e4d6abda5dc96d3bc9f2492faadbecd
 
 # Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)
 
@@ -1444,7 +1440,7 @@ Double FW adds an outcome lens alongside WCAG's four principles:
 
 Dissatisfaction can reveal barriers and may affect participation, trust or retention. People may also continue using a service because they have no practical alternative. Investigate rather than assume their response. Compliance alone does not establish a satisfactory experience.
 
-Accessibility maturity requires all five.
+Consider all five lenses when assessing experience. The additional outcome lens is called Satisfactory in the owning draft; Satisfaction is the name used here for the broader outcome perspective, not a fifth WCAG principle or a maturity criterion. Use [Principles](Principles.md) for the relationship between the lenses.
 
 ---
 
@@ -1652,7 +1648,7 @@ Accessibility should be:
 
 # Practical Testing Maturity Model
 
-Accessibility capability evolves:
+The following historical four-level testing profile is an illustrative discussion aid for the evolution of testing practice, not an organisational maturity scale. Levels are not assessment results, certification or a crosswalk to the [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model). For actual assessment planning, use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md), which defines complementary layers and evidence requirements; even an early-stage team needs appropriate manual, assistive technology and outcome evaluation.
 
 | Level | Focus |
 |-------|-------|
@@ -1661,7 +1657,7 @@ Accessibility capability evolves:
 | Intermediate | WCAG audit + assistive technology testing |
 | Expert | Integrated user testing and regression control |
 
-Testing must include:
+Choose tests based on applicable requirements, intended outcomes and the relevant technology, interaction methods and circumstances. For example, evaluate:
 
 - Screen reader testing
 - Magnification testing
@@ -1678,13 +1674,13 @@ Accessibility is not a checklist.
 It is:
 
 - A design philosophy
-- A legal requirement (EAA and related frameworks)
+- A legal requirement where applicable duties have been established
 - A quality benchmark
-- A commercial advantage
-- A staff retention issue
-- A trust driver
+- A potential commercial advantage
+- A contributor to staff experience and retention
+- A potential trust driver
 
-Inclusive design improves environments for everyone.
+Inclusive design aims to improve environments across a range of needs. Establish actual outcomes and business benefits through evidence; access and applicable duties do not depend on proving a commercial benefit.
 
 ---
 
@@ -1704,7 +1700,7 @@ Inclusive design improves environments for everyone.
 
 ## Evidence
 
-- Can we demonstrate functional equivalence for all EAA user groups?
+- Can we evidence comparable outcomes across relevant functional performance areas and contexts, and identify coverage gaps?
 - Do we collect satisfaction data?
 - Do we benchmark performance?
 
@@ -1724,7 +1720,7 @@ Accessibility excellence is achieved when:
 - Interfaces are Operable
 - Content is Understandable
 - Code is Robust
-- Staff are Happy that the systems do not impede their work.
+- People can achieve what matters to them, with comparable opportunity, appropriate choice and effort, dignity and quality (Satisfaction).
 
 Apply these lenses together as part of good design and continuing assurance. No single assessment establishes every person's experience or removes applicable obligations.
 
@@ -1742,7 +1738,7 @@ Apply these lenses together as part of good design and continuing assurance. No 
 
 ## Source S011 — Knowledge Base Documents/Inclusive_Design_Management.md
 
-Git blob: 0bf88ae7387fc4fa7aa7163cf369ad9486d8bbbc
+Git blob: 7ae8099155f7f0fe3b47db48ab043c30301f7b7c
 
 ## Embedding Inclusion into Design Management
 
@@ -1775,7 +1771,7 @@ Brand values related to inclusion must be converted into concrete, actionable re
 To operationalise inclusion:
 - Define clear expectations for how users should perceive, understand, and interact with outputs  
 - Incorporate inclusive design questions directly into briefs and acceptance criteria  
-- Establish measurable success criteria that reflect user outcomes rather than internal compliance  
+- Establish measurable success criteria that reflect user outcomes alongside applicable requirements and delivery evidence
 - Ensure all stakeholders understand how inclusion contributes to quality and effectiveness  
 
 By framing inclusion as a requirement tied to user experience, teams become accountable for delivering outcomes that are both accessible and meaningful.
@@ -1829,7 +1825,7 @@ Describe how design reviews should support inclusive outcomes.
 Design reviews must expand beyond aesthetics and delivery speed to include evaluation of accessibility and inclusion. This requires establishing clear review criteria that reflect user experience outcomes.
 
 Inclusive reviews should assess:
-- Whether the content is understandable without additional effort  
+- Whether the content is understandable with appropriate effort and chosen support
 - Whether interaction patterns are intuitive and predictable  
 - Whether the design supports user confidence and reduces anxiety  
 
@@ -1934,12 +1930,12 @@ Describe how a Design Project Manager should evaluate success.
 
 ### Explanation  
 
-Success must be measured in terms of user experience rather than solely by deadlines or outputs. Inclusive success is indicated by whether users can engage without confusion, stress, or additional support.
+Success must be measured in terms of user experience rather than solely by deadlines or outputs. Inclusive success is indicated by whether people have a comparable opportunity to engage with appropriate effort, choice and dignity, including support they choose. Support use is not itself failure; assess avoidable dependence or inability to obtain support.
 
 Evaluation methods include:
 - Observing task completion and error rates  
 - Gathering qualitative feedback on user confidence and satisfaction  
-- Identifying reductions in support requests  
+- Investigating changes in support requests alongside successful access to support, outcome evidence and unresolved barriers
 
 These measures reflect both quality and effectiveness.
 
@@ -1991,7 +1987,7 @@ Non-negotiable elements are those that prevent exclusion, confusion, or harm. Th
 To identify them:
 - Assess which features are critical for understanding and interaction  
 - Evaluate the consequences of removal  
-- Prioritise elements that support the widest range of users  
+- Prioritise according to the consequences of exclusion, applicable duties, commitments and affected tasks, not audience size alone
 
 Identify the access and dignity outcomes that must be preserved for the affected people and tasks. Do not treat a vague minimum as permission to leave a barrier unresolved or to waive an applicable duty.
 
@@ -2100,7 +2096,7 @@ Inclusive design management ensures that accessibility is not dependent on indiv
 
 ## Source S012 — Knowledge Base Documents/Inclusive_Design_Thinking.md
 
-Git blob: f40aa6a9823fab7dee01a2a1965c8e78906210bd
+Git blob: 370777c44fafe586f4a0442df9ef2990ddfc3a20
 
 # Inclusive Design Thinking – Roles, Methods, and Applied Frameworks   
 
@@ -2171,7 +2167,7 @@ Explain the emotional dimension of accessibility and inclusion in content.
 
 ### Explanation  
 
-Accessibility is not solely about usability or compliance; it is fundamentally emotional. Inclusive content reduces anxiety, cognitive load, and feelings of exclusion, while increasing confidence, trust, and a sense of belonging.
+Accessibility includes technical, functional and emotional experience; none substitutes for another. Inclusive content can reduce unnecessary cognitive effort and uncertainty and support confidence, trust and belonging. Evaluate actual experiences instead of assuming how people feel.
 
 To design for emotional accessibility, practitioners should:
 - Use clear and respectful language that avoids ambiguity or unnecessary complexity  
@@ -2302,14 +2298,14 @@ Explain how inclusive design creates market and efficiency opportunities.
 
 ### Explanation  
 
-Inclusive design improves operational efficiency by reducing rework, lowering support demand, and minimising fragmentation across channels. It also expands market reach by including disabled users, older audiences, and people in situational constraints.
+Inclusive design can improve operational efficiency by reducing avoidable rework and fragmentation across channels, and may reduce unnecessary support demand. It can also extend participation across existing or new audiences. Measure outcomes before attributing commercial or operational benefits; reduced support contacts do not demonstrate inclusion when people cannot reach support.
 
-Organisations benefit through:
+Potential benefits to investigate include:
 - Higher engagement and conversion rates  
 - Stronger customer loyalty  
 - Enhanced brand reputation  
 
-Accessibility is therefore both a commercial and operational advantage.
+Accessibility can offer commercial and operational advantages, but duties and equitable access do not depend on demonstrating those advantages. See the [Business Case](Business%20Case%20for%20Accessibility%20and%20Inclusion.md).
 
 ---
 
@@ -2345,7 +2341,7 @@ Techniques include:
 - Reducing unnecessary complexity  
 - Designing with empathy for diverse experiences  
 
-When users feel genuinely considered, they respond with trust, loyalty, and advocacy.
+Feeling genuinely considered may support trust, loyalty and advocacy; investigate this through appropriate research rather than assuming the response.
 
 ---
 
@@ -2363,7 +2359,7 @@ Approaches include:
 - Standardising practices across teams  
 - Continuously evaluating outcomes  
 
-This reduces long-term costs and ensures resilience.
+This may reduce avoidable long-term costs and support resilience; review actual effectiveness.
 
 ---
 
@@ -2392,14 +2388,14 @@ Explain the importance of defining “everyone.”
 
 ### Explanation  
 
-Defining “everyone” ensures that design decisions account for all potential users, including those who interact through non-visual means such as screen readers or braille displays.
+Defining “everyone” helps teams identify their intended audience, including people who interact through non-visual means such as screen readers or Braille displays. Identify missing perspectives and unintended exclusion rather than assuming that defining an audience establishes coverage or permits excluding people.
 
 Practitioners must:
 - Identify the full range of users they aim to serve  
 - Consider different modes of interaction  
 - Apply design intent to all experiences, not just visual ones  
 
-This prevents exclusion from being designed into the product.
+This helps identify and prevent exclusion from being designed into the product; evaluate what actually happens.
 
 ---
 
@@ -2442,7 +2438,7 @@ Compare visual-only design with inclusive design.
 
 ### Explanation  
 
-Designing only for visual experience leaves other interaction modes unsupported, resulting in exclusion. Inclusive design ensures that all users, including those using assistive technologies, receive a complete and intentional experience.
+Designing only for visual experience leaves other interaction modes unsupported, resulting in exclusion. Inclusive design aims to provide a complete and intentional experience across relevant modes, including assistive technologies. Confirm the experience through evaluation.
 
 This involves:
 - Designing for auditory and tactile interactions  
@@ -2458,7 +2454,7 @@ Summarise the key principle for inclusive design.
 
 ### Explanation  
 
-The core principle is to provide a designed experience for everyone. This means applying intentional design thinking to both visual and non-visual aspects of a product, ensuring that all users can access and engage with the experience.
+The core principle is to provide a designed experience for everyone. This means applying intentional design thinking to both visual and non-visual aspects of a product, seeking comparable opportunities to access and engage with the experience. The principle is an ambition, not proof that everyone can already participate.
 
 By defining what constitutes a designed experience and identifying who is included in “everyone,” organisations establish a strong foundation for inclusive, high-quality design.
 
@@ -2728,11 +2724,13 @@ The repository maintainer or an assigned knowledge owner should review the affec
 
 ## Source S014 — Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md
 
-Git blob: a4a748d50622764d5f3708916e41ff33eb6c8f89
+Git blob: 9a582163214fc156bf8edf6815c2016bf9488cf3
 
 # Mobile First UX Design Requirements and Testing Approaches
 
 ---
+
+This is draft mobile UX and test-planning guidance, not an independent conformance standard. The must/should labels express proposed design expectations in this guide; verify applicable requirements, platform behaviour, test conditions and exceptions separately. A checked item is scoped evidence, not confirmation of accessibility across all users or contexts. Use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) for the distinction between test evidence, experience and formal conclusions. The detailed standards and platform comparison is deferred to the dedicated mobile review.
 
 ## Foundational Principles
 
@@ -2775,7 +2773,7 @@ Provide equivalent information across multiple modalities. Ensure synchronisatio
 Audio must not play automatically unless users are clearly informed and provided with immediate controls to stop, pause, or mute playback.
 
 **Approach**  
-Ensure users initiate audio playback or are given explicit control and warning.
+Prefer user-initiated playback, consistent with [controllable media guidance](Multimodal_Digital_Product_and_Service_Design_Guidance.md#13-provide-controllable-and-equivalent-media). If automatic playback is proposed, verify the applicable restrictions and ensure the user can control it immediately without needing to perceive the sound.
 
 **Testing Procedure**  
 - Identify screens where media loads  
@@ -3010,7 +3008,7 @@ Avoid visual patterns that may trigger adverse reactions.
 - Measure frequency  
 
 **Outcome**  
-- Content is safe or includes warnings and controls  
+- Assess against the applicable flashing requirements using an appropriate method; a warning or playback control is not evidence that flashing content satisfies those requirements. Do not claim safety from a frequency check alone.
 
 ---
 
@@ -3204,7 +3202,7 @@ Ensure all elements communicate purpose and state.
 
 ## Outcome-Based Validation
 
-Accessibility is confirmed when:
+Outcome evaluation should investigate whether:
 
 - Users can complete tasks successfully  
 - Content is understandable and usable  
@@ -3212,12 +3210,12 @@ Accessibility is confirmed when:
 - Assistive technologies function correctly  
 - Users can adapt the experience to their needs  
 
-These outcomes must be consistently achievable across different user capabilities and contexts.
+Evaluate these outcomes across relevant user capabilities, contexts and complete tasks, and record the observed scope, remaining barriers and untested conditions. These results complement technical, manual and assistive technology evidence; they do not independently establish universal accessibility or formal conformance.
 
 
 ## Source S015 — Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
 
-Git blob: a25ea78165a3e66ef3a5fa601059ef39aa9bc1bf
+Git blob: 0576741091d17987cecddd957c016dea64240a39
 
 Designing digital products and services for multiple modalities
 
@@ -3774,7 +3772,7 @@ When the request completes, state what completed and what follows. Provide coher
 
 # 20 Develop organisational capability
 
-The knowledge base describes five levels of multimodal design maturity. Use these as a discussion framework for improving practice, supported by examples from actual journeys and systems.
+The following five descriptions of multimodal design practice are an illustrative improvement framework, supported by examples from actual journeys and systems. They are not the specialist organisational maturity model, a validated scoring scale or evidence of conformance. For organisational AI-readiness capability, use the current [specialist maturity model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) within its scope; do not translate these descriptions into its scores.
 
 | **Level**                                 | **Character of practice**                                                 | **Improvement focus**                                    |
 | ----------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------- |
@@ -3819,7 +3817,7 @@ Source document: Multimodal_UX_Design(2).md, titled "Multimodal UX Design — GP
 
 ## Source S016 — Knowledge Base Documents/Principles.md
 
-Git blob: b7ba1cdc1a51f1378e8467080d192c647c6822db
+Git blob: 28ace08ba2d51275957acb33b646f6be2cb97bf9
 
 ---
 title: "Principles: four lenses for accessible and inclusive experiences"
@@ -3885,7 +3883,7 @@ Digital experiences have continued to evolve and mature. Shopping, socialising, 
 
 For a shopping journey, ask whether someone can compare choices, understand the total cost, place and verify an order and resolve a problem. For a game, also ask whether the person can experience relevant challenge, discovery and enjoyment. For an intranet, ask whether an employee can complete their work and understand the result without disproportionate effort.
 
-**Status:** Satisfaction is an additional Double FW experience principle. It is **not a fifth WCAG principle**, a WCAG success criterion or a replacement for conformance assessment. A satisfactory rating does not erase a barrier, and a technical pass does not prove satisfaction. Involve disabled people, compare experiences in context and record evidence, differences and uncertainty.
+**Status:** Satisfaction is an additional Double FW experience principle. The owning draft uses the principle name **Satisfactory** (POUR+S); this book also uses **Satisfaction** for the outcome lens. A reported satisfaction measure is only one form of outcome evidence. It is **not a fifth WCAG principle**, a WCAG success criterion or a replacement for conformance assessment. A satisfactory rating does not erase a barrier, and a technical pass does not prove satisfaction. Involve disabled people, compare experiences in context and record evidence, differences and uncertainty.
 
 Further guidance: [POUR for Branding Systems and Customer Experience](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX).
 
@@ -3991,7 +3989,7 @@ For applied guidance, see [Accessible and Inclusive Brand Experiences](Accessibl
 
 ## Source S017 — Knowledge Base Documents/Who gets to decide what accessibility is for?
 
-Git blob: 3f8f750f35664e36d119e63c82610157aa445d51
+Git blob: 22168f8931c196b0aaa69e9181ec8341ea647718
 
 # Who gets to decide what accessibility is for?
 
@@ -4029,7 +4027,7 @@ This is where [LGIR+S](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Pr
 
 A Satisfaction score could tell us something a defect count can’t. It depends on what we ask and who gets to answer. If we only survey people who got to the end of the meeting, booked the visit or finished using the assistant, we may have missed the people the service excluded. And someone can be satisfied with a shorter queue while still having to disclose more, do extra preparation or accept a second-rate choice.
 
-I’d want to know whether someone could contribute at the point they wanted to, how much work it took and whether they felt able to disagree. I’d ask whether they could now do something they used to put off or avoid. For a venue, that might mean deciding to go out without having to spend the afternoon ringing ahead. For a colleague, it might mean volunteering to run the next workshop. Those are possibilities to investigate with people over time. A few points on a survey can record a change in reported satisfaction. Quality of life takes more evidence than a score after one session. [The Little Book’s POUR + Satisfaction approach](Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md).
+I’d want to know whether someone could contribute at the point they wanted to, how much work it took and whether they felt able to disagree. I’d ask whether they could now do something they used to put off or avoid. For a venue, that might mean deciding to go out without having to spend the afternoon ringing ahead. For a colleague, it might mean volunteering to run the next workshop. Those are possibilities to investigate with people over time. A few points on a survey can record a change in reported satisfaction. Quality of life takes more evidence than a score after one session. [The Little Book’s POUR + Satisfaction approach](Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md).
 
 ## Has the audit become a historical footnote?
 
@@ -4046,7 +4044,7 @@ There’s a window now, while teams are deciding what agents can see, who gets t
 
 ## Source S018 — Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
 
-Git blob: 0218177ff99c6bbbb78c0d564fa3d7335fa5d5e6
+Git blob: adf6f007c9f42a9bd08812a7f5717641ddecf7ae
 
 ---
 title: "The Little Book of Accessibility: organisational agent and workflow alignment"
@@ -4116,6 +4114,8 @@ Local source links below are relative to this public repository. Labelled specia
 | [Multimodal Digital Product and Service Design Guidance](Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md) | Service, interaction and engineering | Map meaning, sensory and input pathways, changes of modality and complete-journey evidence. |
 | [Principles](Knowledge%20Base%20Documents/Principles.md) | Cross-functional reasoning | Select the functional, emotional, agentic and cognitive lenses and retain their differing status and purpose. |
 | [Who gets to decide what accessibility is for?](Knowledge%20Base%20Documents/Who%20gets%20to%20decide%20what%20accessibility%20is%20for%3F) | AI experience and research discussion | Explore agency, meaningful contribution, accessible environments and assessment questions. This essay has no `.md` extension and is not included in the current Hugging Face allowlist; do not assume it is in the dataset. |
+
+When topics recur, distinguish the decision: the Business Case addresses strategic rationale; Corporate Analysis and Reporting owns detailed application of the five management models; Policy owns policy drafting; Programme Management coordinates delivery; Testing, Evaluation and Assurance addresses methods and findings; Regulation Compliance and Evidence addresses applicability and formal conclusions; Inclusive Research addresses participation and personas; Disability Data Measurement and Evidence addresses measurement and data boundaries. Use Principles and owning frameworks for definitions, with brand, customer, employment, cultural, communications and agentic guides for their respective applications. No one guide substitutes for another's evidence or actual decision authority.
 
 The former consultant profile and earlier business case, 7S, ESG and executive-commitment filenames are not current source documents in this folder. The consolidated business case owns the relevant strategy and analytics guidance. Do not continue routing to removed files or silently treat old reference IDs as current source identities.
 

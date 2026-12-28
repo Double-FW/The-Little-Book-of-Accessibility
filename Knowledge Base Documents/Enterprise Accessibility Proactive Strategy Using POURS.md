@@ -33,7 +33,7 @@ Double FW adds an outcome lens alongside WCAG's four principles:
 
 Dissatisfaction can reveal barriers and may affect participation, trust or retention. People may also continue using a service because they have no practical alternative. Investigate rather than assume their response. Compliance alone does not establish a satisfactory experience.
 
-Accessibility maturity requires all five.
+Consider all five lenses when assessing experience. The additional outcome lens is called Satisfactory in the owning draft; Satisfaction is the name used here for the broader outcome perspective, not a fifth WCAG principle or a maturity criterion. Use [Principles](Principles.md) for the relationship between the lenses.
 
 ---
 
@@ -241,7 +241,7 @@ Accessibility should be:
 
 # Practical Testing Maturity Model
 
-Accessibility capability evolves:
+The following historical four-level testing profile is an illustrative discussion aid for the evolution of testing practice, not an organisational maturity scale. Levels are not assessment results, certification or a crosswalk to the [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model). For actual assessment planning, use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md), which defines complementary layers and evidence requirements; even an early-stage team needs appropriate manual, assistive technology and outcome evaluation.
 
 | Level | Focus |
 |-------|-------|
@@ -250,7 +250,7 @@ Accessibility capability evolves:
 | Intermediate | WCAG audit + assistive technology testing |
 | Expert | Integrated user testing and regression control |
 
-Testing must include:
+Choose tests based on applicable requirements, intended outcomes and the relevant technology, interaction methods and circumstances. For example, evaluate:
 
 - Screen reader testing
 - Magnification testing
@@ -267,13 +267,13 @@ Accessibility is not a checklist.
 It is:
 
 - A design philosophy
-- A legal requirement (EAA and related frameworks)
+- A legal requirement where applicable duties have been established
 - A quality benchmark
-- A commercial advantage
-- A staff retention issue
-- A trust driver
+- A potential commercial advantage
+- A contributor to staff experience and retention
+- A potential trust driver
 
-Inclusive design improves environments for everyone.
+Inclusive design aims to improve environments across a range of needs. Establish actual outcomes and business benefits through evidence; access and applicable duties do not depend on proving a commercial benefit.
 
 ---
 
@@ -293,7 +293,7 @@ Inclusive design improves environments for everyone.
 
 ## Evidence
 
-- Can we demonstrate functional equivalence for all EAA user groups?
+- Can we evidence comparable outcomes across relevant functional performance areas and contexts, and identify coverage gaps?
 - Do we collect satisfaction data?
 - Do we benchmark performance?
 
@@ -313,7 +313,7 @@ Accessibility excellence is achieved when:
 - Interfaces are Operable
 - Content is Understandable
 - Code is Robust
-- Staff are Happy that the systems do not impede their work.
+- People can achieve what matters to them, with comparable opportunity, appropriate choice and effort, dignity and quality (Satisfaction).
 
 Apply these lenses together as part of good design and continuing assurance. No single assessment establishes every person's experience or removes applicable obligations.
 

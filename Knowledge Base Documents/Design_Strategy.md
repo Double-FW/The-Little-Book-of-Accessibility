@@ -18,7 +18,7 @@ A practical methodology involves embedding inclusion into:
 - Review processes that evaluate exclusion risk  
 - Training programmes that build shared capability  
 
-When inclusion is systemic, it scales naturally across teams and projects.
+Systemic inclusion can support repeatable practice across teams and projects; evaluate whether it is actually delivered.
 
 ---
 
@@ -48,7 +48,7 @@ Explain how success should be measured.
 
 ### Explanation  
 
-Success in inclusive design must be measured through user outcomes rather than internal compliance metrics. This requires a shift from process validation to impact evaluation.
+Success in inclusive design must be evaluated through user outcomes as well as evidence of applicable requirements and effective delivery controls. Process validation and impact evaluation answer different questions; neither substitutes for the other. See the [assurance guide](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md) and [measurement guide](Disability%20Data%20Measurement%20and%20Evidence.md).
 
 Key quantitative metrics include:
 - Reduction in user errors during task completion  
@@ -144,7 +144,7 @@ Explain how to position inclusion to executives.
 
 ### Explanation  
 
-Inclusion should be framed as a strategic investment rather than a cost. It improves product quality, reduces rework, increases engagement, and strengthens brand credibility.
+Inclusion should be framed as a responsibility and a strategic investment, not just a cost. It can improve product quality, reduce rework, increase engagement and strengthen brand credibility. These benefits are opportunities to investigate, not guarantees or conditions for providing access. See the [Business Case](Business%20Case%20for%20Accessibility%20and%20Inclusion.md).
 
 Effective communication to leadership should emphasise:
 - Efficiency gains through reduced remediation  
@@ -196,7 +196,7 @@ Describe how emotional accessibility affects trust.
 
 ### Explanation  
 
-Emotional accessibility ensures that users feel welcomed, respected, and confident when interacting with a brand. Confusing language, inconsistent tone, and overwhelming design can erode trust.
+Emotional accessibility seeks to give people a comparable opportunity to feel welcomed, respected and confident when interacting with a brand. No design guarantees a specific emotional response; explore actual experiences with people. Confusing language, inconsistent tone, and overwhelming design can erode trust.
 
 Techniques include:
 - Simplified communication  

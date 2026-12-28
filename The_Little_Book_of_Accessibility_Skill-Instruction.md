@@ -86,7 +86,7 @@ The [README](README.md) supplies broader orientation, but inspect the actual tre
 
 - Consider emotional, functional and technical outcomes together without averaging away a serious barrier.
 - Compare meaningful outcomes, choice, privacy, effort, dignity and participation; comparable does not require identical routes or timing.
-- WCAG has four POUR principles. Satisfaction is an additional Double FW experience lens; it is not a fifth WCAG principle. LGIR+S is an editorial draft with a different agentic meaning of Robust.
+- WCAG has four POUR principles. Satisfaction is an additional Double FW experience lens (Satisfactory in the owning draft); it is not a fifth WCAG principle or a satisfaction score alone. LGIR+S is an editorial draft with a different agentic meaning of Robust.
 - Separate technical assessment, task performance, participant accounts, satisfaction, organisational capability and legal conclusions. None alone proves the others.
 - Preserve source statements, observed facts, reports, hypotheses, recommendations and authorised decisions as distinct categories.
 - A single reported or observed barrier can justify action, but it does not establish prevalence. Do not invent research, statistics, causal benefits, automated coverage or observed outcomes.

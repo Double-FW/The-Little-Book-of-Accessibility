@@ -1,6 +1,6 @@
 # Cognitive Design Principles
 
-Cognitive design as a practice came out of studies in user interaction with consumer products in the 1970s, and by the 80s their use was commonplace in the product design industry. Parts of these principles have transferred into the digital space as “Usability Heuristics” but they have an issue. They are like all the other principal frameworks; they are relevant but only from a rather neurotypical perspective. Why? Because they predate the recent upsurge in interest and appreciation of neurodiversity within user groups.
+Cognitive design as a practice came out of studies in user interaction with consumer products in the 1970s, and by the 80s their use was commonplace in the product design industry. Parts of these principles have transferred into the digital space as “Usability Heuristics” but they have an issue. They are like all the other principal frameworks; they may not sufficiently account for the diversity of cognitive needs and contexts. Why? Because they predate the recent upsurge in interest and appreciation of neurodiversity within user groups.
 
 ## Standard Elements
 
@@ -8,7 +8,7 @@ Many user errors are actually caused by design inconsistencies in how things 
 
 Users should not have to re-learn the interactions of common tasks locally when they have already learned them universally.
 
-All functional designs should have audio and visual consistency from both interactive and informational perspectives.
+Maintain consistency of interaction and meaning across relevant sensory routes, without requiring every person to use both audio and visual output.
 
 ## Affordances and Signifiers
 
@@ -26,7 +26,7 @@ There should always be a strong relationship between the perception of the need
 
 There is such a thing as too much information and this can either be an issue of volume, or information provided in too complex a fashion. In general, visual and UX design best practice strives to simplify both presentation and interactions.
 
-Clutter divides attention and increases cognitive load reducing user response time and accuracy.
+Clutter can divide attention and increase cognitive effort, affecting task performance. Evaluate in context; removing useful structure, labels or choice can also increase effort.
 
 ## Clear Communication
 
@@ -62,7 +62,7 @@ Patterns enable people to learn, relate and engage as their comprehension is bu
 
 ## Recognition Rather than Recall
 
-Most users can build up a mental map and understanding of a system to enable them to use it ever more efficiently however some users neither have the short or long-term memory to be able to support this. Make objects, actions, and options obvious and persistent so the user is not dependant on having to remember information from. Help and instruction should be easily identifiable, contextual and easily retrievable, Offer contextual help when useful, without diagnosing the person, making assumptions about their needs or advancing without their control.
+Most users can build up a mental map and understanding of a system to enable them to use it ever more efficiently however people vary in memory, attention and recall, including across contexts and interruptions. Make objects, actions, and options obvious and persistent so the user is not dependent on having to remember information unnecessarily. Help and instruction should be easily identifiable, contextual and easily retrievable, Offer contextual help when useful, without diagnosing the person, making assumptions about their needs or advancing without their control.
 
 ## Variable Stimuli and the Pop-Out Effect
 
@@ -86,8 +86,4 @@ Notifications shouldn’t compete with each other for attention but instead sh
 
 Products should always be designed in a way that enables users to choose how they control the interface and what mode they wish to consume content.
 
-From a control perspective, this covers all standard modes of user input: pointing device, keyboard, touch screen, and voice command.
-
-As well as all modes of output: Static Text, Video, Audio, Timed Text or Braille.
-
-All text must be able to be heard; all dialogue should be able to be read and complex interactions such as games should be able to be re-configured.
+From a control perspective, support relevant input approaches such as pointing, keyboard, touch, switch or voice control, with equivalent ways to complete tasks. From an output perspective, make meaningful information available through appropriate alternative sensory routes, including accessible text, audio, captions or Braille via compatible technology. Do not require every platform to implement the same modes or force people to consume all channels simultaneously. Preserve meaningful choice and configurability in complex interactions such as games. Use the [multimodal design guide](Multimodal_Digital_Product_and_Service_Design_Guidance.md) for pathway design and evaluation.

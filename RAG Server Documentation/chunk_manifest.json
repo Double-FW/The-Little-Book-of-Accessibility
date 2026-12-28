@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "b1ab024e50f09be9066f2794ff31ee4832d58bf4",
+  "source_revision": "31cdf24ae3f0ef28c24c9e5821a7b085982d5618",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -16,10 +16,10 @@
   "source_count": 28,
   "char_count": {
     "min": 18,
-    "median": 531,
+    "median": 565,
     "max": 8658
   },
-  "chunks_below_min": 316,
+  "chunks_below_min": 310,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 9,
   "frontmatter_keys_seen": [
@@ -1078,28 +1078,28 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "ad0014b21675a7efc7bf1eb84215532069a846be60e730e994978004d797a02a",
-      "bytes": 749896,
-      "records": 241
+      "decoded_sha256": "8afaffd70d504d775802485346e7378add1c3a3c53c06740a243eb5f98fe6f99",
+      "bytes": 748817,
+      "records": 238
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "436e35f158373263f14f20bf17024ea0278b719ae7a6e11661fbb3a1e9119eb6",
-      "bytes": 747785,
+      "decoded_sha256": "194f00ff318714d246aab47e639edc4624dd7b21b88293b2e033c6b85a607ae9",
+      "bytes": 742715,
       "records": 250
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "1477842524edad207eb61352c4a4a645236acba4b201fe1ee34dad893995c9cd",
-      "bytes": 745371,
+      "decoded_sha256": "c52fa268a23eecb73bd1310265d3b9c8c3781361eef0066c935fb5650629b0a9",
+      "bytes": 748883,
       "records": 164
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "6904c71721918cd45bb35889e2f78d14791ff5dab338655a522188c17ee77ead",
-      "bytes": 641479,
-      "records": 105
+      "decoded_sha256": "d92fc427f87c0c60f6eb1e844855828042220a4afadf62933b99621806a4585e",
+      "bytes": 656312,
+      "records": 108
     }
   ],
-  "corpus_sha256": "54fd3cbd524069e1b476567676f6dda5ccbcf40ac10f4bcf2d47b93684850f54"
+  "corpus_sha256": "66ae08bfe39e27f1f38f6343ecdddfc7cda6f140fa7a027584366d50ef3c9087"
 }
