@@ -83,3 +83,15 @@ Source revision `b1ab024e50f09be9066f2794ff31ee4832d58bf4`: 28 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.479167 |
 
 All development floors pass with the expanded evidence labels. Scores are not strictly comparable to the previous v2 development checkpoint because of that label change; no general retrieval improvement is established. BM25 challenge top-ten evidence remains 9/10. Fifteen source-discovery queries pass, including three for the new guide. RAG freshness, inventory, chunks and routing checks, 23 RAG unit tests, 16 export/publishing unit tests (with mocked publishing), and relative link/anchor checks on changed source documents passed. No live RAG/MCP, decision-producing adapter or Hugging Face publication was exercised.
+
+## Phase 2 internal consistency checkpoint
+
+Source revision `31cdf24ae3f0ef28c24c9e5821a7b085982d5618`: 28 selected sources and 760 chunks (same source IDs). See the [editorial consistency review](../Editorial_Consistency_Review.md) for the proposed content changes, remaining owner decision and phase gates. The maintenance record is excluded from the retrievable evidence corpus. Development and challenge test cases, evidence labels and existing floors are unchanged from the corporate analysis checkpoint.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 16/28 / 16/28 | 8/10 / 8/10 | 0.422321 |
+| Fielded lexical | 15/28 / 15/28 | 8/10 / 8/10 | 0.436990 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.477679 |
+
+All existing development floors pass, with BM25 development hit@5 down by one and all three development reciprocal ranks slightly lower. The original development benchmark also drops from 17/28 to 16/28. Challenge top-five hits are unchanged; BM25 challenge top-ten hits remain 9/10. No challenge tuning, evidence-label change or threshold reduction. These are limited offline retrieval checks, not proof of answer quality or general retrieval improvement. All 15 source-discovery queries, RAG freshness/inventory/chunk checks, 23 RAG unit tests and 17 root unit tests (16 export/publishing tests with mocked publication plus the new relative-link/anchor regression test) passed. No live deployment or Hugging Face publication.
