@@ -271,6 +271,16 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment."
       }
+    },
+    {
+      "id": "S031",
+      "path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+      "kind": "markdown",
+      "authority": "Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness."
+      }
     }
   ],
   "dependencies": [
@@ -648,6 +658,20 @@
         "scope, actual evidence, owner, source status and limitations"
       ],
       "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Use Preserve structure independently of layout and Structured content and machine interoperability. Machine-readable content is not reuse authority or evidence of actual human access; no deployed API, RAG or MCP service."
+    },
+    {
+      "task": "Corporate analysis and reporting, SWOT, Balanced Scorecard, McKinsey 7S, Ansoff Matrix and GE–McKinsey Nine-Box portfolio governance",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+          "source_id": "S031"
+        }
+      ],
+      "required_context": [
+        "decision scope, obligations and commitments, actual evidence and owner",
+        "model, criteria, intended outcomes, uncertainty, dependencies and authorised decision"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness."
     }
   ]
 }

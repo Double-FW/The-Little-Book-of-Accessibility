@@ -91,6 +91,8 @@ For example, a proposed improvement to recruitment might combine accessible job 
 
 ## Align strategy and analytics with the 7S model
 
+For a detailed manager workflow using 7S alongside SWOT, the Balanced Scorecard, Ansoff and the GE–McKinsey Nine-Box Matrix, see the [corporate analysis and reporting models](Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md). Keep essential access action separate from discretionary investment.
+
 The McKinsey 7S model is a way to examine whether the organisation's values, strategy and operating conditions support one another. The seven elements are a diagnostic lens, not proof of maturity.
 
 | Element | Inclusion and analytics questions | Possible action |

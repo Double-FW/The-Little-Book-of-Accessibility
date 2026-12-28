@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "e744ed67e7980933038b8988244c881799b506c8",
+  "source_revision": "b1ab024e50f09be9066f2794ff31ee4832d58bf4",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,12 +12,12 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 731,
-  "source_count": 27,
+  "chunk_count": 760,
+  "source_count": 28,
   "char_count": {
     "min": 18,
-    "median": 499,
-    "max": 8237
+    "median": 531,
+    "max": 8658
   },
   "chunks_below_min": 316,
   "chunks_above_max": 3,
@@ -66,7 +66,7 @@
     "use_case",
     "version"
   ],
-  "routing_rows": 23,
+  "routing_rows": 24,
   "routing_unresolved": 0,
   "per_source": [
     {
@@ -1027,33 +1027,79 @@
           "review.approval_status": "not yet approved"
         }
       }
+    },
+    {
+      "source_id": "S031",
+      "path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+      "chunks": 29,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Corporate Analysis and Reporting Models for Accessibility and Inclusion",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "strategic management guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Corporate Analysis and Reporting Models for Accessibility and Inclusion",
+          "description": "A practical guide to applying SWOT, the Balanced Scorecard, McKinsey 7S, the Ansoff Matrix and the GE–McKinsey Nine-Box Matrix to accessibility strategy, management reporting and corporate governance.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "strategic management guidance",
+          "author": "Gareth Ford Williams",
+          "organisation": "Double FW Ltd",
+          "license": "MIT",
+          "audience": [
+            "boards and executives",
+            "strategy and portfolio managers",
+            "accessibility and inclusion programme managers",
+            "finance, analytics and governance teams",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "corporate analysis and reporting",
+            "business strategy and business cases",
+            "SWOT",
+            "Balanced Scorecard",
+            "McKinsey 7S",
+            "Ansoff Matrix",
+            "GE–McKinsey Nine-Box Matrix",
+            "evidence and governance"
+          ],
+          "review.approval_status": "not yet approved"
+        }
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "7c0261b81de39b901bc78038ba0c29c8f19136fd351ccabc2360ca52b6d9f10d",
-      "bytes": 748622,
+      "decoded_sha256": "ad0014b21675a7efc7bf1eb84215532069a846be60e730e994978004d797a02a",
+      "bytes": 749896,
       "records": 241
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "fcb9d943516d77c6bf12e284c1ec76e70c88a69fa334fba4660a7bb3ae021263",
+      "decoded_sha256": "436e35f158373263f14f20bf17024ea0278b719ae7a6e11661fbb3a1e9119eb6",
       "bytes": 747785,
       "records": 250
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "b296367ffc7e711ed17bd521ca1162f319d912ae9d4dc18fabf7954c98c54ff3",
-      "bytes": 749445,
-      "records": 165
+      "decoded_sha256": "1477842524edad207eb61352c4a4a645236acba4b201fe1ee34dad893995c9cd",
+      "bytes": 745371,
+      "records": 164
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "ab5ed0c8be04fa71ad1ab545d72112b5f9723ca491d99d49711a6a7c5a467a7a",
-      "bytes": 443211,
-      "records": 75
+      "decoded_sha256": "6904c71721918cd45bb35889e2f78d14791ff5dab338655a522188c17ee77ead",
+      "bytes": 641479,
+      "records": 105
     }
   ],
-  "corpus_sha256": "0382f8f8b406ec2f63e2b4dc2f1c0c03bf62a1c5fa1469361850c6f71c39f51b"
+  "corpus_sha256": "54fd3cbd524069e1b476567676f6dda5ccbcf40ac10f4bcf2d47b93684850f54"
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "e744ed67e7980933038b8988244c881799b506c8",
-  "source_count": 27,
+  "source_revision": "b1ab024e50f09be9066f2794ff31ee4832d58bf4",
+  "source_count": 28,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
     {
@@ -36,7 +36,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "4872bb2ea20af1e13ef32c5516d463f706836d13"
+      "git_blob": "5c3c17789baedc45155557069d1e547b76162197"
     },
     {
       "id": "S006",
@@ -80,7 +80,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "3db31f70fa419ea518fba9532280b03e37a7a10a"
+      "git_blob": "3eb3c82a2690c6734653ce8c7717d8d88eec2618"
     },
     {
       "id": "S010",
@@ -179,7 +179,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "63148afa3ca0f850f629df533b5f47afc0af93fe"
+      "git_blob": "0218177ff99c6bbbb78c0d564fa3d7335fa5d5e6"
     },
     {
       "id": "S019",
@@ -201,7 +201,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
       },
-      "git_blob": "052ab60a0544fbef370776a87e3110fb61f241b4"
+      "git_blob": "8bc071cb4928ed72868b2762744f7fcd5763729d"
     },
     {
       "id": "S022",
@@ -256,7 +256,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
       },
-      "git_blob": "e5ffd7f00a558caab69240048d66c5c97521739e"
+      "git_blob": "ccea54b9fc6e5a3b51dcf21e3e7efc83b2365568"
     },
     {
       "id": "S027",
@@ -300,13 +300,24 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment."
       },
-      "git_blob": "51bef2ce8e7e90d149c88acc3196175df4be0c5f"
+      "git_blob": "63b90c7c3928b95865228fd4a6e7f54aa79ade4d"
+    },
+    {
+      "id": "S031",
+      "path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+      "kind": "markdown",
+      "authority": "Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness."
+      },
+      "git_blob": "07d3baaceac0455eaedad00182d0c181381b7f5b"
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "bcb05228cb97f639faa5dac30ede54eb7f0f334d",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "00db0650f66d46e6261d0c95849a95ffb6e91a0d",
-    "huggingface/export-config.json": "a31a72f53602307e2b83625c0352c3010c573e41"
+    "AGENTS.md": "08c3080ab6e5d2d6e7d543c6e6926f6442856a36",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "eb546ef7aa177efe290529ffffeba35fd96f9aac",
+    "huggingface/export-config.json": "2edf9d2d749764f4337064f5a3170cbb9552d5c5"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }

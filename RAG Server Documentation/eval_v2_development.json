@@ -143,6 +143,10 @@
             {
               "source_id": "S005",
               "phrase": "The seven elements are a diagnostic lens, not proof of maturity."
+            },
+            {
+              "source_id": "S031",
+              "phrase": "The seven elements are a diagnostic lens, not proof of maturity."
             }
           ]
         }
@@ -172,6 +176,10 @@
           "alternatives": [
             {
               "source_id": "S005",
+              "phrase": "The seven elements are a diagnostic lens, not proof of maturity."
+            },
+            {
+              "source_id": "S031",
               "phrase": "The seven elements are a diagnostic lens, not proof of maturity."
             }
           ]

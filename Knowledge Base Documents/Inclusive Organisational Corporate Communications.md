@@ -15,6 +15,8 @@ review:
 
 ## 1. Communication is part of the experience people receive
 
+Use the [corporate analysis and reporting models](Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md) for the evidence and governance of corporate strategy reports; this communications guide addresses their accessible production and delivery.
+
 Organisational communication is not just distribution of information. It is how an organisation expresses its values, explains choices, supports action, informs employees, enables participation, and responds when things change or go wrong. A message may be technically delivered without being accessible, understood, actionable or available in time to influence a decision.
 
 Include Deaf, disabled and neurodivergent people within the intended audience of ordinary internal and external communications. Consider employees, applicants, customers, suppliers, partners, investors, communities and affected non-users as appropriate. Identify relevant access needs, language and contexts without assuming or requiring a diagnosis. A person should be able to obtain the relevant meaning and take part through a suitable route with comparable choice, timing, dignity, privacy and quality. Comparable experience need not mean the same format or interaction.
