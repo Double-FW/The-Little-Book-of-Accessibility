@@ -43,12 +43,26 @@ class Checks(unittest.TestCase):
   with self.assertRaises(ValueError):e.score(qs,self.chunks,self.texts,lambda q,k:['not-a-chunk'],[5])
  def test_instruction_dependency_boundary(self):
   ids={s["id"] for s in self.inv["sources"]}
-  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"})
+  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023"})
   self.assertFalse(any(x["source_id"]=="S004" for x in self.chunks))
   self.assertIn("AGENTS.md",self.inv["dependency_blobs"])
   self.assertIn("The_Little_Book_of_Accessibility_Skill-Instruction.md",self.inv["dependency_blobs"])
   self.assertTrue(any(x["source_id"]=="S017" for x in self.chunks))
   self.assertFalse(any(x["source_id"] in {"S001","S020"} for x in self.chunks))
+ def test_new_guides(self):
+  cases = [
+   ("S021", "programme management prioritise consequence evidence procurement"),
+   ("S022", "inclusive customer experiences lifecycle emotional functional POUR satisfaction"),
+   ("S023", "accessibility regulation compliance evidence legal jurisdiction applicable requirements"),
+  ]
+  retriever=e.BM25(self.chunks)
+  by_id={c["chunk_id"]:c["source_id"] for c in self.chunks}
+  for sid, query in cases:
+   with self.subTest(source=sid):
+    self.assertIn(sid, [by_id[cid] for cid in retriever.retrieve(query, 5)])
+    source=next(x for x in self.inv["sources"] if x["id"]==sid)
+    config=json.loads((P.parent/"huggingface/export-config.json").read_text())
+    self.assertIn(source["path"], config["files"])
  def test_invalid_schema(self):
   bad=copy.deepcopy(self.chunks);bad[0]["source_revision"]="wrong"
   with self.assertRaises(ValueError):c.validate_records(bad,self.inv)
