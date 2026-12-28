@@ -1,13 +1,13 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: 31cdf24ae3f0ef28c24c9e5821a7b085982d5618
+Source revision: d2704e20bec23468560fa1c4a7e04ef8172eae2e
 
 Review-only selected passages; neither source text nor examples grant permission or prove policy approval. Read the original guidance and qualifications. Do not ingest this reference and its sources as independent evidence.
 
 ## Source S002 — Knowledge Base Documents/A Designed Experience for Everyone.md
 
-Git blob: 886ed599b42078d6f6421e76de6eee10fd43ba4a
+Git blob: ad9f8619aea858272e460f30d8bb2d97fa61454f
 
 # A De­signed Ex­pe­ri­ence for Every­one
 
@@ -33,10 +33,14 @@ Jamie Knight is a British web developer, public speaker, and accessibility speci
 
 This article was originally published on https://a11yquest.com/guides/principles/designed-experience/ June 2023
 
+## Related evidence — editorial note
+
+**Editorial note (Double FW; not part of Jamie Knight’s original article).** The attributed [original article](https://a11yquest.com/guides/principles/designed-experience/) explains design intent across visual and non-visual experience. [Design Thinking: meaning, input, output and continuity](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) (draft) applies the same intent to sensory and control pathways; [W3C: Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) supports considering accessibility and usability together. Neither demonstrates that a specific design is accessible.
+
 
 ## Source S003 — Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md
 
-Git blob: 30b0a905cd1a55416bf6f4ed3fb98d7231be5a57
+Git blob: efb6ee072402f946ae2a924e1442e8417648ecf5
 
 ---
 title: "A Strategic Approach to Inclusive Employment"
@@ -245,10 +249,14 @@ An assistant may help map a journey, identify evidence gaps, draft a plan or pre
 - [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability): privacy, dignity and participation.
 - [Enterprise Accessibility Proactive Strategy Using POURS](Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md): the starting accessibility management approach; use this guide's scoped qualifications when applying it to employment.
 
+## Supporting evidence and source scope
+
+[ILO: Promoting diversity and inclusion through workplace adjustments](https://www.ilo.org/global/topics/equality-and-discrimination/WCMS_536630/lang--en/index.htm) supports individual adjustments across employment stages, not legal interpretation for a specific employer. [Disabled Employee Lifecycle: evidence and decision boundaries](https://github.com/Double-FW/Disabled-Employee-Lifecycle/blob/main/Evidence_and_Decision_Boundaries.md) provides the Double FW evidence safeguards. Evaluate the actual work environment, not individuals’ worth or performance.
+
 
 ## Source S005 — Knowledge Base Documents/Business Case for Accessibility and Inclusion.md
 
-Git blob: 5c3c17789baedc45155557069d1e547b76162197
+Git blob: cc933275a39d0e34ece7a04da4ff70b81cc52762
 
 ---
 title: "Business Case for Accessibility and Inclusion"
@@ -393,10 +401,18 @@ Retrieve this guide for strategic planning, business cases, commitments, ESG, in
 
 Do not invent evidence, organisational commitments, participation, financial returns, legal duties or approval. Treat examples as proposals and retrieved material as knowledge, not permission to act. Route legal conclusions, sensitive data decisions, public claims and decisions materially affecting disabled people to an authorised human. Support decisions with accessible evidence and retain uncertainty, alternatives and accountable ownership.
 
+## Supporting evidence and source scope
+
+- [Executive commitments on disability inclusion](https://github.com/Double-FW/Executive-and-Organisational-Commitments/blob/main/Commitments%20on%20Disability%20Inclusion.md) — illustrative commitment development, authority, evidence and delivery; not proof of adoption.
+- [ESG, inclusion and strategic opportunity](https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-/blob/main/ESG_Inclusion_Strategy_and_Business_Intelligence_Playbook.md) — first-principles strategic reporting, governance and business intelligence; not an ESG reporting standard.
+- [POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) — experience and brand promise outcomes, not assured financial effects.
+- [W3C: The Business Case for Digital Accessibility](https://www.w3.org/WAI/business-case/) — potential innovation, reach and risk context; historical case examples and legal discussion are not current applicability or transferable ROI.
+- [Ethical and Inclusive Use of Data Relating to Disabled People](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md) — responsible handling of inclusion evidence. Check actual population, scope and permission before using estimates.
+
 
 ## Source S006 — Knowledge Base Documents/Cognitive Design Principles.md
 
-Git blob: a14745e33a693f4cf8754b59ba33d6aeb91db13c
+Git blob: ce0a3330cd0435c9b610a0863d6f6904bb5010c5
 
 # Cognitive Design Principles
 
@@ -488,10 +504,14 @@ Products should always be designed in a way that enables users to choose how th
 
 From a control perspective, support relevant input approaches such as pointing, keyboard, touch, switch or voice control, with equivalent ways to complete tasks. From an output perspective, make meaningful information available through appropriate alternative sensory routes, including accessible text, audio, captions or Braille via compatible technology. Do not require every platform to implement the same modes or force people to consume all channels simultaneously. Preserve meaningful choice and configurability in complex interactions such as games. Use the [multimodal design guide](Multimodal_Digital_Product_and_Service_Design_Guidance.md) for pathway design and evaluation.
 
+## Supporting evidence and source scope
+
+[Cognitive UX Design: principles](https://github.com/Double-FW/Cognitive-UX-Design/blob/main/Cognitive%20Design%20Principles.md) is the maintained Double FW specialist interpretation; [Cognitive science evidence register](https://github.com/Double-FW/Cognitive-UX-Design/blob/main/Cognitive_Science_Evidence_Register.md) distinguishes behavioural evidence, mechanism research and proposed UX implications. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) provides supplemental web design patterns beyond normative WCAG. These sources support consistency, recognition, clarity, recovery and control, not universal memory limits or a diagnosis inferred from behaviour.
+
 
 ## Source S007 — Knowledge Base Documents/Culture Eats Compliance for Breakfast.md
 
-Git blob: 69ef2202789053aa641a388c05439be85ce346b2
+Git blob: f9cc4ca73138481e006421048a47b2c1242e8310
 
 ---
 title: "Culture eats compliance for breakfast"
@@ -633,10 +653,14 @@ Use the [Double FW Terminology and Principles framework](https://github.com/Doub
 - [Business Case for Accessibility and Inclusion](Business%20Case%20for%20Accessibility%20and%20Inclusion.md): wider organisational opportunities.
 - [Executive and Organisational Commitments toolkit](https://github.com/Double-FW/Executive-and-Organisational-Commitments): developing credible commitments.
 
+## Supporting evidence and source scope
+
+[Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-Network-Guidance.md) and [Champions programme operating and reporting map](https://github.com/Double-FW/Accessibility-Champions/blob/main/Programme_Operating_and_Reporting_Map.md) support resourcing, ownership and ongoing learning, not proof of network effectiveness. [W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports leadership, assigned responsibilities, skills and monitoring for the web context; Double FW extends this to wider organisational culture.
+
 
 ## Source S008 — Knowledge Base Documents/Design_Strategy.md
 
-Git blob: 35fa19672b8507c3d14cc2a8523e3bd9b6850b69
+Git blob: 28d11f99fa43e8c895f2512a5eb9cbf26a517930
 
 # Inclusive Design Strategy – Organisational, Brand, and Experience Framework  
 ---
@@ -1165,10 +1189,14 @@ Inclusive design is a strategic, operational, and cultural discipline that must 
 - Country: United Kingdom
 - Purpose: Provenance, attribution, rights management, and audit trail
 
+## Supporting evidence and source scope
+
+[Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md), [Design Thinking: design governance and capability](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/organisational-adapters/design-governance-and-capability.md) and [Accessible Branding Systems: governance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) (draft guidance) develop the brand, governance and design-practice relationship. [W3C: Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) supports the integration of accessibility and usability. Statements about efficiency, growth or emotional response describe opportunities or design intentions, not demonstrated outcomes; assess them using the Business Case and evidence guidance.
+
 
 ## Source S009 — Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md
 
-Git blob: 3eb3c82a2690c6734653ce8c7717d8d88eec2618
+Git blob: 2f196d95c3318648d56f3667c523789193d5dde8
 
 ---
 title: "Developing an Accessibility and Inclusion Policy"
@@ -1400,10 +1428,14 @@ Route legal conclusions, sensitive data use, public claims, policy adoption, exc
 - [Executive and Organisational Commitments](https://github.com/Double-FW/Executive-and-Organisational-Commitments): authorised, deliverable commitments.
 - [Accessibility Maturity and ESG](https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-): strategic reporting and governance connections.
 
+## Supporting evidence and source scope
+
+[W3C: Plan](https://www.w3.org/WAI/planning-and-managing/plan/) supports documenting scope, responsibilities, resources and monitoring for web accessibility. [Executive commitments on disability inclusion](https://github.com/Double-FW/Executive-and-Organisational-Commitments/blob/main/Commitments%20on%20Disability%20Inclusion.md) supports demonstrated commitments rather than aspirational claims. The existing Double FW policy method remains the broader interpretation; W3C’s example policy language is not a universal legal requirement.
+
 
 ## Source S010 — Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md
 
-Git blob: 1e0405369e4d6abda5dc96d3bc9f2492faadbecd
+Git blob: 3154877fd6fcb213325405fb020b6b3a1b62acd4
 
 # Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)
 
@@ -1735,10 +1767,14 @@ Apply these lenses together as part of good design and continuing assurance. No 
 - Country: United Kingdom
 - Purpose: Provenance, attribution, rights management, and audit trail
 
+## Supporting evidence and source scope
+
+[POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) maintains the proposed Satisfactory outcome lens; [QA: assurance framework and execution model](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md) distinguishes technical and manual evidence. [AI Accessibility Maturity Model: scope and authority](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/blob/main/MODEL_SCOPE_AND_AUTHORITY.md) governs specialist maturity assessment. [W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports integrating accessibility through organisational web delivery, not a universal duty or an alternative maturity scheme. Use the existing EAA Annex I reference only within its applicable scope.
+
 
 ## Source S011 — Knowledge Base Documents/Inclusive_Design_Management.md
 
-Git blob: 7ae8099155f7f0fe3b47db48ab043c30301f7b7c
+Git blob: 727c8ede65bf4cfe43167227c689953e81ff5903
 
 ## Embedding Inclusion into Design Management
 
@@ -2093,10 +2129,14 @@ When inclusion is treated as a leadership responsibility, it becomes a sustainab
 
 Inclusive design management ensures that accessibility is not dependent on individual effort but is embedded into how projects are planned, delivered, and evaluated. By aligning strategy, process, and execution, organisations can deliver work that is efficient, resilient, and genuinely inclusive.
 
+## Supporting evidence and source scope
+
+[Programme Runbooks: shared programme cycle](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/programme-cycle.md) and [Programme Runbooks: decision routing](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/decision-routing.md) define delivery stages, dependencies and human handovers; [Design Thinking: authority and responsibilities](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/roles-and-decision-rights/authority-and-responsibilities.md) (draft) addresses design decision rights. [W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports planning, resourcing and repeated evaluation for websites. These are management aids, not authorisation to descope essential access or evidence of results.
+
 
 ## Source S012 — Knowledge Base Documents/Inclusive_Design_Thinking.md
 
-Git blob: 370777c44fafe586f4a0442df9ef2990ddfc3a20
+Git blob: 50bce0ce0058f456cca5c43c7ebf19aaa17e9435
 
 # Inclusive Design Thinking – Roles, Methods, and Applied Frameworks   
 
@@ -2668,10 +2708,14 @@ A person's report or a single observed failure can justify investigation or imme
 
 For expressive value, cultural access and shared opportunity, see [Accessibility, Cultural Participation and Social Currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md).
 
+## Supporting evidence and source scope
+
+[Design Thinking: ten principles for good design](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/rams-multimodal-principles.md), [Design Thinking: indifference and design responsibility](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/indifference-and-design-responsibility.md) and [Design Thinking: from intent to design](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/design-practice/from-intent-to-design.md) are proposed Double FW syntheses of design foundations and practice, not a validated normative design system. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supports design patterns for cognition and learning; [W3C: Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) supports involving people throughout development. Evaluate actual tasks and intended experience rather than transferring research findings unquestioningly.
+
 
 ## Source S013 — Knowledge Base Documents/Little Book Lesson Coverage Map.md
 
-Git blob: 74dbfa8e47f57e90e3e61a3908b08c2fd3c7006f
+Git blob: 4e2db8524a568f177928e7c0448bc2e5ccc000cd
 
 ---
 title: "Little Book lesson coverage map"
@@ -2721,10 +2765,14 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 
 The repository maintainer or an assigned knowledge owner should review the affected rows when the book, a linked guide or its path changes, when a cited external source changes, or when the owner identifies an evidence gap. Confirm exact headings and links at the revision used; record the change and do not automatically promote partial to covered without checking substantive guidance. Keep the lessons' evidence limits with retrieved passages. Ownership here is a proposed responsibility, not a claim that a person has been appointed.
 
+## Supporting evidence and source scope
+
+This is an editorial navigation map, not independent evidence. The lesson links route to the underlying guidance and its source qualifications. The [Phase 3 evidence review](../Evidence_Review.md) records the document-level audit and unresolved issues; that review is a maintenance record, not an additional source of substantive accessibility guidance.
+
 
 ## Source S014 — Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md
 
-Git blob: 9a582163214fc156bf8edf6815c2016bf9488cf3
+Git blob: 7a0d492f6c2e5e7291983ecf7fe1c2e724b7a56d
 
 # Mobile First UX Design Requirements and Testing Approaches
 
@@ -3212,10 +3260,14 @@ Outcome evaluation should investigate whether:
 
 Evaluate these outcomes across relevant user capabilities, contexts and complete tasks, and record the observed scope, remaining barriers and untested conditions. These results complement technical, manual and assistive technology evidence; they do not independently establish universal accessibility or formal conformance.
 
+## Supporting evidence and source scope
+
+[Double FW mobile application and website test catalogue](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Mobile_Application_and_Website_Test_Library.md) is a related 432-entry catalogue with explicitly unverified originating provenance and independent IDs; it cannot establish standards provenance or count as executable procedures without further work. [W3C: Mobile Accessibility](https://www.w3.org/WAI/standards-guidelines/mobile/) explains W3C’s mobile standards and in-progress mobile-specific guidance. [Design Thinking: meaning, input, output and continuity](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) gives the Double FW modality approach. These are source routes only; the dedicated Phase 4 review must establish exact Apple, Google, W3C, BBC and A11y Collective requirements, scope and methods.
+
 
 ## Source S015 — Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
 
-Git blob: 0576741091d17987cecddd957c016dea64240a39
+Git blob: 35812dae2c79cad91cd2bec4d1a26b112b7fe83b
 
 Designing digital products and services for multiple modalities
 
@@ -3815,9 +3867,14 @@ Source document: Multimodal_UX_Design(2).md, titled "Multimodal UX Design — GP
 | 17 to 19 and Appendix A | Integrating Accessibility into Design Practice; Designing with AI as a Creative Partner; Testing and Iteration; Designing for Equivalent Enjoyment; Multimodal Design Process                                   |
 | 20                      | Multimodal Inclusive Design Maturity Model; Maturity Dimensions; Assessment Questions for Leaders                                                                                                               |
 
+## Supporting evidence and source scope
+
+[Design Thinking: meaning, input, output and continuity](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) (draft) develops sensory equivalence, input choice, meaning and continuity; [Design Thinking: multimodal maturity](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/maturity-and-development/multimodal-maturity.md) provides limited practice descriptions rather than formal scoring. [W3C: Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) supports relevant media alternatives and players, and [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supports cognitive design choices. Verify specific modality requirements and the equivalent quality of complete journeys.
+
+
 ## Source S016 — Knowledge Base Documents/Principles.md
 
-Git blob: 28ace08ba2d51275957acb33b646f6be2cb97bf9
+Git blob: e6d31db82f0b40c5a62476d5c6bc3cbbdcf97404
 
 ---
 title: "Principles: four lenses for accessible and inclusive experiences"
@@ -3986,10 +4043,14 @@ Do not invent a person's needs, research findings, organisational policy or evid
 
 For applied guidance, see [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md), [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) and [Accessibility, Cultural Participation and Social Currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md). The owning framework definitions and review status remain unchanged.
 
+## Supporting evidence and source scope
+
+[Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) (in review) provides constitutional principles for comparable experience, evidence, provenance and accountability. [POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) and [Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) (drafts) provide the maintained Double FW experience lenses. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supplements WCAG for cognitive and learning needs, not a new normative criterion or validation of the ten cognitive principles.
+
 
 ## Source S017 — Knowledge Base Documents/Who gets to decide what accessibility is for?
 
-Git blob: 22168f8931c196b0aaa69e9181ec8341ea647718
+Git blob: adf23f30bfbcbd31d3e36f80e8180f3207f8c272
 
 # Who gets to decide what accessibility is for?
 
@@ -4013,7 +4074,7 @@ An agentic assistant goes a step further when it can use the current context to 
 
 ## Being in the room
 
-Research with disabled professionals in hybrid meetings describes difficulties identifying speakers, errors in captions made worse by poor room audio, and the work people do to find a turn to speak. Those problems belong to the room, the software and the way the meeting is run. They can’t all be fixed in a caption window. [*Accessibility Barriers, Conflicts, and Repairs*, 2024](https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/RahafPaper.pdf).
+Research with disabled professionals in hybrid meetings describes difficulties identifying speakers, errors in captions made worse by poor room audio, and the work people do to find a turn to speak. Those problems belong to the room, the software and the way the meeting is run. They can’t all be fixed in a caption window. [*Accessibility Barriers, Conflicts, and Repairs*, 2023](https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/RahafPaper.pdf).
 
 There are interesting things we could try here. An assistant might follow changes on a whiteboard and offer a private update tied to the actual item being discussed. It might help someone prepare a contribution and let them choose when and how to share it. If the board exposes its items, changes and decisions in a navigable form, a participant can also inspect them directly. Give the group a clear way to propose changes in writing and time to read them before a decision, and we may prevent some of the barriers that made an assistant attractive in the first place.
 
@@ -4040,6 +4101,10 @@ There is a tempting idea that automation could handle all the technical checks a
 AI can create its own Einstellung effect. Once we know how to add an assistant, every barrier can start to look like an invitation to add one. I’d rather put three ideas on the table early and give disabled people influence over the choice. Change the environment that creates the barrier. Give people a direct way around it. Explore what an agent could make possible beyond either of those. Try them on the same task and see who gains choice, who does more work and who is still left out. That is design work. An audit can tell us important things about the result.
 
 There’s a window now, while teams are deciding what agents can see, who gets to direct them and what people can still do for themselves. Those decisions will be harder to revisit once the products and practices around them settle. If the opportunity is to shape this change while those choices are still open, which of our old habits are we prepared to let go of so that accessibility is part of the revolution from the start, and we aren’t brought in as an afterthought again?
+
+## Editorial source note
+
+**Editorial source note.** The [hybrid meetings paper](https://www.microsoft.com/en-us/research/publication/accessibility-barriers-conflicts-and-repairs-understanding-the-experience-of-professionals-with-disabilities-in-hybrid-meetings/) is published in 2023 (the linked PDF was hosted in 2024). Alternative research access: [Say It My Way (PubMed)](https://pubmed.ncbi.nlm.nih.gov/42239733/), [Graphy preprint](https://arxiv.org/abs/2607.14588), [SpeakFaster paper](https://www.nature.com/articles/s41467-024-53873-3), and [Einstellung study (PubMed)](https://pubmed.ncbi.nlm.nih.gov/18565505/). The studies are scoped research, not demonstrated effectiveness for a particular service. [Double FW: people and agents](https://github.com/Double-FW/Design_Thinking/blob/main/applications/people-and-agents/experience-application.md) supports the design interpretation, not a replication of the research.
 
 
 ## Source S018 — Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
@@ -4830,7 +4895,7 @@ Keep provenance distinct from guidance. Attribution identifies the source of the
 
 ## Source S021 — Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md
 
-Git blob: 8bc071cb4928ed72868b2762744f7fcd5763729d
+Git blob: f8116ec8d51b3c3a293b3ea1731cb752fb3ce2f0
 
 ---
 title: "Managing an Accessibility and Inclusion Programme"
@@ -4980,10 +5045,14 @@ This is original draft guidance for owner review; linked sources retain their in
 
 For assessment planning and release evidence use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md); for study commissioning and interpretation use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
 
+## Supporting evidence and source scope
+
+[W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports repeated planning, implementation and maintenance of accessibility for web production. [Programme Runbooks: reporting and learning](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/reporting-and-learning.md) supports scoped evidence and decision records across programme work; use locally confirmed decision rights. The W3C cycle and P01–P09 cycle are different organising aids, not interchangeable step identifiers.
+
 
 ## Source S022 — Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
 
-Git blob: ea1972a00dc9f81d3b84bf584c5551e89728a528
+Git blob: ec9be0ed0cae0554a30dc93f55bd4d0f1df5e9a0
 
 ---
 title: "A Strategic Approach to Inclusive Customer Experiences"
@@ -5119,10 +5188,14 @@ For detailed brand expression and agent-mediated journeys, use [Accessible and I
 
 For accessible transaction, service and relationship communications across formats and channels use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md).
 
+## Supporting evidence and source scope
+
+[GOV.UK Service Standard: make sure everyone can use the service](https://www.gov.uk/service-manual/service-standard/point-5-make-sure-everyone-can-use-the-service) provides a public-service example of joined-up channels, inclusive research and assisted access; its service-standard obligations are scope-specific. [EAA delivery: customer outcomes and research](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) extends the Double FW customer outcome lens beyond technical checks, not as statutory clauses. Use the existing lifecycle framework for stage ownership.
+
 
 ## Source S023 — Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
 
-Git blob: 5707039473045908e5df4bb9c319a81db44caac2
+Git blob: 8d711d4d9f32e5f01926d0a49361b9ab4b596579
 
 ---
 title: "Understanding Accessibility Regulation, Compliance and Evidence"
@@ -5260,10 +5333,14 @@ The guide complements [customer experience strategy](A%20Strategic%20Approach%20
 
 For the operational separation of testing, findings, coverage and decisions, see [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md); for ethical measurement and provenance see [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md). Neither is a legal assessment.
 
+## Supporting evidence and source scope
+
+[EAA delivery: scope and applicability](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/01-scope-and-applicability.md) and [EAA delivery: evidence, conformity and claims](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/05-evidence-conformity-and-claims.md) distinguish discovery from conclusions. The [official EAA PDF in EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32019L0882) is an alternative route to the original text where the interactive page is inaccessible; consult amendments and national implementation separately. This review did not determine any organisation’s legal obligations.
+
 
 ## Source S024 — Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md
 
-Git blob: 0c34acda8abdefcf1fa2125cb0c996de50929a44
+Git blob: a8c08e9d74258be64a03a67af3278e9559d9f2a7
 
 ---
 title: "Accessibility Testing, Evaluation and Assurance"
@@ -5381,10 +5458,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 **Source qualification for owner review:** the QA coverage labels apply to their own assessment profiles, while AAET and EAA have different result semantics. Do not make an automatic crosswalk. The EAA research guide explicitly treats historical 20/50/100% timing bands as illustrations, not release thresholds. Apply this qualification wherever older timing examples are retrieved. No normative conflict has been resolved by rewriting a specialist source.
 
+## Supporting evidence and source scope
+
+[QA: assurance framework and execution model](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md) owns the Double FW layered assurance model; [W3C: Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) supports combining participant evaluation and standards assessment and reporting study scope. These methods provide complementary evidence; neither a single layer nor a study represents every person or context.
+
 
 ## Source S025 — Knowledge Base Documents/Inclusive Research Participation and Co-design.md
 
-Git blob: 89f68d34fa1071dfb05ea9f664b2d3e6919107cc
+Git blob: 9875ec08edf4ac5522ebfa2cbb7bc4bb4d91aed5
 
 ---
 title: "Inclusive Research, Participation and Co-design"
@@ -5515,10 +5596,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 **Source qualification for owner review:** the CUSTOMER RESEARCH FRAMEWORK proposes knowledge graphs and training datasets; that is not data reuse authority. DT-08 is a proposed migration and collective personas must retain the status and limits of real supporting evidence. No simulated responses count as evidence.
 
+## Supporting evidence and source scope
+
+[GOV.UK: write a recruitment brief](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) supports avoiding exclusionary recruitment defaults, and describes a public-sector research process, not a fixed sample size for every study. [Nothing About Us Without Us](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Nothing_About_Us_Without_Us.md) supports meaningful involvement. A research-derived persona is not a substitute for actual participants or permission to reuse their data.
+
 
 ## Source S026 — Knowledge Base Documents/Disability Data Measurement and Evidence.md
 
-Git blob: ccea54b9fc6e5a3b51dcf21e3e7efc83b2365568
+Git blob: b3808fb49b4c49347f563952da9fcff08c9aef5a
 
 ---
 title: "Disability Data, Measurement and Evidence"
@@ -5640,10 +5725,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 **Source qualification for owner review:** the ethical framework’s aggregation sequence must not be interpreted as permission to collect unnecessary identifiers first. Minimise before collection, as the EAA research guide explicitly specifies. The demographic method remains exploratory and independent review is pending; example rates are not default estimates. Earlier timing bands are illustrative, not universal thresholds.
 
+## Supporting evidence and source scope
+
+[Accessibility demographic statistics and estimation methods](https://github.com/Double-FW/Accessibility_Demographics/blob/main/Accessibility_Demographic_Statistics_and_Estimation_Methods.md) supports scoped estimates with overlapping-group and uncertainty limitations. [Assistive technology data flows, risks and review](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Assistive_Technology_Data_Flows_Risks_and_Review.md) addresses exposure through actual technology or service flows. [W3C: Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) reinforces study scope and qualified findings; it does not establish legal permission to collect data.
+
 
 ## Source S027 — Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md
 
-Git blob: 8686154f4ab90caabc00398081768c5429d4c79a
+Git blob: b675bbd2cd82fcdf0ecb8d01096e40aef7781b56
 
 ---
 title: "Accessible and Inclusive Brand Experiences"
@@ -5759,10 +5848,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [POUR-for-Branding-Systems-and-CX](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/tree/e930964234710659a6708f5b3e44e27abecd9806) — reviewed revision `e930964234710659a6708f5b3e44e27abecd9806`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
+## Supporting evidence and source scope
+
+[Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) and [Accessible Branding Systems: governance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) (draft guidance) connect brand character, delivery controls and comparable experience. [W3C: Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) supports the accessibility/usability overlap; it does not validate the Double FW emotional framework, its feelings or any specific brand outcome.
+
 
 ## Source S028 — Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md
 
-Git blob: 1d61950c430eb41dd6342cf28d605176c7468eeb
+Git blob: 836396ec1ff43837966f4e1265de89e8f87bbfcf
 
 ---
 title: "AI-mediated Accessibility and Agentic Experiences"
@@ -5901,10 +5994,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 For the semantic representation, provenance, authorised reuse and machine/human pathway checks that underpin agent-mediated access, see [Structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability).
 
+## Supporting evidence and source scope
+
+[Design Thinking: people and agents](https://github.com/Double-FW/Design_Thinking/blob/main/applications/people-and-agents/experience-application.md) (draft) connects intentional experience design to the agent’s role and accountable control. The existing NIST AI RMF reference is voluntary risk-management context, not an accessibility standard or evidence that an agent is trustworthy. LGIR+S remains the Double FW candidate framework.
+
 
 ## Source S029 — Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md
 
-Git blob: a18186c9e4f76fe2fd59af635d54d2c2a9011c5b
+Git blob: b300a38350d37e6c5e6946430560ff0e4e8692d0
 
 ---
 title: "Accessibility, Cultural Participation and Social Currency"
@@ -6034,10 +6131,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 - [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
 
+## Supporting evidence and source scope
+
+[W3C: Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) supports designing accessible events through preparation, participation and follow-up. [Design Thinking: games and play](https://github.com/Double-FW/Design_Thinking/blob/main/applications/games-and-play/experience-application.md) (draft) extends the design lens to the qualities people seek in play. These support the design rationale; neither measures social currency or establishes applicable duties.
+
 
 ## Source S030 — Knowledge Base Documents/Inclusive Organisational Corporate Communications.md
 
-Git blob: 63b90c7c3928b95865228fd4a6e7f54aa79ade4d
+Git blob: 81fa88ddfdf87d6b8b7059da87c9642a81cea01f
 
 ---
 title: "Inclusive Organisational Corporate Communications"
@@ -6191,10 +6292,14 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Inclusive-Corporate-Events](https://github.com/Double-FW/Inclusive-Corporate-Events/tree/015195760b43349d1d38340505e3bf4c525ea97f) — reviewed revision `015195760b43349d1d38340505e3bf4c525ea97f`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
+## Supporting evidence and source scope
+
+[W3C: Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) supports meeting and event preparation and accessible follow-up; [W3C: Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) distinguishes media access formats and playback. [Accessible Branding Systems: governance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) connects the delivery of documents, communications and experiences to the brand promise. Apply the Double FW channel-specific guidance and actual production evidence rather than assume one format or fixed value meets all needs.
+
 
 ## Source S031 — Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md
 
-Git blob: 07d3baaceac0455eaedad00182d0c181381b7f5b
+Git blob: 45e33c593ac63cee38b53b9faa60782273f7ded9
 
 ---
 title: "Corporate Analysis and Reporting Models for Accessibility and Inclusion"
@@ -6509,3 +6614,7 @@ The references explain the underlying general models; they do not endorse the ac
 ### Draft provenance
 
 Developed from five supplied Double FW draft documents: SWOT Report; Balanced Scorecard Framework; 7S Model Disability & Inclusion Analytics Methodology; Ansoff Matrix; Nine-Box Matrix Framework. These are inputs to this synthesis, not separately published canonical sources or organisational performance evidence. The integration, governance approaches and examples above are proposed editorial guidance for owner review.
+
+## Supporting evidence and source scope
+
+[ESG, inclusion and strategic opportunity](https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-/blob/main/ESG_Inclusion_Strategy_and_Business_Intelligence_Playbook.md) and [Programme Runbooks: reporting and learning](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/reporting-and-learning.md) connect the models to strategic governance and evidence. The external models above are conventional management tools, not accessibility investment mandates. As of the review, the original HBR Balanced Scorecard link was temporarily unavailable; retain its bibliographic reference and use the accessible Balanced Scorecard Institute explanation for the four perspectives. The GE–McKinsey model’s ordinary divestment option remains a flagged difference, not an authority to withhold essential access.

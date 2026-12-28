@@ -149,3 +149,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Closed-Caption-Subtitles](https://github.com/Double-FW/Closed-Caption-Subtitles/tree/f9c2da645e5cc7618c5abc23cc3e7586b30afe68) — reviewed revision `f9c2da645e5cc7618c5abc23cc3e7586b30afe68`.
 - [Inclusive-Corporate-Events](https://github.com/Double-FW/Inclusive-Corporate-Events/tree/015195760b43349d1d38340505e3bf4c525ea97f) — reviewed revision `015195760b43349d1d38340505e3bf4c525ea97f`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
+## Supporting evidence and source scope
+
+[W3C: Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) supports meeting and event preparation and accessible follow-up; [W3C: Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) distinguishes media access formats and playback. [Accessible Branding Systems: governance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) connects the delivery of documents, communications and experiences to the brand promise. Apply the Double FW channel-specific guidance and actual production evidence rather than assume one format or fixed value meets all needs.

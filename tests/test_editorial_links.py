@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = sorted((ROOT / "Knowledge Base Documents").iterdir()) + [
     ROOT / name for name in (
-        "README.md", "AGENTS.md", "Editorial_Consistency_Review.md",
+        "README.md", "AGENTS.md", "Editorial_Consistency_Review.md", "Evidence_Review.md",
         "The_Little_Book_Of_Accessibility_Thinking.md",
         "The_Little_Book_of_Accessibility_Skill-Instruction.md",
         "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",

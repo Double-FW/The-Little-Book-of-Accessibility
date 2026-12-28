@@ -134,3 +134,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
 
 For the semantic representation, provenance, authorised reuse and machine/human pathway checks that underpin agent-mediated access, see [Structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability).
+
+## Supporting evidence and source scope
+
+[Design Thinking: people and agents](https://github.com/Double-FW/Design_Thinking/blob/main/applications/people-and-agents/experience-application.md) (draft) connects intentional experience design to the agent’s role and accountable control. The existing NIST AI RMF reference is voluntary risk-management context, not an accessibility standard or evidence that an agent is trustworthy. LGIR+S remains the Double FW candidate framework.

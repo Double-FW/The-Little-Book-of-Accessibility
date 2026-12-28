@@ -45,3 +45,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 ## Maintenance
 
 The repository maintainer or an assigned knowledge owner should review the affected rows when the book, a linked guide or its path changes, when a cited external source changes, or when the owner identifies an evidence gap. Confirm exact headings and links at the revision used; record the change and do not automatically promote partial to covered without checking substantive guidance. Keep the lessons' evidence limits with retrieved passages. Ownership here is a proposed responsibility, not a claim that a person has been appointed.
+
+## Supporting evidence and source scope
+
+This is an editorial navigation map, not independent evidence. The lesson links route to the underlying guidance and its source qualifications. The [Phase 3 evidence review](../Evidence_Review.md) records the document-level audit and unresolved issues; that review is a maintenance record, not an additional source of substantive accessibility guidance.

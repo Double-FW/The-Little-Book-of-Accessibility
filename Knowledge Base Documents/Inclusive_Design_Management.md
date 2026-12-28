@@ -350,3 +350,7 @@ When inclusion is treated as a leadership responsibility, it becomes a sustainab
 ## Closing Note  
 
 Inclusive design management ensures that accessibility is not dependent on individual effort but is embedded into how projects are planned, delivered, and evaluated. By aligning strategy, process, and execution, organisations can deliver work that is efficient, resilient, and genuinely inclusive.
+
+## Supporting evidence and source scope
+
+[Programme Runbooks: shared programme cycle](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/programme-cycle.md) and [Programme Runbooks: decision routing](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/decision-routing.md) define delivery stages, dependencies and human handovers; [Design Thinking: authority and responsibilities](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/roles-and-decision-rights/authority-and-responsibilities.md) (draft) addresses design decision rights. [W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports planning, resourcing and repeated evaluation for websites. These are management aids, not authorisation to descope essential access or evidence of results.

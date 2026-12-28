@@ -155,6 +155,8 @@ Filename suffixes such as `(1)` and `(2)` are not reliable version indicators. U
 
 The [Phase 2 consistency review](Editorial_Consistency_Review.md) records proposed internal remediation, topic ownership and outstanding source, mobile and metadata review gates. It is a maintenance record, not retrievable guidance or evidence of formal approval.
 
+The [Phase 3 supporting evidence review](Evidence_Review.md) records checked source revisions, external access limitations and differences for owner inspection. It is a maintenance record, not a replacement for the guidance.
+
 ## Knowledge map
 
 This catalogue links to the current guidance and the main book. The essay without a `.md` extension is included in the RAG reference, but not the Hugging Face export allowlist.

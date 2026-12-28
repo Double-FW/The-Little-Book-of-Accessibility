@@ -126,3 +126,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
 **Source qualification for owner review:** the CUSTOMER RESEARCH FRAMEWORK proposes knowledge graphs and training datasets; that is not data reuse authority. DT-08 is a proposed migration and collective personas must retain the status and limits of real supporting evidence. No simulated responses count as evidence.
+
+## Supporting evidence and source scope
+
+[GOV.UK: write a recruitment brief](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) supports avoiding exclusionary recruitment defaults, and describes a public-sector research process, not a fixed sample size for every study. [Nothing About Us Without Us](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Nothing_About_Us_Without_Us.md) supports meaningful involvement. A research-derived persona is not a substitute for actual participants or permission to reuse their data.

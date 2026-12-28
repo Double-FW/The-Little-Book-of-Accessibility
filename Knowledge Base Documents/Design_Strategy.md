@@ -524,3 +524,7 @@ Inclusive design is a strategic, operational, and cultural discipline that must 
 - Organisation: Double FW Ltd
 - Country: United Kingdom
 - Purpose: Provenance, attribution, rights management, and audit trail
+
+## Supporting evidence and source scope
+
+[Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md), [Design Thinking: design governance and capability](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/organisational-adapters/design-governance-and-capability.md) and [Accessible Branding Systems: governance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) (draft guidance) develop the brand, governance and design-practice relationship. [W3C: Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) supports the integration of accessibility and usability. Statements about efficiency, growth or emotional response describe opportunities or design intentions, not demonstrated outcomes; assess them using the Business Case and evidence guidance.

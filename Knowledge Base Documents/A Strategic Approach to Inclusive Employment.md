@@ -204,3 +204,7 @@ An assistant may help map a journey, identify evidence gaps, draft a plan or pre
 - [LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles): draft framework for agentic experience.
 - [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability): privacy, dignity and participation.
 - [Enterprise Accessibility Proactive Strategy Using POURS](Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md): the starting accessibility management approach; use this guide's scoped qualifications when applying it to employment.
+
+## Supporting evidence and source scope
+
+[ILO: Promoting diversity and inclusion through workplace adjustments](https://www.ilo.org/global/topics/equality-and-discrimination/WCMS_536630/lang--en/index.htm) supports individual adjustments across employment stages, not legal interpretation for a specific employer. [Disabled Employee Lifecycle: evidence and decision boundaries](https://github.com/Double-FW/Disabled-Employee-Lifecycle/blob/main/Evidence_and_Decision_Boundaries.md) provides the Double FW evidence safeguards. Evaluate the actual work environment, not individuals’ worth or performance.

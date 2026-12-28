@@ -137,3 +137,7 @@ Use the [Double FW Terminology and Principles framework](https://github.com/Doub
 - [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles): shared terminology and principles, including their review status.
 - [Business Case for Accessibility and Inclusion](Business%20Case%20for%20Accessibility%20and%20Inclusion.md): wider organisational opportunities.
 - [Executive and Organisational Commitments toolkit](https://github.com/Double-FW/Executive-and-Organisational-Commitments): developing credible commitments.
+
+## Supporting evidence and source scope
+
+[Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-Network-Guidance.md) and [Champions programme operating and reporting map](https://github.com/Double-FW/Accessibility-Champions/blob/main/Programme_Operating_and_Reporting_Map.md) support resourcing, ownership and ongoing learning, not proof of network effectiveness. [W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports leadership, assigned responsibilities, skills and monitoring for the web context; Double FW extends this to wider organisational culture.

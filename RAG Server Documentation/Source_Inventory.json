@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "31cdf24ae3f0ef28c24c9e5821a7b085982d5618",
+  "source_revision": "d2704e20bec23468560fa1c4a7e04ef8172eae2e",
   "source_count": 28,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
@@ -14,7 +14,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "886ed599b42078d6f6421e76de6eee10fd43ba4a"
+      "git_blob": "ad9f8619aea858272e460f30d8bb2d97fa61454f"
     },
     {
       "id": "S003",
@@ -25,7 +25,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "30b0a905cd1a55416bf6f4ed3fb98d7231be5a57"
+      "git_blob": "efb6ee072402f946ae2a924e1442e8417648ecf5"
     },
     {
       "id": "S005",
@@ -36,7 +36,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "5c3c17789baedc45155557069d1e547b76162197"
+      "git_blob": "cc933275a39d0e34ece7a04da4ff70b81cc52762"
     },
     {
       "id": "S006",
@@ -47,7 +47,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "a14745e33a693f4cf8754b59ba33d6aeb91db13c"
+      "git_blob": "ce0a3330cd0435c9b610a0863d6f6904bb5010c5"
     },
     {
       "id": "S007",
@@ -58,7 +58,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "69ef2202789053aa641a388c05439be85ce346b2"
+      "git_blob": "f9cc4ca73138481e006421048a47b2c1242e8310"
     },
     {
       "id": "S008",
@@ -69,7 +69,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "35fa19672b8507c3d14cc2a8523e3bd9b6850b69"
+      "git_blob": "28d11f99fa43e8c895f2512a5eb9cbf26a517930"
     },
     {
       "id": "S009",
@@ -80,7 +80,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "3eb3c82a2690c6734653ce8c7717d8d88eec2618"
+      "git_blob": "2f196d95c3318648d56f3667c523789193d5dde8"
     },
     {
       "id": "S010",
@@ -91,7 +91,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "1e0405369e4d6abda5dc96d3bc9f2492faadbecd"
+      "git_blob": "3154877fd6fcb213325405fb020b6b3a1b62acd4"
     },
     {
       "id": "S011",
@@ -102,7 +102,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "7ae8099155f7f0fe3b47db48ab043c30301f7b7c"
+      "git_blob": "727c8ede65bf4cfe43167227c689953e81ff5903"
     },
     {
       "id": "S012",
@@ -113,7 +113,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "370777c44fafe586f4a0442df9ef2990ddfc3a20"
+      "git_blob": "50bce0ce0058f456cca5c43c7ebf19aaa17e9435"
     },
     {
       "id": "S013",
@@ -124,7 +124,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "74dbfa8e47f57e90e3e61a3908b08c2fd3c7006f"
+      "git_blob": "4e2db8524a568f177928e7c0448bc2e5ccc000cd"
     },
     {
       "id": "S014",
@@ -135,7 +135,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "9a582163214fc156bf8edf6815c2016bf9488cf3"
+      "git_blob": "7a0d492f6c2e5e7291983ecf7fe1c2e724b7a56d"
     },
     {
       "id": "S015",
@@ -146,7 +146,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "0576741091d17987cecddd957c016dea64240a39"
+      "git_blob": "35812dae2c79cad91cd2bec4d1a26b112b7fe83b"
     },
     {
       "id": "S016",
@@ -157,7 +157,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "28ace08ba2d51275957acb33b646f6be2cb97bf9"
+      "git_blob": "e6d31db82f0b40c5a62476d5c6bc3cbbdcf97404"
     },
     {
       "id": "S017",
@@ -168,7 +168,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "22168f8931c196b0aaa69e9181ec8341ea647718"
+      "git_blob": "adf23f30bfbcbd31d3e36f80e8180f3207f8c272"
     },
     {
       "id": "S018",
@@ -201,7 +201,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
       },
-      "git_blob": "8bc071cb4928ed72868b2762744f7fcd5763729d"
+      "git_blob": "f8116ec8d51b3c3a293b3ea1731cb752fb3ce2f0"
     },
     {
       "id": "S022",
@@ -212,7 +212,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
       },
-      "git_blob": "ea1972a00dc9f81d3b84bf584c5551e89728a528"
+      "git_blob": "ec9be0ed0cae0554a30dc93f55bd4d0f1df5e9a0"
     },
     {
       "id": "S023",
@@ -223,7 +223,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers."
       },
-      "git_blob": "5707039473045908e5df4bb9c319a81db44caac2"
+      "git_blob": "8d711d4d9f32e5f01926d0a49361b9ab4b596579"
     },
     {
       "id": "S024",
@@ -234,7 +234,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft assurance coordination; not an executed test, conformance assessment, release approval or certification."
       },
-      "git_blob": "0c34acda8abdefcf1fa2125cb0c996de50929a44"
+      "git_blob": "a8c08e9d74258be64a03a67af3278e9559d9f2a7"
     },
     {
       "id": "S025",
@@ -245,7 +245,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft research and participation guidance; not participant testimony, consent, an approved study or representative data."
       },
-      "git_blob": "89f68d34fa1071dfb05ea9f664b2d3e6919107cc"
+      "git_blob": "9875ec08edf4ac5522ebfa2cbb7bc4bb4d91aed5"
     },
     {
       "id": "S026",
@@ -256,7 +256,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
       },
-      "git_blob": "ccea54b9fc6e5a3b51dcf21e3e7efc83b2365568"
+      "git_blob": "b3808fb49b4c49347f563952da9fcff08c9aef5a"
     },
     {
       "id": "S027",
@@ -267,7 +267,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment."
       },
-      "git_blob": "8686154f4ab90caabc00398081768c5429d4c79a"
+      "git_blob": "b675bbd2cd82fcdf0ecb8d01096e40aef7781b56"
     },
     {
       "id": "S028",
@@ -278,7 +278,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission."
       },
-      "git_blob": "1d61950c430eb41dd6342cf28d605176c7468eeb"
+      "git_blob": "836396ec1ff43837966f4e1265de89e8f87bbfcf"
     },
     {
       "id": "S029",
@@ -289,7 +289,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination."
       },
-      "git_blob": "a18186c9e4f76fe2fd59af635d54d2c2a9011c5b"
+      "git_blob": "b300a38350d37e6c5e6946430560ff0e4e8692d0"
     },
     {
       "id": "S030",
@@ -300,7 +300,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment."
       },
-      "git_blob": "63b90c7c3928b95865228fd4a6e7f54aa79ade4d"
+      "git_blob": "81fa88ddfdf87d6b8b7059da87c9642a81cea01f"
     },
     {
       "id": "S031",
@@ -311,7 +311,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness."
       },
-      "git_blob": "07d3baaceac0455eaedad00182d0c181381b7f5b"
+      "git_blob": "45e33c593ac63cee38b53b9faa60782273f7ded9"
     }
   ],
   "dependency_blobs": {

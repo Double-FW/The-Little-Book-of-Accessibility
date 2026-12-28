@@ -227,3 +227,7 @@ Route legal conclusions, sensitive data use, public claims, policy adoption, exc
 - [Global Accessibility Regulatory Requirements](https://github.com/Double-FW/Global_Accessiblity_Regulatory_Requirements): jurisdiction and regulatory discovery.
 - [Executive and Organisational Commitments](https://github.com/Double-FW/Executive-and-Organisational-Commitments): authorised, deliverable commitments.
 - [Accessibility Maturity and ESG](https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-): strategic reporting and governance connections.
+
+## Supporting evidence and source scope
+
+[W3C: Plan](https://www.w3.org/WAI/planning-and-managing/plan/) supports documenting scope, responsibilities, resources and monitoring for web accessibility. [Executive commitments on disability inclusion](https://github.com/Double-FW/Executive-and-Organisational-Commitments/blob/main/Commitments%20on%20Disability%20Inclusion.md) supports demonstrated commitments rather than aspirational claims. The existing Double FW policy method remains the broader interpretation; W3C’s example policy language is not a universal legal requirement.
