@@ -113,3 +113,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
 **Source qualification for owner review:** the QA coverage labels apply to their own assessment profiles, while AAET and EAA have different result semantics. Do not make an automatic crosswalk. The EAA research guide explicitly treats historical 20/50/100% timing bands as illustrations, not release thresholds. Apply this qualification wherever older timing examples are retrieved. No normative conflict has been resolved by rewriting a specialist source.
+
+## Supporting evidence and source scope
+
+[QA: assurance framework and execution model](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md) owns the Double FW layered assurance model; [W3C: Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) supports combining participant evaluation and standards assessment and reporting study scope. These methods provide complementary evidence; neither a single layer nor a study represents every person or context.

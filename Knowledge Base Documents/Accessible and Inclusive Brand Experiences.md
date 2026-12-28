@@ -111,3 +111,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Inclusive_customer_lifecycle_mapping_and_flow](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/tree/30608bbd5dc3538880009b65a4111ceebedea3d0) — reviewed revision `30608bbd5dc3538880009b65a4111ceebedea3d0`.
 - [POUR-for-Branding-Systems-and-CX](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/tree/e930964234710659a6708f5b3e44e27abecd9806) — reviewed revision `e930964234710659a6708f5b3e44e27abecd9806`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
+## Supporting evidence and source scope
+
+[Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) and [Accessible Branding Systems: governance](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) (draft guidance) connect brand character, delivery controls and comparable experience. [W3C: Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) supports the accessibility/usability overlap; it does not validate the Double FW emotional framework, its feelings or any specific brand outcome.

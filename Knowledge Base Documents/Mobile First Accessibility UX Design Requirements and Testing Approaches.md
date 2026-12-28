@@ -483,3 +483,7 @@ Outcome evaluation should investigate whether:
 - Users can adapt the experience to their needs  
 
 Evaluate these outcomes across relevant user capabilities, contexts and complete tasks, and record the observed scope, remaining barriers and untested conditions. These results complement technical, manual and assistive technology evidence; they do not independently establish universal accessibility or formal conformance.
+
+## Supporting evidence and source scope
+
+[Double FW mobile application and website test catalogue](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Mobile_Application_and_Website_Test_Library.md) is a related 432-entry catalogue with explicitly unverified originating provenance and independent IDs; it cannot establish standards provenance or count as executable procedures without further work. [W3C: Mobile Accessibility](https://www.w3.org/WAI/standards-guidelines/mobile/) explains W3C’s mobile standards and in-progress mobile-specific guidance. [Design Thinking: meaning, input, output and continuity](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) gives the Double FW modality approach. These are source routes only; the dedicated Phase 4 review must establish exact Apple, Google, W3C, BBC and A11y Collective requirements, scope and methods.

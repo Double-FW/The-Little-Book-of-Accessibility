@@ -131,3 +131,7 @@ For participant involvement and comparative measures use [Inclusive Research, Pa
 For detailed brand expression and agent-mediated journeys, use [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) and [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md).
 
 For accessible transaction, service and relationship communications across formats and channels use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md).
+
+## Supporting evidence and source scope
+
+[GOV.UK Service Standard: make sure everyone can use the service](https://www.gov.uk/service-manual/service-standard/point-5-make-sure-everyone-can-use-the-service) provides a public-service example of joined-up channels, inclusive research and assisted access; its service-standard obligations are scope-specific. [EAA delivery: customer outcomes and research](https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/blob/main/guides/04-customer-outcomes-and-research.md) extends the Double FW customer outcome lens beyond technical checks, not as statutory clauses. Use the existing lifecycle framework for stage ownership.

@@ -117,3 +117,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 
 **Source qualification for owner review:** the ethical framework’s aggregation sequence must not be interpreted as permission to collect unnecessary identifiers first. Minimise before collection, as the EAA research guide explicitly specifies. The demographic method remains exploratory and independent review is pending; example rates are not default estimates. Earlier timing bands are illustrative, not universal thresholds.
+
+## Supporting evidence and source scope
+
+[Accessibility demographic statistics and estimation methods](https://github.com/Double-FW/Accessibility_Demographics/blob/main/Accessibility_Demographic_Statistics_and_Estimation_Methods.md) supports scoped estimates with overlapping-group and uncertainty limitations. [Assistive technology data flows, risks and review](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Assistive_Technology_Data_Flows_Risks_and_Review.md) addresses exposure through actual technology or service flows. [W3C: Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) reinforces study scope and qualified findings; it does not establish legal permission to collect data.

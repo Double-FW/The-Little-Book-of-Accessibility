@@ -125,3 +125,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [Inclusive-Media-Interfaces](https://github.com/Double-FW/Inclusive-Media-Interfaces/tree/2a7104c4feeccb41979b633d2c979b7c49b5aebe) — reviewed revision `2a7104c4feeccb41979b633d2c979b7c49b5aebe`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 - [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
+
+## Supporting evidence and source scope
+
+[W3C: Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) supports designing accessible events through preparation, participation and follow-up. [Design Thinking: games and play](https://github.com/Double-FW/Design_Thinking/blob/main/applications/games-and-play/experience-application.md) (draft) extends the design lens to the qualities people seek in play. These support the design rationale; neither measures social currency or establishes applicable duties.

@@ -21,3 +21,7 @@ Taken together, they form an excellent starting point for creating inclusive pro
 Jamie Knight is a British web developer, public speaker, and accessibility specialist widely recognized for his advocacy in digital inclusion and neurodiversity, including his work at the BBC. An autistic self-advocate, he frequently shares practical insights on building accessible technology and inclusive workplaces while accompanied by his well-known plush companion, Lion. Through his writing, talks, and consultancy, he continues to help organizations design more user-friendly experiences for everyone.
 
 This article was originally published on https://a11yquest.com/guides/principles/designed-experience/ June 2023
+
+## Related evidence — editorial note
+
+**Editorial note (Double FW; not part of Jamie Knight’s original article).** The attributed [original article](https://a11yquest.com/guides/principles/designed-experience/) explains design intent across visual and non-visual experience. [Design Thinking: meaning, input, output and continuity](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) (draft) applies the same intent to sensory and control pathways; [W3C: Accessibility, Usability, and Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/) supports considering accessibility and usability together. Neither demonstrates that a specific design is accessible.

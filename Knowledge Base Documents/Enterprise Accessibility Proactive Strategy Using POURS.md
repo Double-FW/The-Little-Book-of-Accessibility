@@ -327,3 +327,7 @@ Apply these lenses together as part of good design and continuing assurance. No 
 - Organisation: Double FW Ltd
 - Country: United Kingdom
 - Purpose: Provenance, attribution, rights management, and audit trail
+
+## Supporting evidence and source scope
+
+[POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) maintains the proposed Satisfactory outcome lens; [QA: assurance framework and execution model](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md) distinguishes technical and manual evidence. [AI Accessibility Maturity Model: scope and authority](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/blob/main/MODEL_SCOPE_AND_AUTHORITY.md) governs specialist maturity assessment. [W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports integrating accessibility through organisational web delivery, not a universal duty or an alternative maturity scheme. Use the existing EAA Annex I reference only within its applicable scope.

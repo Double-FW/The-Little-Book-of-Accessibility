@@ -311,3 +311,7 @@ The references explain the underlying general models; they do not endorse the ac
 ### Draft provenance
 
 Developed from five supplied Double FW draft documents: SWOT Report; Balanced Scorecard Framework; 7S Model Disability & Inclusion Analytics Methodology; Ansoff Matrix; Nine-Box Matrix Framework. These are inputs to this synthesis, not separately published canonical sources or organisational performance evidence. The integration, governance approaches and examples above are proposed editorial guidance for owner review.
+
+## Supporting evidence and source scope
+
+[ESG, inclusion and strategic opportunity](https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-/blob/main/ESG_Inclusion_Strategy_and_Business_Intelligence_Playbook.md) and [Programme Runbooks: reporting and learning](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/reporting-and-learning.md) connect the models to strategic governance and evidence. The external models above are conventional management tools, not accessibility investment mandates. As of the review, the original HBR Balanced Scorecard link was temporarily unavailable; retain its bibliographic reference and use the accessible Balanced Scorecard Institute explanation for the four perspectives. The GE–McKinsey model’s ordinary divestment option remains a flagged difference, not an authority to withhold essential access.

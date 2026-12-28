@@ -145,3 +145,7 @@ This guide applies the [Double FW principle registry 1.0.0](https://github.com/D
 This is original draft guidance for owner review; linked sources retain their individual authority, review status and rights. It is not a deployed programme, legal advice or evidence of implementation.
 
 For assessment planning and release evidence use [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md); for study commissioning and interpretation use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+## Supporting evidence and source scope
+
+[W3C: Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/) supports repeated planning, implementation and maintenance of accessibility for web production. [Programme Runbooks: reporting and learning](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/reporting-and-learning.md) supports scoped evidence and decision records across programme work; use locally confirmed decision rights. The W3C cycle and P01–P09 cycle are different organising aids, not interchangeable step identifiers.
