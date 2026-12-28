@@ -47,3 +47,15 @@ Source revision `d7a95ffbbae31b3b8a39a856b8843ff6510f31b3`: 23 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.488690 |
 
 All existing development floors pass. Fielded lexical challenge top-five hits declined by one from batch 2; BM25 challenge top-ten evidence hits also fell from 10/10 to 9/10. No challenge tuning or threshold change. Six source-discovery smoke queries pass (including the three new sources); they do not establish complete evidence retrieval or answer quality. No decision-producing adapter, live deployment or Hugging Face publication was exercised.
+
+## Phase 1 batch 4 checkpoint
+
+Source revision `dd86116b77725fd351b141dfa079c105f95f3b40`: 26 selected sources and 707 chunks. S027–S029 introduce draft brand experience, AI-mediated accessibility and cultural participation guidance. Previous evidence-bearing development/challenge cases and floors are unchanged.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.442857 |
+| Fielded lexical | 14/28 / 14/28 | 8/10 / 8/10 | 0.442460 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.483333 |
+
+All previous development floors pass. Fielded lexical challenge hit@5 recovers from 6/10 to 8/10; BM25 and fusion challenge top-five counts are unchanged. BM25 development and challenge reciprocal rank decrease slightly; BM25 challenge top-ten evidence remains 9/10. No tuning against challenge results or threshold change. Nine source-discovery queries pass, including the three new guides. These are offline retrieval results, not proof of improved general retrieval, complete evidence, answer quality or a live deployment. No decision-producing adapter or HF publication was exercised.
