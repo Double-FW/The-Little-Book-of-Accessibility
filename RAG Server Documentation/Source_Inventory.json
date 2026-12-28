@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "c617c751f656f210de7d2f238e0951e6e23271a4",
-  "source_count": 17,
+  "source_revision": "3805ee32114889ce5a78833a9faeb4c737bcd4ce",
+  "source_count": 20,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
     {
@@ -179,7 +179,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "c37006fadcf6a116f388b37bdb5f378da3d8af43"
+      "git_blob": "24e52bf55e1fc777f6a662e7a1fc528e61ebdf9b"
     },
     {
       "id": "S019",
@@ -191,12 +191,45 @@
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
       "git_blob": "b9e6622d91f12c422620b85799ed80eae1599c57"
+    },
+    {
+      "id": "S021",
+      "path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
+      "kind": "markdown",
+      "authority": "Draft programme coordination; not an adopted operating model, risk acceptance or certification.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
+      },
+      "git_blob": "6f56b2c39bde96d801263419703facaee62d944c"
+    },
+    {
+      "id": "S022",
+      "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
+      "kind": "markdown",
+      "authority": "Draft customer strategy; not a validated journey, actual user evidence or approved design standard.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
+      },
+      "git_blob": "69483ef50b0da91bb0852bc32055803d60bde2e4"
+    },
+    {
+      "id": "S023",
+      "path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
+      "kind": "markdown",
+      "authority": "Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers."
+      },
+      "git_blob": "a78c9e894655d4e13d884e79cfb9fbb40068c646"
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "6fbd73241f50f2037f8f7a20f2adc4a3e740773a",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "924ad1b5d5be3e97a7da4274b892e5a9570a7a9d",
-    "huggingface/export-config.json": "7258e17e2e28f4527724473455350fb11e1dc350"
+    "AGENTS.md": "76907265c747d1e4cd95e4e66615847790078efc",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "a9e51b0da74cf1f523c59be700cfbaf42316a2ed",
+    "huggingface/export-config.json": "581cb351d056ee38fa7c3bb0efe057829d5cf5df"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }

@@ -171,6 +171,36 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       }
+    },
+    {
+      "id": "S021",
+      "path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
+      "kind": "markdown",
+      "authority": "Draft programme coordination; not an adopted operating model, risk acceptance or certification.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
+      }
+    },
+    {
+      "id": "S022",
+      "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
+      "kind": "markdown",
+      "authority": "Draft customer strategy; not a validated journey, actual user evidence or approved design standard.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
+      }
+    },
+    {
+      "id": "S023",
+      "path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
+      "kind": "markdown",
+      "authority": "Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers."
+      }
     }
   ],
   "dependencies": [
@@ -380,6 +410,48 @@
         "scope, actual evidence, owner, source status and limitations"
       ],
       "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
+    },
+    {
+      "task": "Programme management, prioritisation and procurement",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
+          "source_id": "S021"
+        }
+      ],
+      "required_context": [
+        "person goal, organisation and delivery context",
+        "scope, actual evidence, owner, source status and limitations"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
+    },
+    {
+      "task": "Inclusive customer experiences and journeys",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
+          "source_id": "S022"
+        }
+      ],
+      "required_context": [
+        "person goal, organisation and delivery context",
+        "scope, actual evidence, owner, source status and limitations"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
+    },
+    {
+      "task": "Regulatory scope, compliance evidence and procurement",
+      "start_with": [
+        {
+          "path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
+          "source_id": "S023"
+        }
+      ],
+      "required_context": [
+        "person goal, organisation and delivery context",
+        "scope, actual evidence, owner, source status and limitations"
+      ],
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers."
     }
   ]
 }
