@@ -43,7 +43,7 @@ class Checks(unittest.TestCase):
   with self.assertRaises(ValueError):e.score(qs,self.chunks,self.texts,lambda q,k:['not-a-chunk'],[5])
  def test_instruction_dependency_boundary(self):
   ids={s["id"] for s in self.inv["sources"]}
-  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023"})
+  self.assertEqual(ids,{f"S{i:03}" for i in range(2,20)} - {"S004"} | {"S021","S022","S023","S024","S025","S026"})
   self.assertFalse(any(x["source_id"]=="S004" for x in self.chunks))
   self.assertIn("AGENTS.md",self.inv["dependency_blobs"])
   self.assertIn("The_Little_Book_of_Accessibility_Skill-Instruction.md",self.inv["dependency_blobs"])
@@ -54,6 +54,9 @@ class Checks(unittest.TestCase):
    ("S021", "programme management prioritise consequence evidence procurement"),
    ("S022", "inclusive customer experiences lifecycle emotional functional POUR satisfaction"),
    ("S023", "accessibility regulation compliance evidence legal jurisdiction applicable requirements"),
+   ("S024", "accessibility assurance four technical assessment layers automated keyboard manual assistive technology"),
+   ("S025", "inclusive research participation co-design meaningful influence recruit design alternatives"),
+   ("S026", "disability data measurement evidence demographic audience estimates denominator overlap"),
   ]
   retriever=e.BM25(self.chunks)
   by_id={c["chunk_id"]:c["source_id"] for c in self.chunks}

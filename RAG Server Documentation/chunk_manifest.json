@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "3805ee32114889ce5a78833a9faeb4c737bcd4ce",
+  "source_revision": "d7a95ffbbae31b3b8a39a856b8843ff6510f31b3",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 635,
-  "source_count": 20,
+  "chunk_count": 671,
+  "source_count": 23,
   "char_count": {
     "min": 18,
-    "median": 414,
-    "max": 5957
+    "median": 454,
+    "max": 6839
   },
-  "chunks_below_min": 309,
+  "chunks_below_min": 312,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 9,
   "frontmatter_keys_seen": [
@@ -66,7 +66,7 @@
     "use_case",
     "version"
   ],
-  "routing_rows": 14,
+  "routing_rows": 17,
   "routing_unresolved": 0,
   "per_source": [
     {
@@ -721,27 +721,160 @@
           "review.approval_status": "not yet approved"
         }
       }
+    },
+    {
+      "source_id": "S024",
+      "path": "Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Accessibility Testing, Evaluation and Assurance",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "assurance guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Accessibility Testing, Evaluation and Assurance",
+          "description": "Plan proportionate technical assessment, experience evaluation and evidence-led release and improvement decisions throughout delivery.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "assurance guidance",
+          "audience": [
+            "programme managers",
+            "delivery teams",
+            "accessibility specialists",
+            "researchers",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "risk-based assessment",
+            "technical conformance",
+            "comparative experience",
+            "evidence",
+            "remediation",
+            "release decisions"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
+    },
+    {
+      "source_id": "S025",
+      "path": "Knowledge Base Documents/Inclusive Research Participation and Co-design.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Inclusive Research, Participation and Co-design",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "research and participation guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Inclusive Research, Participation and Co-design",
+          "description": "Involve affected people throughout ordinary research and design, ensure their participation has influence, and interpret evidence responsibly.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "research and participation guidance",
+          "audience": [
+            "researchers",
+            "designers",
+            "programme managers",
+            "community advisers",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "inclusive recruitment",
+            "co-design",
+            "lived experience",
+            "functional segmentation",
+            "qualitative evidence",
+            "collective personas"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
+    },
+    {
+      "source_id": "S026",
+      "path": "Knowledge Base Documents/Disability Data Measurement and Evidence.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Disability Data, Measurement and Evidence",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "data and evidence guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Disability Data, Measurement and Evidence",
+          "description": "Use proportionate ethical data and meaningful measurements to understand barriers, comparative outcomes, customer reach and organisational progress.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "data and evidence guidance",
+          "audience": [
+            "programme managers",
+            "researchers",
+            "analytics teams",
+            "governance owners",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "data ethics",
+            "functional needs",
+            "demographic estimates",
+            "evidence quality",
+            "outcome measurement",
+            "privacy",
+            "reporting"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "c666c29998ed136c512cd5dd47ecf34e6cc9ab0310e02dcbcbcc9b75575cfdbb",
+      "decoded_sha256": "aa3a4ae5b7d0a69b4ae53534e72a0ce2557bb1084c655220518e217f4627998c",
       "bytes": 749514,
       "records": 249
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "7e3db600614889c2b9b6f7dbeb8531324fe37e64ad2dec91c758a6854f12eaae",
-      "bytes": 747251,
+      "decoded_sha256": "b0fe17757b50f7283f47b4399a91bfb3bc7832148445743ce4906c3039d8698d",
+      "bytes": 749065,
       "records": 242
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "5ba6e4ce2e30abe92c1bbe07f3dd102bd6f24b53e99f084544021071fb20c333",
-      "bytes": 617321,
-      "records": 144
+      "decoded_sha256": "b50b484fc180913e9b0f6d974a5d9e64c9e1400307716913ccdc73183ac0eec8",
+      "bytes": 746888,
+      "records": 167
+    },
+    {
+      "path": "chunks-004.jsonl.gz",
+      "decoded_sha256": "05363916dec511c06ce5ac7ee44af4931f91eab6d22df19d2e5ba7e266316314",
+      "bytes": 77717,
+      "records": 13
     }
   ],
-  "corpus_sha256": "2b793fcf75ac89cd159b310254b21057975390e4c094e647963fbd35de6f9559"
+  "corpus_sha256": "e2ae3292ced03c710177c04a02bea9d51651ef73dd8fcc2a8f90603f90e1e1b7"
 }
