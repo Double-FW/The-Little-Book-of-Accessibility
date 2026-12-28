@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "c1b46ab23da68dc00ba3401fedc9797f6d5efa5f",
-  "source_count": 18,
+  "source_revision": "c617c751f656f210de7d2f238e0951e6e23271a4",
+  "source_count": 17,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
     {
@@ -26,17 +26,6 @@
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
       "git_blob": "30b0a905cd1a55416bf6f4ed3fb98d7231be5a57"
-    },
-    {
-      "id": "S004",
-      "path": "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
-      "kind": "markdown",
-      "authority": "Historical five-level strategic overview; use the current specialist maturity model for assessment",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      },
-      "git_blob": "d9cf243a826549a0173a1e4febd5951c9b10bd86"
     },
     {
       "id": "S005",
@@ -91,7 +80,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "4214da2ac0b15da645fd31c50af8ba6dd91d7eea"
+      "git_blob": "3db31f70fa419ea518fba9532280b03e37a7a10a"
     },
     {
       "id": "S010",
@@ -190,7 +179,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "0088053acfb2f291d401a3df7b0c519c997d5f2f"
+      "git_blob": "c37006fadcf6a116f388b37bdb5f378da3d8af43"
     },
     {
       "id": "S019",
@@ -205,9 +194,9 @@
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "f246a9a1b84cd03f9e67b83fa5f1f0199c222abc",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "84770d9eb44c8d990126ac2d746a79bcef5f2e2e",
-    "huggingface/export-config.json": "f2b92556fa15c90ddc806e98017fc06d37855929"
+    "AGENTS.md": "6fbd73241f50f2037f8f7a20f2adc4a3e740773a",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "924ad1b5d5be3e97a7da4274b892e5a9570a7a9d",
+    "huggingface/export-config.json": "7258e17e2e28f4527724473455350fb11e1dc350"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }
