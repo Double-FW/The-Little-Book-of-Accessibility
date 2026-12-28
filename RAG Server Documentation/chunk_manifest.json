@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "c617c751f656f210de7d2f238e0951e6e23271a4",
+  "source_revision": "3805ee32114889ce5a78833a9faeb4c737bcd4ce",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 597,
-  "source_count": 17,
+  "chunk_count": 635,
+  "source_count": 20,
   "char_count": {
     "min": 18,
-    "median": 373,
-    "max": 4988
+    "median": 414,
+    "max": 5957
   },
-  "chunks_below_min": 306,
+  "chunks_below_min": 309,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 9,
   "frontmatter_keys_seen": [
@@ -66,7 +66,7 @@
     "use_case",
     "version"
   ],
-  "routing_rows": 11,
+  "routing_rows": 14,
   "routing_unresolved": 0,
   "per_source": [
     {
@@ -598,27 +598,150 @@
           "rights": "MIT licence"
         }
       }
+    },
+    {
+      "source_id": "S021",
+      "path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Managing an Accessibility and Inclusion Programme",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "programme management guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Managing an Accessibility and Inclusion Programme",
+          "description": "A practical management guide connecting commitments, priorities, capabilities, delivery, assurance, participation and continuous improvement across employee and customer services.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "programme management guidance",
+          "audience": [
+            "programme managers",
+            "executive sponsors",
+            "service and product owners",
+            "accessibility specialists",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "programme governance",
+            "prioritisation",
+            "delivery and procurement",
+            "comparable experience",
+            "evidence and improvement"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
+    },
+    {
+      "source_id": "S022",
+      "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "A Strategic Approach to Inclusive Customer Experiences",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "strategic guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "A Strategic Approach to Inclusive Customer Experiences",
+          "description": "Connect brand promises, the customer lifecycle, channel handoffs, fair choice, adaptable interaction and comparable experience outcomes.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "strategic guidance",
+          "audience": [
+            "customer experience leaders",
+            "marketing and brand teams",
+            "product and service owners",
+            "operations and accessibility teams",
+            "researchers and AI systems"
+          ],
+          "topics": [
+            "customer lifecycle",
+            "brand experience",
+            "fair trading",
+            "comparable experience",
+            "agentic customer service"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
+    },
+    {
+      "source_id": "S023",
+      "path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [],
+      "metadata": {
+        "title": "Understanding Accessibility Regulation, Compliance and Evidence",
+        "status": "draft",
+        "approval_status": "not yet approved",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "regulatory programme management guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Understanding Accessibility Regulation, Compliance and Evidence",
+          "description": "A Double FW practitioner guide for routing regulatory questions, establishing authority and scope, managing delivery evidence and preparing bounded conclusions for authorised review.",
+          "status": "draft",
+          "language": "en-GB",
+          "document_type": "regulatory programme management guidance",
+          "audience": [
+            "accessibility programme managers",
+            "compliance and policy teams",
+            "service and procurement owners",
+            "QA and research specialists",
+            "AI and retrieval systems"
+          ],
+          "topics": [
+            "regulatory applicability",
+            "authority and standards",
+            "conformance evidence",
+            "functional performance",
+            "reporting and correction"
+          ],
+          "license": "MIT",
+          "review.approval_status": "not yet approved"
+        }
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "3e282d39c489eb0089c77ac53baaff704904e0a64cef972d53087143c89137a0",
+      "decoded_sha256": "c666c29998ed136c512cd5dd47ecf34e6cc9ab0310e02dcbcbcc9b75575cfdbb",
       "bytes": 749514,
       "records": 249
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "a4b12dd743271c2e49052ce9d3583ae525ff6731c15fec77e98912434807cedf",
-      "bytes": 748526,
-      "records": 243
+      "decoded_sha256": "7e3db600614889c2b9b6f7dbeb8531324fe37e64ad2dec91c758a6854f12eaae",
+      "bytes": 747251,
+      "records": 242
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "bda7079492fdf7e7fc46f383a3febc5fd1b7448fe7c7b0ea8da6c5fcc69d988e",
-      "bytes": 415975,
-      "records": 105
+      "decoded_sha256": "5ba6e4ce2e30abe92c1bbe07f3dd102bd6f24b53e99f084544021071fb20c333",
+      "bytes": 617321,
+      "records": 144
     }
   ],
-  "corpus_sha256": "e030d3a2880bc008952e3b1410e5202e8259f2edebb14410f37a0e6c0c2883cb"
+  "corpus_sha256": "2b793fcf75ac89cd159b310254b21057975390e4c094e647963fbd35de6f9559"
 }

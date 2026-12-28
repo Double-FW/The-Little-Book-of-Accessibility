@@ -23,3 +23,15 @@ Source revision `c617c751f656f210de7d2f238e0951e6e23271a4`: 17 sources, 597 chun
 | Lexical fusion | 16/28 / 16/28 | 9/10 / 9/10 | 0.465278 |
 
 All original v2 development floors pass. The v1 development floor of 16 top-five chunk hits passes. No decision-producing adapter or actual answer generation was exercised. These are offline retrieval results, not evidence of live deployment or actual user experience.
+
+## Phase 1 batch 2 checkpoint
+
+Source revision `3805ee32114889ce5a78833a9faeb4c737bcd4ce`: 20 selected sources and 635 chunks. S021–S023 introduce draft programme management, customer experience and regulatory evidence guides. The previous development and challenge cases and floors are unchanged. The expanded corpus is different; this checkpoint does not establish a general retrieval improvement.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.442857 |
+| Fielded lexical | 14/28 / 14/28 | 7/10 / 7/10 | 0.444827 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.468254 |
+
+All existing development floors pass. Challenge results for fielded lexical and lexical fusion each fell by one hit relative to the preceding checkpoint; no challenge tuning was performed. Three additional source-discovery smoke queries are tested separately (all three pass); they do not demonstrate answer correctness or complete evidence retrieval. No decision-producing adapter, live RAG/MCP service or Hugging Face publication was exercised.
