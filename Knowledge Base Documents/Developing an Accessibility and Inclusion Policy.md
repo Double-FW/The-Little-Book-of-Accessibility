@@ -154,7 +154,11 @@ A policy needs a practical way to understand whether it is working. Agree the de
 - Treat a clean scan, a supplier claim, a maturity score, a lack of complaints or positive satisfaction as limited evidence, not proof of compliance or inclusion.
 - Review after material legal, organisational, service, supplier or technology changes, as well as at the locally agreed interval.
 
-Use the [AI Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) as a draft assessment and improvement aid, not certification. The Little Book's [AI-readiness maturity guide](AI%E2%80%91Readiness%20Maturity%20Model%20for%20Disability%20Inclusion.md) adds principles and regulatory context. Missing evidence is not a pass; more AI deployment does not automatically indicate maturity.
+### AI readiness maturity assessment and public claims
+
+Use the [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) as a draft assessment and improvement aid. A high AI readiness maturity rating is not certification or proof that AI is safe or inclusive. Route public or regulator-facing claims to the authorised human for review. Use the current specialist model for its level names, assessment criteria and scoring method. The Little Book does not contain the specialist model; retrieve its current revision before answering detailed questions. Missing evidence is not a pass; more AI deployment does not automatically indicate maturity.
+
+### Ethical evidence and participation
 
 Use [Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) to plan accessible participation, data minimisation, privacy and human accountability. Identify the appropriate legal basis and safeguards with the responsible people. Do not infer disability or needs from behaviour or assistive technology, require disclosure to access support, or publish identifiable research data. Small aggregates may still identify people.
 

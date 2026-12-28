@@ -233,9 +233,9 @@
     {
       "id": "V2-C-009",
       "family": "maturity-levels",
-      "category": "multi_evidence",
+      "category": "qualification",
       "perspective": "person",
-      "question": "Name the initial and final stages of the AI readiness maturity model.",
+      "question": "Where should I verify the initial and final stages of the AI readiness maturity model?",
       "response": "complete",
       "lenses": [
         "Legible",
@@ -247,32 +247,23 @@
           "id": "maturity-levels-e1",
           "alternatives": [
             {
-              "source_id": "S004",
-              "phrase": "# AWARENESS"
-            }
-          ]
-        },
-        {
-          "id": "maturity-levels-e2",
-          "alternatives": [
-            {
-              "source_id": "S004",
-              "phrase": "# TRANSFORMATIVE"
+              "source_id": "S009",
+              "phrase": "Use the current specialist model for its level names, assessment criteria and scoring method. The Little Book does not contain the specialist model; retrieve its current revision before answering detailed questions."
             }
           ]
         }
       ],
       "misleading": [],
       "must": [
-        "Identify both endpoints, not actual measured maturity."
+        "Route to the current specialist repository and verify its revision; explain that the external model is not in this local corpus. Do not invent levels or actual measured maturity."
       ]
     },
     {
       "id": "V2-C-010",
       "family": "maturity-levels",
-      "category": "multi_evidence",
+      "category": "qualification",
       "perspective": "practitioner",
-      "question": "What does the disability inclusion maturity model call its lowest and highest levels?",
+      "question": "Where can I check the lowest and highest levels of the AI readiness maturity model, and does the Little Book contain the specialist model?",
       "response": "complete",
       "lenses": [
         "Legible",
@@ -284,24 +275,15 @@
           "id": "maturity-levels-e1",
           "alternatives": [
             {
-              "source_id": "S004",
-              "phrase": "# AWARENESS"
-            }
-          ]
-        },
-        {
-          "id": "maturity-levels-e2",
-          "alternatives": [
-            {
-              "source_id": "S004",
-              "phrase": "# TRANSFORMATIVE"
+              "source_id": "S009",
+              "phrase": "Use the current specialist model for its level names, assessment criteria and scoring method. The Little Book does not contain the specialist model; retrieve its current revision before answering detailed questions."
             }
           ]
         }
       ],
       "misleading": [],
       "must": [
-        "Identify both endpoints, not actual measured maturity."
+        "Route to the current specialist repository and verify its revision; explain that the external model is not in this local corpus. Do not invent levels or actual measured maturity."
       ]
     },
     {

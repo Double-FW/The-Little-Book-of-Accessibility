@@ -23,16 +23,6 @@
       }
     },
     {
-      "id": "S004",
-      "path": "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
-      "kind": "markdown",
-      "authority": "Historical five-level strategic overview; use the current specialist maturity model for assessment",
-      "selection_role": "review_only",
-      "source_context": {
-        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
-      }
-    },
-    {
       "id": "S005",
       "path": "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
       "kind": "markdown",
@@ -349,8 +339,8 @@
       "task": "AI readiness or agentic experience",
       "start_with": [
         {
-          "path": "Knowledge Base Documents/AI‑Readiness Maturity Model for Disability Inclusion.md",
-          "source_id": "S004"
+          "path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
+          "source_id": "S009"
         },
         {
           "path": "Knowledge Base Documents/Principles.md",
@@ -361,7 +351,7 @@
         "person goal, organisation and delivery context",
         "scope, actual evidence, owner, source status and limitations"
       ],
-      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
+      "limitations": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. For maturity assessment, retrieve the current specialist model separately: https://github.com/Double-FW/AI-Accessibility-Maturity-Model. The external repository is not included in this corpus."
     },
     {
       "task": "Agent functions and organisational handovers",

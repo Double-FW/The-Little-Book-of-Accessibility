@@ -30,7 +30,7 @@ Disabled people are not a homogeneous group. Do not infer disability, diagnosis,
 
 ## Task-based source routing
 
-Retrieve the smallest relevant set, then add sources as the question requires. Read the relevant section and its parent context, examples and evidence limits. The links are repository-relative and source status must be preserved.
+Retrieve the smallest relevant set, then add sources as the question requires. Read the relevant section and its parent context, examples and evidence limits. Local links are repository-relative; labelled specialist links point to external Double FW guidance and require separate retrieval. Preserve source status.
 
 | Task | Start with |
 | --- | --- |
@@ -42,7 +42,7 @@ Retrieve the smallest relevant set, then add sources as the question requires. R
 | Employee experience, HR, procurement and comparable work | [A Strategic Approach to Inclusive Employment](Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) |
 | Design, content, creative and design systems | [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md); [Inclusive Design Management](Knowledge%20Base%20Documents/Inclusive_Design_Management.md) |
 | Cognitive, mobile or multimodal interaction | [Cognitive Design Principles](Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md); [Mobile First UX guidance](Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md); [Multimodal guidance](Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md) |
-| AI readiness or agentic experience | [AI-Readiness Maturity Model](Knowledge%20Base%20Documents/AI%E2%80%91Readiness%20Maturity%20Model%20for%20Disability%20Inclusion.md); [Principles](Knowledge%20Base%20Documents/Principles.md) |
+| AI readiness or agentic experience | [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) (specialist external repository; verify current revision and status); [Developing a policy](Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md); [Principles](Knowledge%20Base%20Documents/Principles.md) |
 | Agent functions and organisational handovers | [Organisational Agent and Workflow Governance Map](Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md) |
 | Locate a book lesson or remaining coverage gap | [Lesson Coverage Map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) |
 | Detailed skill and answer workflow | [Skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md), which remain pending owner approval |

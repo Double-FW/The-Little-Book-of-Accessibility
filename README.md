@@ -171,7 +171,7 @@ This catalogue links to the current guidance and the main book. The essay withou
 | [Developing an Accessibility and Inclusion Policy](Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md) | Translate values, commitments and duties into a reviewable, accountable policy. |
 | [Culture eats compliance for breakfast](Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md) | Embedding inclusive practice through culture, change management and a supported champions network. |
 | [Enterprise Accessibility Proactive Strategy Using POURS.md](Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md) | Enterprise strategy built around Perceivable, Operable, Understandable, Robust, and Satisfaction outcomes. |
-| [AI‑Readiness Maturity Model for Disability Inclusion.md](Knowledge%20Base%20Documents/AI%E2%80%91Readiness%20Maturity%20Model%20for%20Disability%20Inclusion.md) | Five-level maturity model across leadership, data, accessibility, people, technology, and safeguards. |
+| [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) (external Double FW guidance) | Current specialist assessment method; draft for practitioner pilot, not certification. |
 | [Business Case for Accessibility and Inclusion](Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md) | Strategic opportunities, commitments, culture, ESG and inclusion analytics. |
 
 ### Design strategy and practice
@@ -200,7 +200,7 @@ Do not retrieve the entire collection for every task. Start with one foundationa
 | Project planning and delivery | `Inclusive_Design_Management.md` | Task-specific product guidance |
 | Cognitive accessibility | `Cognitive Design Principles.md` | Mobile or Multimodal UX guidance |
 | Mobile design or testing | `Mobile First Accessibility UX Design Requirements and Testing Approaches.md` | Multimodal UX guidance |
-| AI governance and disability inclusion | `AI‑Readiness Maturity Model for Disability Inclusion.md` | Business Case and principles guidance |
+| AI governance and disability inclusion | [AI-Ready Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) | Business Case and principles guidance |
 | Workforce or HR | `A Strategic Approach to Inclusive Employment.md` | Business Case and policy guidance where relevant |
 | Champions network | `Culture Eats Compliance for Breakfast.md` | Business Case and maturity material |
 
