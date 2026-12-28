@@ -95,3 +95,15 @@ Source revision `31cdf24ae3f0ef28c24c9e5821a7b085982d5618`: 28 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.477679 |
 
 All existing development floors pass, with BM25 development hit@5 down by one and all three development reciprocal ranks slightly lower. The original development benchmark also drops from 17/28 to 16/28. Challenge top-five hits are unchanged; BM25 challenge top-ten hits remain 9/10. No challenge tuning, evidence-label change or threshold reduction. These are limited offline retrieval checks, not proof of answer quality or general retrieval improvement. All 15 source-discovery queries, RAG freshness/inventory/chunk checks, 23 RAG unit tests and 17 root unit tests (16 export/publishing tests with mocked publication plus the new relative-link/anchor regression test) passed. No live deployment or Hugging Face publication.
+
+## Phase 3 supporting evidence checkpoint
+
+Source revision `d2704e20bec23468560fa1c4a7e04ef8172eae2e`: 28 selected sources and 786 chunks (same source IDs). All 26 knowledge-base documents have an explicit source-scope or editorial note. The [evidence review](../Evidence_Review.md) records 43 Double FW repositories, 291 distinct per-document repository URLs, 26 historical revision combinations, 53 external URLs attempted and 13 differences/limitations for inspection. It is excluded from retrievable guidance and the HF allowlist. Direct external source access was limited for 15 URLs; the review is not a full-text or legal audit.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 16/28 / 16/28 | 8/10 / 8/10 | 0.416369 |
+| Fielded lexical | 15/28 / 15/28 | 8/10 / 8/10 | 0.435502 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.458036 |
+
+All existing floors pass, unchanged questions and labels. Development and challenge top-five hit counts are unchanged from Phase 2; reciprocal ranks vary (development MRR slightly lower for all three). BM25 challenge top-ten hits remain 9/10. No thresholds reduced, no challenge tuning, no general retrieval improvement claimed. RAG freshness, integrity and all 23 RAG unit tests, 15 source-discovery queries and 17 root unit tests (including relative-link checks and simulated Hugging Face publishing) passed. No live RAG/MCP or HF publication was exercised.

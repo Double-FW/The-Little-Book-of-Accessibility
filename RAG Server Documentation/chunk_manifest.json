@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "31cdf24ae3f0ef28c24c9e5821a7b085982d5618",
+  "source_revision": "d2704e20bec23468560fa1c4a7e04ef8172eae2e",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 760,
+  "chunk_count": 786,
   "source_count": 28,
   "char_count": {
     "min": 18,
-    "median": 565,
+    "median": 580,
     "max": 8658
   },
-  "chunks_below_min": 310,
+  "chunks_below_min": 311,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 9,
   "frontmatter_keys_seen": [
@@ -72,7 +72,7 @@
     {
       "source_id": "S002",
       "path": "Knowledge Base Documents/A Designed Experience for Everyone.md",
-      "chunks": 3,
+      "chunks": 4,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -98,7 +98,7 @@
     {
       "source_id": "S003",
       "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md",
-      "chunks": 18,
+      "chunks": 19,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -140,7 +140,7 @@
     {
       "source_id": "S005",
       "path": "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
-      "chunks": 11,
+      "chunks": 12,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -176,7 +176,7 @@
     {
       "source_id": "S006",
       "path": "Knowledge Base Documents/Cognitive Design Principles.md",
-      "chunks": 11,
+      "chunks": 12,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -202,7 +202,7 @@
     {
       "source_id": "S007",
       "path": "Knowledge Base Documents/Culture Eats Compliance for Breakfast.md",
-      "chunks": 11,
+      "chunks": 12,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -243,7 +243,7 @@
     {
       "source_id": "S008",
       "path": "Knowledge Base Documents/Design_Strategy.md",
-      "chunks": 91,
+      "chunks": 92,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -269,7 +269,7 @@
     {
       "source_id": "S009",
       "path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
-      "chunks": 21,
+      "chunks": 22,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -310,7 +310,7 @@
     {
       "source_id": "S010",
       "path": "Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md",
-      "chunks": 34,
+      "chunks": 35,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -336,7 +336,7 @@
     {
       "source_id": "S011",
       "path": "Knowledge Base Documents/Inclusive_Design_Management.md",
-      "chunks": 61,
+      "chunks": 62,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -362,7 +362,7 @@
     {
       "source_id": "S012",
       "path": "Knowledge Base Documents/Inclusive_Design_Thinking.md",
-      "chunks": 88,
+      "chunks": 89,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -388,7 +388,7 @@
     {
       "source_id": "S013",
       "path": "Knowledge Base Documents/Little Book Lesson Coverage Map.md",
-      "chunks": 3,
+      "chunks": 4,
       "frontmatter_present": true,
       "metadata_gaps": [
         "approval_status"
@@ -416,7 +416,7 @@
     {
       "source_id": "S014",
       "path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
-      "chunks": 43,
+      "chunks": 44,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -442,7 +442,7 @@
     {
       "source_id": "S015",
       "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
-      "chunks": 86,
+      "chunks": 87,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -468,7 +468,7 @@
     {
       "source_id": "S016",
       "path": "Knowledge Base Documents/Principles.md",
-      "chunks": 10,
+      "chunks": 11,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -510,7 +510,7 @@
     {
       "source_id": "S017",
       "path": "Knowledge Base Documents/Who gets to decide what accessibility is for?",
-      "chunks": 5,
+      "chunks": 6,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -602,7 +602,7 @@
     {
       "source_id": "S021",
       "path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -643,7 +643,7 @@
     {
       "source_id": "S022",
       "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -684,7 +684,7 @@
     {
       "source_id": "S023",
       "path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
-      "chunks": 14,
+      "chunks": 15,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -725,7 +725,7 @@
     {
       "source_id": "S024",
       "path": "Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md",
-      "chunks": 11,
+      "chunks": 12,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -767,7 +767,7 @@
     {
       "source_id": "S025",
       "path": "Knowledge Base Documents/Inclusive Research Participation and Co-design.md",
-      "chunks": 13,
+      "chunks": 14,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -809,7 +809,7 @@
     {
       "source_id": "S026",
       "path": "Knowledge Base Documents/Disability Data Measurement and Evidence.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -852,7 +852,7 @@
     {
       "source_id": "S027",
       "path": "Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -895,7 +895,7 @@
     {
       "source_id": "S028",
       "path": "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -939,7 +939,7 @@
     {
       "source_id": "S029",
       "path": "Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -985,7 +985,7 @@
     {
       "source_id": "S030",
       "path": "Knowledge Base Documents/Inclusive Organisational Corporate Communications.md",
-      "chunks": 14,
+      "chunks": 15,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -1031,7 +1031,7 @@
     {
       "source_id": "S031",
       "path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
-      "chunks": 29,
+      "chunks": 30,
       "frontmatter_present": true,
       "metadata_gaps": [],
       "metadata": {
@@ -1078,28 +1078,34 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "8afaffd70d504d775802485346e7378add1c3a3c53c06740a243eb5f98fe6f99",
-      "bytes": 748817,
-      "records": 238
+      "decoded_sha256": "6256b8d6a756ddede3be3bab21ca33759871321b3351544e7ed1821b7c667930",
+      "bytes": 749825,
+      "records": 232
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "194f00ff318714d246aab47e639edc4624dd7b21b88293b2e033c6b85a607ae9",
-      "bytes": 742715,
-      "records": 250
+      "decoded_sha256": "e4567e0f6984da9f4e50700b14274b2289a23c2235794c2026f5a614855c7d70",
+      "bytes": 745226,
+      "records": 262
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "c52fa268a23eecb73bd1310265d3b9c8c3781361eef0066c935fb5650629b0a9",
-      "bytes": 748883,
+      "decoded_sha256": "7cfd597678fc16c80bc45e25314d51a2228b8367636b8629f0553ec5cad8fd38",
+      "bytes": 746625,
       "records": 164
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "d92fc427f87c0c60f6eb1e844855828042220a4afadf62933b99621806a4585e",
-      "bytes": 656312,
-      "records": 108
+      "decoded_sha256": "393a955164a2ec958ec824054915861ec6434d300313e52982af97a0dc4b3e42",
+      "bytes": 749883,
+      "records": 127
+    },
+    {
+      "path": "chunks-005.jsonl.gz",
+      "decoded_sha256": "1150db23371a9d1882513c901be865678276ef2999298d4669ad666c5c598809",
+      "bytes": 5155,
+      "records": 1
     }
   ],
-  "corpus_sha256": "66ae08bfe39e27f1f38f6343ecdddfc7cda6f140fa7a027584366d50ef3c9087"
+  "corpus_sha256": "a453aa53b8a57bfbdeee3a3e4b51075271a7f9f47bf1098011cd182a414043ff"
 }
