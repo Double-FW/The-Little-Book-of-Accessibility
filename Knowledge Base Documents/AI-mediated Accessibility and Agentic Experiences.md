@@ -132,3 +132,5 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 - [LGIR-S-Agentic-Experience-Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/tree/f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f) — reviewed revision `f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f`.
 - [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
 - [VR_XR_and_AR_Accessibility](https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/c56ed6a28260ff2712495a93a3e8c03c33076728) — reviewed revision `c56ed6a28260ff2712495a93a3e8c03c33076728`.
+
+For the semantic representation, provenance, authorised reuse and machine/human pathway checks that underpin agent-mediated access, see [Structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability).

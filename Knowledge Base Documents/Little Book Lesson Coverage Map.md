@@ -14,7 +14,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | Book lesson | Current guidance | Coverage |
 | --- | --- | --- |
 | 1. Emotion and function | [Principles: emotional lens](Principles.md#2-brand-experience-the-emotional-lens) | Covered |
-| 2. Language and otherness | [Design strategy: inclusive language](Design_Strategy.md#inclusive-language-and-tone) | Partial: explicitly address othering while naming disabled people and barriers. |
+| 2. Language and otherness | [Design strategy: language, disability and otherness](Design_Strategy.md#language-disability-and-otherness) | Covered |
 | 3. Inclusion in strategy | [Business case: commitments](Business%20Case%20for%20Accessibility%20and%20Inclusion.md#from-values-to-executive-commitments) | Covered |
 | 4. Games, media and social currency | [Cultural participation and social currency](Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md#1-access-to-culture-includes-the-opportunity-to-belong-and-contribute) | Covered |
 | 5. Early, continuous inclusion | [Inclusive design lifecycle](Inclusive_Design_Thinking.md#work-across-the-whole-design-lifecycle) | Covered |
@@ -37,7 +37,7 @@ Use this map to find guidance related to each numbered lesson in [The Little Boo
 | 22. Continuing ambition | [Policy: evidence and improvement](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#8-plan-evidence-data-ethics-and-improvement) | Covered |
 | 23. Audit timing and limits | [Assurance: plan assessment throughout delivery](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md#2-plan-assessment-throughout-delivery) | Covered |
 | 24. Components and design systems | [Reusable systems](Inclusive_Design_Thinking.md#reusable-design-systems-and-complete-journeys) | Covered |
-| 25. Structured content and interoperability | [Multimodal: structure](Multimodal_Digital_Product_and_Service_Design_Guidance.md#preserve-structure-independently-of-layout) | Partial: distinguish machine access from rights, privacy and unsupported search claims. |
+| 25. Structured content and interoperability | [Multimodal: structured content and machine interoperability](Multimodal_Digital_Product_and_Service_Design_Guidance.md#structured-content-and-machine-interoperability) | Covered |
 | 26. Employment equivalence | [Inclusive employment](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md#8-evaluate-comparable-work-not-just-conformance) | Covered |
 | 27. Policies and statements | [Policy distinctions](Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md#1-understand-what-a-policy-needs-to-do) | Covered |
 | 28. Competing priorities | [Design management: recovery planning](Inclusive_Design_Management.md#documentation-and-recovery-planning) | Covered |

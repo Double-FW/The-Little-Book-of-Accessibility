@@ -59,3 +59,15 @@ Source revision `dd86116b77725fd351b141dfa079c105f95f3b40`: 26 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.483333 |
 
 All previous development floors pass. Fielded lexical challenge hit@5 recovers from 6/10 to 8/10; BM25 and fusion challenge top-five counts are unchanged. BM25 development and challenge reciprocal rank decrease slightly; BM25 challenge top-ten evidence remains 9/10. No tuning against challenge results or threshold change. Nine source-discovery queries pass, including the three new guides. These are offline retrieval results, not proof of improved general retrieval, complete evidence, answer quality or a live deployment. No decision-producing adapter or HF publication was exercised.
+
+## Phase 1 batch 5 checkpoint
+
+Source revision `e744ed67e7980933038b8988244c881799b506c8`: 27 selected sources and 731 chunks. S030 introduces draft corporate communications guidance; S008 and S015 retain their IDs with language/otherness and structured-content/interoperability extensions. The existing development/challenge cases and floors are unchanged.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.442857 |
+| Fielded lexical | 15/28 / 15/28 | 7/10 / 7/10 | 0.423313 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.441667 |
+
+All prior development floors pass, with 12 source-discovery queries passing, including checks for the two exact extended heading paths. Fielded lexical development hit@5 increases by one; its challenge hit@5 decreases by one. Fielded and fusion reciprocal ranks decline; BM25 challenge top-ten evidence remains 9/10. Documented without tuning against challenge or changing thresholds. Offline retrieval is not answer quality or a live deployment. No decision-producing adapter or Hugging Face publication was exercised.

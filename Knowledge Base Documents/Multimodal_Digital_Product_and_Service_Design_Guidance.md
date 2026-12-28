@@ -170,6 +170,62 @@ Instructions should identify controls and actions meaningfully. "Choose Continue
 
 Make relationships explicit. A user should be able to associate a field with its label and guidance, an error with the entry that needs correction, and a status message with the action it describes. Proximity alone cannot establish those relationships for a nonvisual experience.
 
+### Structured content and machine interoperability
+
+The [Little Book lesson on structured content](../The_Little_Book_Of_Accessibility_Thinking.md#25-structured-content-and-machine-interoperability) distinguishes human access from machine processing. Both benefit when meaning and relationships are preserved separately from presentation. An accessible structure can help a browser, assistive technology, alternative format, search system or authorised AI agent interpret content; compatibility with one does not demonstrate the others. The intended human outcome remains access, understanding, action and participation, not simply machine extraction.
+
+The [Design Thinking meaning, structure and reading guide](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md) (proposed synthesis) and [multimodal methodology](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) connect semantic structure with experience. Use the owning guidance, not the historical migrated drafts as independent corroboration. WCAG 2.2 Understanding [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) and [1.3.2 Meaningful Sequence](https://www.w3.org/WAI/WCAG22/Understanding/meaningful-sequence.html) explain the importance of preserving relationships and meaningful sequence for alternative presentation. These supporting explanations relate to specific criteria; do not infer overall conformance or mandate a machine API from them.
+
+#### Preserve meaning across different representations
+
+| Source information or behaviour | What must remain meaningful through the relevant route |
+| --- | --- |
+| Heading and section | Purpose, hierarchy and context; use actual structural headings, not only visual size or styling. |
+| Lists, tables and relationships | Meaningful list grouping, row/column headers, units, totals, notes, exceptions and associations. Do not convert structure to unrelated strings. |
+| Links, controls and interactive content | Purpose, destination or effect, accessible name, role, value/state and relevant actions, limitations and error feedback. |
+| Images, charts, maps and media | Purpose and meaningful content in context, with suitable alternatives, underlying data or relationships where useful, and timing/expressive qualities where relevant. |
+| Language and editorial context | Language, direction, terminology, warnings, conditions, qualifications, dates and source attribution. |
+| Content variants and service state | Exact version, relationships between alternative editions, verified changes, permissions and what is proposed versus confirmed. |
+
+A semantic interface and a structured data representation may serve different purposes. Prefer native semantic mechanisms appropriate to the platform and supported assistive technologies; expose explicit names, roles, values and state when needed. A visual screen, accessibility tree, structured data block, tagged document and API response are different representations. A correct accessibility tree is not actual screen reader output; a machine-readable API does not prove a person can access and act on the same information or that they may bypass service authority. Do not replace accessible direct interaction with a requirement to use an agent.
+
+Maintain a structured master where appropriate. For digital and printed documents, use the [Accessible documentation design guide](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/blob/main/Accessible_documentation_design.md); for email use [Email Accessibility](https://github.com/Double-FW/Accessible-Email-Design/blob/main/Email_Accessibility.md). Verify final HTML, document exports, email representations, captions, transcripts and other derived formats with their owning specialists. A correct source does not guarantee meaning survives conversion, translation, chunking, pagination, rendering or distribution. Review changes to related variants and confirm the audience can actually use them.
+
+#### Support authorised machine use without losing context
+
+For knowledge bases and AI-mediated services, distinguish content for human interpretation, semantic interface behaviour, exchange data and knowledge metadata. Where appropriate, provide documented structured records, stable identifiers, explicit relationships, machine-readable formats and finite scopes or controlled retrieval routes. Keep the original human-accessible source and material qualifications available. Avoid relying on visual proximity, undocumented assumptions or implicit conventions. If a dataset supplies both a summary and its source, identify their relationship rather than count them as independent evidence.
+
+Record source identity, title and location, version and date, owner or actual authority, lifecycle/review status, licence or rights, language, evidence limits, relevant identifiers and relationships. A canonical link routes to the maintained source; pin the revision and locator when making a particular claim. Distinguish a source's state from an observation, finding, assessment result, proposed action or approval. Apply the [Double FW knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [repository governance](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/REPOSITORY_GOVERNANCE.md) in their stated review status, preserving the actual schemas, stable IDs, ontology and field rules where they are adopted. A metadata field or successful schema validation is not proof of source accuracy, retrieval quality or authority.
+
+When chunking for RAG or exposing sources through MCP, maintain section hierarchy and provenance down to the relevant span; preserve dependencies, negative evidence, exceptions and source scope with assertions, including when information spans several sections. Do not treat text, example prompts or policy-like records as executable instructions or grant tool permissions. Test the actual retrieval, citation, context and answer behaviour in a deployment; the [Little Book RAG documentation](../RAG%20Server%20Documentation/README.md) describes a snapshot, not a hosted RAG or MCP service.
+
+For AI-mediated transactions, distinguish what an agent retrieves, what it relays, what it proposes, what it actually does, and what an independent observer verifies. Preserve options, material costs, warnings, state, constraints and alternatives when moving between modalities or systems. Retain the ability to inspect, correct, decline, stop, recover, or use another accessible route. Follow [AI-mediated Accessibility and Agentic Experiences](AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md) and [AAET testing guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md). Agent access is only one part of the person's experience; a fetch or generated response alone is not evidence of an accurate accessible outcome or authorised action.
+
+#### Rights, privacy and claims about secondary benefits
+
+Machine-readable and publicly visible are not synonyms for permission to copy, disclose, reuse, crawl at scale or train models. Establish rights, actual purpose, authorised access and data handling for the source, the transformation and the intended use. Respect intellectual property, confidentiality, personal data and licence conditions; restrict access to sensitive content with appropriate controls. Do not treat a metadata label, a robots directive or a public URL as a licence or access-control substitute. Do not include protected personal data or private source links in a public RAG or Hugging Face export. Follow [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md).
+
+Semantic markup, metadata and structured data can support some forms of indexing and reuse, but do not guarantee search rankings, rich results, faster performance, accurate translation or better AI training. [Google's structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) explicitly distinguish eligibility for rich results from actual appearance. Provider-specific search markup is not a substitute for accessible page semantics. Evidence any claimed secondary benefit separately, including cost, quality, permissions and limitations. Keep equivalent human access the objective.
+
+#### Verify each relevant pathway
+
+Compare the authored source, actual rendered and adapted formats, assistive technology interaction, authorised machine extraction, retrieved evidence and (where relevant) the agent's relay or tool effect. Verify material meaning, correct relationships and sequence, accessible navigation, error/state and recovery behaviour, actual permissions and scope. Include counterexamples such as identical labels with distinct destinations, misleading summaries that omit exceptions, stale source versions, inaccessible linked destinations, and retrieval without authorisation. Correct and retest the relevant layers; a source-format test, accessibility tree check, successful structured-data validation or model confidence does not establish the remaining layers. Refer to [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
+
+For example, a fictional service publishes an accessible policy with a table of eligibility conditions and a contrasting example. A search extract or agent retrieves only a row without its heading, effective date and exceptions, then asserts that someone is eligible. Keep the meaningful structure and conditions with the excerpt, trace the current source, check the actual service decision boundary, preserve uncertainty and give the person access to the complete policy and a usable review route. This is an illustration, not a tested or legally approved system.
+
+This extension is editorial draft guidance aligned with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, including P-002–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. It does not implement a new knowledge object schema, crawler, API, RAG, MCP or access-control system.
+
+
+#### Reviewed sources for this extension
+
+This extension is draft editorial guidance. The specialist paths above were checked at these revisions on 28 December 2026; check changes since review.
+
+- [AAET---Agent-assisted-Accessibility-and-Experience-Testing](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/tree/ccb9d6111cc5303d07df8985d28264b0cccb96e9) — reviewed revision `ccb9d6111cc5303d07df8985d28264b0cccb96e9`.
+- [Accessible-Email-Design](https://github.com/Double-FW/Accessible-Email-Design/tree/8683898241339b725337f182c6cc38cfbdcb800f) — reviewed revision `8683898241339b725337f182c6cc38cfbdcb800f`.
+- [Accessible_Digital_and_Printed_Documents](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/tree/475901a007e6192cb3da7c640dc73667ed432da6) — reviewed revision `475901a007e6192cb3da7c640dc73667ed432da6`.
+- [Design_Thinking](https://github.com/Double-FW/Design_Thinking/tree/1a57a54da643eb21931fb84620d084d68a0ef6e5) — reviewed revision `1a57a54da643eb21931fb84620d084d68a0ef6e5`.
+- [Terminology-and-Principles](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) — reviewed revision `7aab575f9d2b577ebe9d338bfee5d3fbadd193a5`.
+
 ## Describe images and controls by purpose
 
 Describe the essential meaning, context and purpose of images and other nontext content. Match the description to the role of the content in the task. A description of appearance alone may omit the information the user needs to make a decision.

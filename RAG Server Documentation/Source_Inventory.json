@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "dd86116b77725fd351b141dfa079c105f95f3b40",
-  "source_count": 26,
+  "source_revision": "e744ed67e7980933038b8988244c881799b506c8",
+  "source_count": 27,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
     {
@@ -69,7 +69,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "ae68b1b9c4704ebb5bc0371a23f51fe50c3aaeff"
+      "git_blob": "b128556d4214cf76a0eb3c67e8fe88a354e3d93a"
     },
     {
       "id": "S009",
@@ -124,7 +124,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "1b4fa500784af4aca98a10307c7ccd38d4dc7a8c"
+      "git_blob": "74dbfa8e47f57e90e3e61a3908b08c2fd3c7006f"
     },
     {
       "id": "S014",
@@ -146,7 +146,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "e73e19a56a73b72468bef57ef31cc51886d2b0c9"
+      "git_blob": "a25ea78165a3e66ef3a5fa601059ef39aa9bc1bf"
     },
     {
       "id": "S016",
@@ -179,7 +179,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "7bdd0975ad28b2445aefd780bb229a3f1e293bdf"
+      "git_blob": "63148afa3ca0f850f629df533b5f47afc0af93fe"
     },
     {
       "id": "S019",
@@ -212,7 +212,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
       },
-      "git_blob": "b030a9063a8390db49392ea2bc4e07f49af15bf5"
+      "git_blob": "ea1972a00dc9f81d3b84bf584c5551e89728a528"
     },
     {
       "id": "S023",
@@ -267,7 +267,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment."
       },
-      "git_blob": "bdba223e3bd3f7c7791653064b6dd4c11d3e9929"
+      "git_blob": "8686154f4ab90caabc00398081768c5429d4c79a"
     },
     {
       "id": "S028",
@@ -278,7 +278,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission."
       },
-      "git_blob": "1a4195c5fdb67a660cec1df2ec502dd5581bfa3c"
+      "git_blob": "1d61950c430eb41dd6342cf28d605176c7468eeb"
     },
     {
       "id": "S029",
@@ -289,13 +289,24 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination."
       },
-      "git_blob": "cc1b7e765bb66749bea1da2b8fa06dca8536dcbc"
+      "git_blob": "a18186c9e4f76fe2fd59af635d54d2c2a9011c5b"
+    },
+    {
+      "id": "S030",
+      "path": "Knowledge Base Documents/Inclusive Organisational Corporate Communications.md",
+      "kind": "markdown",
+      "authority": "Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment.",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment."
+      },
+      "git_blob": "51bef2ce8e7e90d149c88acc3196175df4be0c5f"
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "ae3f3ae095d1b08a730b62158daa26fd3c61c780",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "1fe04370eb042e9d013c50c6062edb6bc3b6cbf2",
-    "huggingface/export-config.json": "c5c55b5e99f5386c5ddecd438f668c76918f9942"
+    "AGENTS.md": "bcb05228cb97f639faa5dac30ede54eb7f0f334d",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "00db0650f66d46e6261d0c95849a95ffb6e91a0d",
+    "huggingface/export-config.json": "a31a72f53602307e2b83625c0352c3010c573e41"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }
