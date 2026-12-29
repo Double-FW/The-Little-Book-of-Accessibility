@@ -119,3 +119,15 @@ Source revision `006e4b3b32e6e8bd28bff46543209370047a802e`: 28 selected sources,
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.492560 |
 
 All existing floors pass; questions, evidence labels and challenge remain unchanged. Original benchmark increases from 16/28 to 17/28 at five; challenge top-five remains 8/10 and BM25 top-ten 9/10. Freshness, inventory, chunk and routing checks and 23 RAG unit tests pass. No live RAG/MCP, native app assessment, participant evaluation or Hugging Face publication exercised.
+
+## Phase 4 addendum: mobile guideline identification and navigation
+
+Source revision `f31894f42d669bb4b55ae7c77f85ab422c7aab57`: 28 selected sources and 805 chunks. S014 retains all 49 original guideline headings, requirement text and evidence links, with permanent IDs DFW-LBA-MOB-001 through DFW-LBA-MOB-049, explicit link anchors and improved layout. The Mobile Guideline Index is a pinned navigation dependency, not independent retrievable evidence. The chunker associates every guideline part with its canonical ID and exact-ID retrieval; 49/49 ID-only fielded retrieval queries return the correct guideline first. No existing benchmark questions, labels or floors were changed.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.430159 |
+| Fielded lexical | 15/28 / 15/28 | 8/10 / 8/10 | 0.457823 |
+| Lexical fusion | 17/28 / 17/28 | 9/10 / 9/10 | 0.486607 |
+
+All existing floors pass. Original top-five benchmark remains 17/28 and holdback remains 8/10; BM25 challenge top-ten stays 9/10. Fusion challenge top-five increases by one without challenge tuning; these are limited offline results. Freshness, inventory, chunk and routing checks, 24 RAG unit tests, 19 root unit tests (including the new ID/index and layout checks), and local GFM rendering structure checks passed. No live RAG/MCP or Hugging Face publication was exercised.
