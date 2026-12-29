@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = sorted((ROOT / "Knowledge Base Documents").iterdir()) + [
     ROOT / name for name in (
-        "README.md", "AGENTS.md", "Editorial_Consistency_Review.md", "Evidence_Review.md",
+        "README.md", "AGENTS.md", "Editorial_Consistency_Review.md", "Evidence_Review.md", "Mobile_Guideline_Index.md",
         "The_Little_Book_Of_Accessibility_Thinking.md",
         "The_Little_Book_of_Accessibility_Skill-Instruction.md",
         "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
@@ -26,6 +26,7 @@ def heading_anchors(text):
         count = seen.get(slug, 0)
         anchors.add(f"{slug}-{count}" if count else slug)
         seen[slug] = count + 1
+    anchors.update(re.findall(r'<a (?:name|id)="([^"]+)"></a>', text))
     return anchors
 
 
