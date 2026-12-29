@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "f31894f42d669bb4b55ae7c77f85ab422c7aab57",
+  "source_revision": "d6cda2e0601c40a52fa9b0f6aaf1d52d89dd372e",
   "source_count": 28,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
@@ -14,7 +14,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "ad9f8619aea858272e460f30d8bb2d97fa61454f"
+      "document_id": "DFW-LBA-DOC-002",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md",
+      "git_blob": "776a16a087f3147cb7687c23525084ed998d1275"
     },
     {
       "id": "S003",
@@ -25,7 +27,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "efb6ee072402f946ae2a924e1442e8417648ecf5"
+      "document_id": "DFW-LBA-DOC-003",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md",
+      "git_blob": "a08d37fc9542949a578ab348abda3e97a08f1297"
     },
     {
       "id": "S005",
@@ -36,7 +40,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "cc933275a39d0e34ece7a04da4ff70b81cc52762"
+      "document_id": "DFW-LBA-DOC-005",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md",
+      "git_blob": "4921bad5fb7fe8397297292349e91e3ae2350c34"
     },
     {
       "id": "S006",
@@ -47,7 +53,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "ce0a3330cd0435c9b610a0863d6f6904bb5010c5"
+      "document_id": "DFW-LBA-DOC-006",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md",
+      "git_blob": "03d5c0eae66b6c9b66dbf32fdc1646b5e9f23d5e"
     },
     {
       "id": "S007",
@@ -58,7 +66,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "f9cc4ca73138481e006421048a47b2c1242e8310"
+      "document_id": "DFW-LBA-DOC-007",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md",
+      "git_blob": "d526930e7e31d4669d643fec3614f17e470603ad"
     },
     {
       "id": "S008",
@@ -69,7 +79,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "28d11f99fa43e8c895f2512a5eb9cbf26a517930"
+      "document_id": "DFW-LBA-DOC-008",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Design_Strategy.md",
+      "git_blob": "f1aa6d859ae62deef08551ad11d56a3322691338"
     },
     {
       "id": "S009",
@@ -80,7 +92,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "2f196d95c3318648d56f3667c523789193d5dde8"
+      "document_id": "DFW-LBA-DOC-009",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md",
+      "git_blob": "eb2491a385f2326e7d38112585b4eb915c4b8947"
     },
     {
       "id": "S010",
@@ -91,7 +105,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "3154877fd6fcb213325405fb020b6b3a1b62acd4"
+      "document_id": "DFW-LBA-DOC-010",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md",
+      "git_blob": "6ae91a28f1d339019efb2685b7a771732f69fe2d"
     },
     {
       "id": "S011",
@@ -102,7 +118,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "727c8ede65bf4cfe43167227c689953e81ff5903"
+      "document_id": "DFW-LBA-DOC-011",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Management.md",
+      "git_blob": "0449b630a9dc467daedf239ac3fcdc6c2c3be980"
     },
     {
       "id": "S012",
@@ -113,7 +131,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "50bce0ce0058f456cca5c43c7ebf19aaa17e9435"
+      "document_id": "DFW-LBA-DOC-012",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md",
+      "git_blob": "5946901540dd838da53046f0720a1e3c45cacafc"
     },
     {
       "id": "S013",
@@ -124,7 +144,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "4e2db8524a568f177928e7c0448bc2e5ccc000cd"
+      "document_id": "DFW-LBA-DOC-013",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md",
+      "git_blob": "a338ca0597a8ef621ad71829a9eeb92c16d2b447"
     },
     {
       "id": "S014",
@@ -135,7 +157,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "9f60a4204c6073eb5775790667da65bd93b10ce4"
+      "document_id": "DFW-LBA-DOC-014",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md",
+      "git_blob": "3d68a350bd23a48d7279481099362f3e08ed3eb9"
     },
     {
       "id": "S015",
@@ -146,7 +170,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "35812dae2c79cad91cd2bec4d1a26b112b7fe83b"
+      "document_id": "DFW-LBA-DOC-015",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
+      "git_blob": "87f1d207e6071a16e5ff047de4f80248d40635ba"
     },
     {
       "id": "S016",
@@ -157,7 +183,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "e6d31db82f0b40c5a62476d5c6bc3cbbdcf97404"
+      "document_id": "DFW-LBA-DOC-016",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Principles.md",
+      "git_blob": "e5c126d84fe7ce1ee49f7a6fa0bf8c60e49d8466"
     },
     {
       "id": "S017",
@@ -168,7 +196,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "adf23f30bfbcbd31d3e36f80e8180f3207f8c272"
+      "document_id": "DFW-LBA-DOC-017",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Who%20gets%20to%20decide%20what%20accessibility%20is%20for%3F",
+      "git_blob": "8984cc4840fde9043958550390d5317c5b04f94b"
     },
     {
       "id": "S018",
@@ -179,7 +209,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "adf6f007c9f42a9bd08812a7f5717641ddecf7ae"
+      "document_id": "DFW-LBA-DOC-018",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
+      "git_blob": "f37838d8e69f74d81733d92dcf63b676a1f7e4f2"
     },
     {
       "id": "S019",
@@ -190,7 +222,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "b9e6622d91f12c422620b85799ed80eae1599c57"
+      "document_id": "DFW-LBA-DOC-019",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/The_Little_Book_Of_Accessibility_Thinking.md",
+      "git_blob": "dcff1febc33d550f151730428bf445b556b8fe96"
     },
     {
       "id": "S021",
@@ -201,7 +235,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft programme coordination; not an adopted operating model, risk acceptance or certification."
       },
-      "git_blob": "f8116ec8d51b3c3a293b3ea1731cb752fb3ce2f0"
+      "document_id": "DFW-LBA-DOC-021",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md",
+      "git_blob": "53eae391afd52a4d07a13d956391ec179fe52ef8"
     },
     {
       "id": "S022",
@@ -212,7 +248,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft customer strategy; not a validated journey, actual user evidence or approved design standard."
       },
-      "git_blob": "ec9be0ed0cae0554a30dc93f55bd4d0f1df5e9a0"
+      "document_id": "DFW-LBA-DOC-022",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md",
+      "git_blob": "431abcf4275641355390b1b9a6f56daaeb38df24"
     },
     {
       "id": "S023",
@@ -223,7 +261,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft secondary delivery guidance; not legal advice or a finding of compliance. Check current primary sources, jurisdiction and facts with authorised reviewers."
       },
-      "git_blob": "8d711d4d9f32e5f01926d0a49361b9ab4b596579"
+      "document_id": "DFW-LBA-DOC-023",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md",
+      "git_blob": "478e97069f2328d086b5a1385f379def79e03048"
     },
     {
       "id": "S024",
@@ -234,7 +274,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft assurance coordination; not an executed test, conformance assessment, release approval or certification."
       },
-      "git_blob": "a8c08e9d74258be64a03a67af3278e9559d9f2a7"
+      "document_id": "DFW-LBA-DOC-024",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md",
+      "git_blob": "9c8f47d0946fdeffdf5bb891dae750431a2731f2"
     },
     {
       "id": "S025",
@@ -245,7 +287,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft research and participation guidance; not participant testimony, consent, an approved study or representative data."
       },
-      "git_blob": "9875ec08edf4ac5522ebfa2cbb7bc4bb4d91aed5"
+      "document_id": "DFW-LBA-DOC-025",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md",
+      "git_blob": "5ecc6b4d2f8cb6ce34fee232fcec1a7b21ae8d69"
     },
     {
       "id": "S026",
@@ -256,7 +300,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft data and measurement guidance; not actual population data, a validated instrument, processing authority or legal advice."
       },
-      "git_blob": "b3808fb49b4c49347f563952da9fcff08c9aef5a"
+      "document_id": "DFW-LBA-DOC-026",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md",
+      "git_blob": "39b6ecbc2ece7766e100727c7f529342db3c7d6a"
     },
     {
       "id": "S027",
@@ -267,7 +313,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic branding guidance; not an adopted brand standard, verified brand outcome, legal or normative assessment."
       },
-      "git_blob": "b675bbd2cd82fcdf0ecb8d01096e40aef7781b56"
+      "document_id": "DFW-LBA-DOC-027",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessible%20and%20Inclusive%20Brand%20Experiences.md",
+      "git_blob": "1a886429bcbb813ebd7d4fb5689f061cf9705337"
     },
     {
       "id": "S028",
@@ -278,7 +326,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft agentic design and assurance guidance; LGIR+S is a candidate framework, not a validated conformance scheme, deployment or permission."
       },
-      "git_blob": "836396ec1ff43837966f4e1265de89e8f87bbfcf"
+      "document_id": "DFW-LBA-DOC-028",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md",
+      "git_blob": "c7524430f952043f1b5f86801f2feb91c4dd301c"
     },
     {
       "id": "S029",
@@ -289,7 +339,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cultural experience guidance; not a measured social outcome, population claim, production approval or legal determination."
       },
-      "git_blob": "b300a38350d37e6c5e6946430560ff0e4e8692d0"
+      "document_id": "DFW-LBA-DOC-029",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md",
+      "git_blob": "7353bda239dd0a35db4bc5c3db13928bf8a77a69"
     },
     {
       "id": "S030",
@@ -300,7 +352,9 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft cross-channel communications coordination; not an adopted policy, executed publication, approved message, formal reporting model or conformance assessment."
       },
-      "git_blob": "81fa88ddfdf87d6b8b7059da87c9642a81cea01f"
+      "document_id": "DFW-LBA-DOC-030",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Organisational%20Corporate%20Communications.md",
+      "git_blob": "ffd7ea8473235a164016084624ee49e00179f6bf"
     },
     {
       "id": "S031",
@@ -311,14 +365,21 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material. Draft strategic management guidance adapting SWOT, Balanced Scorecard, McKinsey 7S, Ansoff and GE–McKinsey Nine-Box; not a maturity assessment, statutory reporting framework, legal advice, observed result or investment approval. Duties, commitments and essential remediation are not contingent on portfolio attractiveness."
       },
-      "git_blob": "45e33c593ac63cee38b53b9faa60782273f7ded9"
+      "document_id": "DFW-LBA-DOC-031",
+      "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md",
+      "git_blob": "62eaa2594844c6e90aa3377c67456283bf842fc3"
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "b39b5b948a71a02d41b9dac37b0dc22235a4bab0",
-    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "ba1a8f9cad6f7524a68da6abffe93564a5dd0bd6",
-    "huggingface/export-config.json": "2edf9d2d749764f4337064f5a3170cbb9552d5c5",
-    "Mobile_Guideline_Index.md": "b3346a1fb4cda1f7c75699bb52125bf5f4b23b32"
+    "AGENTS.md": "98b34aa848571a374be379d363a1212e0ff0393a",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md": "ddcf866322223bdcc09fd86b9de333cf0b100b24",
+    "huggingface/export-config.json": "7f321100be44902108dff581e7ea6fbf550038db",
+    "Mobile_Guideline_Index.md": "b3346a1fb4cda1f7c75699bb52125bf5f4b23b32",
+    "repository.yaml": "04091a1cdfcc26bf993deb90d5281134d9f812fa",
+    "Guideline_Identifier_Convention.md": "8eee453409baf8dc58f4072da8d68eb09f666e2c",
+    "Knowledge_Source_Register.json": "1bd03c5c626976b65438597bc4e26f1499db4afd",
+    "NOTICE.md": "0514e20d5cc55f1495765de1a0fd88152bab8c92",
+    "governance/repository.schema.json": "878aaa01361c231b1618f36bdcd5d127bd707832"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }

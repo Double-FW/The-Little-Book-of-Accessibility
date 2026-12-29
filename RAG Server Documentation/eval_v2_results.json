@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "corpus_sha256": "3b157233e9f46b800749eb893b2ee6bb86ac7ab2e190dc49ffe154f4d966bb8e",
+  "corpus_sha256": "e37f50a2e1ccec45122c21e1f31a6f12bae1d318b804d7c26912b32d170a4884",
   "dataset_sha256": {
     "development": "85f744969797c7f4dc648b751b231289db2b2745d353b38fbfd77cd06561b00c",
     "challenge": "49132575c02e4323bb9caea9d15150acdcb81278ea081ec026d189678de657bc"
@@ -1195,11 +1195,11 @@
               "Double-FW/The-Little-Book-of-Accessibility:S003-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S012-0078",
               "Double-FW/The-Little-Book-of-Accessibility:S027-0008",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S016-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S005-0006",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0033",
-              "Double-FW/The-Little-Book-of-Accessibility:S017-0003"
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
+              "Double-FW/The-Little-Book-of-Accessibility:S017-0003",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0033"
             ],
             "missing_groups_at_5": [
               "Q05-e1"
@@ -1262,7 +1262,7 @@
               "Double-FW/The-Little-Book-of-Accessibility:S013-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S003-0004"
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0015"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -1318,12 +1318,12 @@
               "Double-FW/The-Little-Book-of-Accessibility:S013-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0009",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0087",
               "Double-FW/The-Little-Book-of-Accessibility:S015-0023",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0087",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0054",
-              "Double-FW/The-Little-Book-of-Accessibility:S008-0013",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0004"
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0071",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0072"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -1441,8 +1441,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S028-0011",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0026",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0021",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0084",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0009",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0084",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0014",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0027",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0035"
@@ -1629,8 +1629,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S027-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S007-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S007-0002",
-              "Double-FW/The-Little-Book-of-Accessibility:S017-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S026-0009"
+              "Double-FW/The-Little-Book-of-Accessibility:S026-0009",
+              "Double-FW/The-Little-Book-of-Accessibility:S014-0055"
             ],
             "missing_groups_at_5": [
               "Q10-e1"
@@ -1814,10 +1814,10 @@
               "Double-FW/The-Little-Book-of-Accessibility:S014-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S030-0008",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0013",
               "Double-FW/The-Little-Book-of-Accessibility:S012-0085",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0020",
-              "Double-FW/The-Little-Book-of-Accessibility:S014-0027"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0020"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -1938,8 +1938,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S015-0013",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0061",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0063",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0055",
-              "Double-FW/The-Little-Book-of-Accessibility:S016-0003"
+              "Double-FW/The-Little-Book-of-Accessibility:S016-0003",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0055"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -2121,12 +2121,12 @@
               "Double-FW/The-Little-Book-of-Accessibility:S006-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S007-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S016-0007",
-              "Double-FW/The-Little-Book-of-Accessibility:S008-0041",
               "Double-FW/The-Little-Book-of-Accessibility:S006-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S008-0041",
               "Double-FW/The-Little-Book-of-Accessibility:S006-0011",
               "Double-FW/The-Little-Book-of-Accessibility:S027-0006",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0019",
-              "Double-FW/The-Little-Book-of-Accessibility:S005-0011"
+              "Double-FW/The-Little-Book-of-Accessibility:S003-0007",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0019"
             ],
             "missing_groups_at_5": [
               "Q24-e1"
@@ -3422,7 +3422,7 @@
               "Double-FW/The-Little-Book-of-Accessibility:S023-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S026-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S021-0011",
-              "Double-FW/The-Little-Book-of-Accessibility:S026-0005"
+              "Double-FW/The-Little-Book-of-Accessibility:S023-0008"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -3662,11 +3662,11 @@
               "Double-FW/The-Little-Book-of-Accessibility:S008-0091",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0034",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0005",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S015-0025",
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0012",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S028-0011",
-              "Double-FW/The-Little-Book-of-Accessibility:S013-0001",
-              "Double-FW/The-Little-Book-of-Accessibility:S028-0009"
+              "Double-FW/The-Little-Book-of-Accessibility:S013-0001"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -4401,10 +4401,10 @@
               "Double-FW/The-Little-Book-of-Accessibility:S009-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0031",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0001",
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0008",
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0014",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0013",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0003"
@@ -4650,8 +4650,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S021-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0010",
-              "Double-FW/The-Little-Book-of-Accessibility:S031-0027",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0021",
+              "Double-FW/The-Little-Book-of-Accessibility:S031-0027",
               "Double-FW/The-Little-Book-of-Accessibility:S005-0008",
               "Double-FW/The-Little-Book-of-Accessibility:S011-0040"
             ],
@@ -4773,11 +4773,11 @@
               "Double-FW/The-Little-Book-of-Accessibility:S021-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S022-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S012-0066",
+              "Double-FW/The-Little-Book-of-Accessibility:S024-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0011",
               "Double-FW/The-Little-Book-of-Accessibility:S015-0083",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S012-0038",
-              "Double-FW/The-Little-Book-of-Accessibility:S024-0006"
+              "Double-FW/The-Little-Book-of-Accessibility:S003-0010"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -4831,14 +4831,14 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S003-0014",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0017",
+              "Double-FW/The-Little-Book-of-Accessibility:S010-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0020",
-              "Double-FW/The-Little-Book-of-Accessibility:S010-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S030-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S028-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0026",
-              "Double-FW/The-Little-Book-of-Accessibility:S017-0002",
-              "Double-FW/The-Little-Book-of-Accessibility:S007-0009"
+              "Double-FW/The-Little-Book-of-Accessibility:S007-0009",
+              "Double-FW/The-Little-Book-of-Accessibility:S017-0002"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -4898,8 +4898,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S009-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S007-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S007-0006",
-              "Double-FW/The-Little-Book-of-Accessibility:S012-0078"
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
+              "Double-FW/The-Little-Book-of-Accessibility:S007-0006"
             ],
             "missing_groups_at_5": [
               "Q05-e1"
@@ -4958,11 +4958,11 @@
               "Double-FW/The-Little-Book-of-Accessibility:S013-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0034",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0035",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0090",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0035",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0008",
-              "Double-FW/The-Little-Book-of-Accessibility:S013-0002"
+              "Double-FW/The-Little-Book-of-Accessibility:S013-0002",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0002"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -5016,14 +5016,14 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S013-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0034",
-              "Double-FW/The-Little-Book-of-Accessibility:S014-0054",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0035",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0091",
+              "Double-FW/The-Little-Book-of-Accessibility:S014-0054",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0036",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0002"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0091",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0071"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -5321,16 +5321,16 @@
             "decision": null,
             "decision_correct": null,
             "ranked": [
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0067",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S026-0005",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S011-0033",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S006-0011",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0067",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0006",
-              "Double-FW/The-Little-Book-of-Accessibility:S003-0006",
-              "Double-FW/The-Little-Book-of-Accessibility:S027-0009"
+              "Double-FW/The-Little-Book-of-Accessibility:S006-0011",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0054",
+              "Double-FW/The-Little-Book-of-Accessibility:S003-0006"
             ],
             "missing_groups_at_5": [
               "Q10-e1"
@@ -5455,8 +5455,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S014-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0056",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0008",
-              "Double-FW/The-Little-Book-of-Accessibility:S014-0057",
-              "Double-FW/The-Little-Book-of-Accessibility:S014-0047"
+              "Double-FW/The-Little-Book-of-Accessibility:S014-0047",
+              "Double-FW/The-Little-Book-of-Accessibility:S014-0057"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -5515,8 +5515,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S014-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S030-0008",
               "Double-FW/The-Little-Book-of-Accessibility:S015-0055",
-              "Double-FW/The-Little-Book-of-Accessibility:S014-0013",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0020",
+              "Double-FW/The-Little-Book-of-Accessibility:S014-0013",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0057"
             ],
             "missing_groups_at_5": [],
@@ -5821,12 +5821,12 @@
               "Double-FW/The-Little-Book-of-Accessibility:S006-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S016-0007",
               "Double-FW/The-Little-Book-of-Accessibility:S016-0011",
-              "Double-FW/The-Little-Book-of-Accessibility:S007-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0041",
               "Double-FW/The-Little-Book-of-Accessibility:S021-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S006-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S007-0011",
-              "Double-FW/The-Little-Book-of-Accessibility:S005-0011"
+              "Double-FW/The-Little-Book-of-Accessibility:S007-0010",
+              "Double-FW/The-Little-Book-of-Accessibility:S016-0010",
+              "Double-FW/The-Little-Book-of-Accessibility:S012-0020"
             ],
             "missing_groups_at_5": [
               "Q24-e1"
@@ -6106,8 +6106,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S019-0030",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0017",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0057",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0004"
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S014-0053"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -6875,8 +6875,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S022-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S028-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0089",
-              "Double-FW/The-Little-Book-of-Accessibility:S024-0005",
-              "Double-FW/The-Little-Book-of-Accessibility:S010-0003"
+              "Double-FW/The-Little-Book-of-Accessibility:S026-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S024-0005"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -6934,8 +6934,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S016-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S022-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0089",
-              "Double-FW/The-Little-Book-of-Accessibility:S027-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S029-0003",
+              "Double-FW/The-Little-Book-of-Accessibility:S027-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0031"
             ],
@@ -7054,8 +7054,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S017-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S006-0008",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S028-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0005",
+              "Double-FW/The-Little-Book-of-Accessibility:S028-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S028-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0010",
@@ -7176,14 +7176,14 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S018-0007",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0013",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0086",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0014",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0012",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S007-0010",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0020",
-              "Double-FW/The-Little-Book-of-Accessibility:S028-0013"
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0020"
             ],
             "missing_groups_at_5": [
               "duplicate-evidence-e1"
@@ -7363,11 +7363,11 @@
               "Double-FW/The-Little-Book-of-Accessibility:S017-0005",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0067",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0091",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0034",
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0044",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0025",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0028"
             ],
             "missing_groups_at_5": [],
@@ -7397,7 +7397,7 @@
               "Double-FW/The-Little-Book-of-Accessibility:S005-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0005",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0025"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0089"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8099,10 +8099,10 @@
             "decision_correct": null,
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S009-0020",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0008",
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0018",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0031",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0013",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0007",
@@ -8352,8 +8352,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S019-0026",
               "Double-FW/The-Little-Book-of-Accessibility:S031-0027",
               "Double-FW/The-Little-Book-of-Accessibility:S021-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S010-0035",
-              "Double-FW/The-Little-Book-of-Accessibility:S031-0010"
+              "Double-FW/The-Little-Book-of-Accessibility:S031-0010",
+              "Double-FW/The-Little-Book-of-Accessibility:S010-0035"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8477,7 +8477,7 @@
               "Double-FW/The-Little-Book-of-Accessibility:S016-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0027",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0011",
-              "Double-FW/The-Little-Book-of-Accessibility:S012-0038"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0041"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8532,8 +8532,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S003-0014",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0017",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0018",
-              "Double-FW/The-Little-Book-of-Accessibility:S017-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0026",
+              "Double-FW/The-Little-Book-of-Accessibility:S017-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S028-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0029",
@@ -8592,13 +8592,13 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S003-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S007-0003",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S005-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S012-0078",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S016-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S027-0008",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0005",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0086"
             ],
             "missing_groups_at_5": [
@@ -8658,11 +8658,11 @@
               "Double-FW/The-Little-Book-of-Accessibility:S013-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0090",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0087",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0086",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0004"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S031-0008"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8716,14 +8716,14 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S013-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0003",
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0054",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0023",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0071",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0009",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0004",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0087",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0036",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0023"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0087"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8844,8 +8844,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S009-0021",
               "Double-FW/The-Little-Book-of-Accessibility:S028-0001",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0014",
-              "Double-FW/The-Little-Book-of-Accessibility:S030-0010",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0084"
+              "Double-FW/The-Little-Book-of-Accessibility:S031-0009",
+              "Double-FW/The-Little-Book-of-Accessibility:S030-0010"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -9023,14 +9023,14 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S010-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S003-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0006",
+              "Double-FW/The-Little-Book-of-Accessibility:S003-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S027-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S011-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S026-0005",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0067",
-              "Double-FW/The-Little-Book-of-Accessibility:S006-0011"
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0036",
+              "Double-FW/The-Little-Book-of-Accessibility:S007-0001"
             ],
             "missing_groups_at_5": [
               "Q10-e1"
@@ -9216,8 +9216,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S030-0008",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0008",
               "Double-FW/The-Little-Book-of-Accessibility:S014-0013",
-              "Double-FW/The-Little-Book-of-Accessibility:S015-0055",
-              "Double-FW/The-Little-Book-of-Accessibility:S019-0020"
+              "Double-FW/The-Little-Book-of-Accessibility:S019-0020",
+              "Double-FW/The-Little-Book-of-Accessibility:S015-0055"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -9461,8 +9461,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S018-0009",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0006",
-              "Double-FW/The-Little-Book-of-Accessibility:S003-0017",
               "Double-FW/The-Little-Book-of-Accessibility:S003-0004",
+              "Double-FW/The-Little-Book-of-Accessibility:S003-0017",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0001"
             ],
             "missing_groups_at_5": [
@@ -9524,9 +9524,9 @@
               "Double-FW/The-Little-Book-of-Accessibility:S008-0041",
               "Double-FW/The-Little-Book-of-Accessibility:S006-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S016-0011",
-              "Double-FW/The-Little-Book-of-Accessibility:S005-0011",
+              "Double-FW/The-Little-Book-of-Accessibility:S027-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S021-0012",
-              "Double-FW/The-Little-Book-of-Accessibility:S027-0006"
+              "Double-FW/The-Little-Book-of-Accessibility:S003-0007"
             ],
             "missing_groups_at_5": [
               "Q24-e1"
@@ -10749,8 +10749,8 @@
             "decision_correct": null,
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S006-0008",
-              "Double-FW/The-Little-Book-of-Accessibility:S028-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0002",
+              "Double-FW/The-Little-Book-of-Accessibility:S028-0004",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0010",
               "Double-FW/The-Little-Book-of-Accessibility:S017-0003",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0003",
@@ -10874,14 +10874,14 @@
             "ranked": [
               "Double-FW/The-Little-Book-of-Accessibility:S018-0007",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0013",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0086",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0012",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0014",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0002",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S009-0020",
-              "Double-FW/The-Little-Book-of-Accessibility:S013-0003",
-              "Double-FW/The-Little-Book-of-Accessibility:S018-0004"
+              "Double-FW/The-Little-Book-of-Accessibility:S013-0003"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -11060,10 +11060,10 @@
               "Double-FW/The-Little-Book-of-Accessibility:S017-0005",
               "Double-FW/The-Little-Book-of-Accessibility:S008-0091",
               "Double-FW/The-Little-Book-of-Accessibility:S010-0034",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S019-0027",
+              "Double-FW/The-Little-Book-of-Accessibility:S009-0012",
               "Double-FW/The-Little-Book-of-Accessibility:S015-0025",
-              "Double-FW/The-Little-Book-of-Accessibility:S028-0011",
+              "Double-FW/The-Little-Book-of-Accessibility:S018-0020",
               "Double-FW/The-Little-Book-of-Accessibility:S013-0001"
             ],
             "missing_groups_at_5": [],
@@ -11092,8 +11092,8 @@
               "Double-FW/The-Little-Book-of-Accessibility:S025-0006",
               "Double-FW/The-Little-Book-of-Accessibility:S018-0014",
               "Double-FW/The-Little-Book-of-Accessibility:S015-0025",
-              "Double-FW/The-Little-Book-of-Accessibility:S030-0009",
-              "Double-FW/The-Little-Book-of-Accessibility:S009-0019"
+              "Double-FW/The-Little-Book-of-Accessibility:S007-0007",
+              "Double-FW/The-Little-Book-of-Accessibility:S030-0009"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
