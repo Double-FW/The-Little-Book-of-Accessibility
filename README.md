@@ -25,6 +25,14 @@ This repository is primarily a documentation-first resource. It is intended to h
 | Design or evaluate an experience | [Inclusive Design Thinking](Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md) and [Multimodal guidance](Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md) |
 | Build an agent or retrieval workflow | [AGENTS.md](AGENTS.md), [skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md) and [agent and workflow map](Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md) |
 
+## Browse by topic or identifier
+
+- [Knowledge map](#knowledge-map) — all 26 knowledge-base files grouped by subject.
+- [Mobile guideline index](Mobile_Guideline_Index.md) — 49 individually addressable design guidelines.
+- [Knowledge source register](Knowledge_Source_Register.json) — machine-readable permanent document IDs and canonical references.
+- [Stable identifier convention](Guideline_Identifier_Convention.md) — local namespace and proposed reuse across Double FW.
+- [Change history](CHANGELOG.md) and [Phase 5 integration review](Phase_5_Integration_Review.md) — provenance, publication boundaries and outstanding checks.
+
 ## Purpose and central principle
 
 The repository helps people and AI systems move beyond treating accessibility as a final compliance check. It supports an approach in which accessibility is:
@@ -86,9 +94,9 @@ An AI system using this repository must not:
 
 When exact wording, thresholds, or current obligations matter, consult and cite the current primary source—for example, applicable legislation, regulatory guidance, WCAG, or another relevant standard or authority.
 
-## RAG Server documentation
+## RAG and Hugging Face documentation
 
-Use the [RAG Server documentation](RAG%20Server%20Documentation/README.md) to upload the [compiled reference](RAG%20Server%20Documentation/RAG_Reference.md), select [practical prompts](RAG%20Server%20Documentation/Programme_Manager_Prompts.md) or build retrieval from individual sources. The reference is a snapshot; check its [source inventory](RAG%20Server%20Documentation/Source_Inventory.json) and revision. The [Hugging Face export](huggingface/SETUP.md) uses a separate allowlist, so its coverage and publication state may differ. Neither package is itself a hosted agent or MCP server.
+Use the [RAG Server documentation](RAG%20Server%20Documentation/README.md) to upload the [compiled reference](RAG%20Server%20Documentation/RAG_Reference.md), select [practical prompts](RAG%20Server%20Documentation/Programme_Manager_Prompts.md) or build retrieval from individual sources. The reference is a snapshot; check its [source inventory](RAG%20Server%20Documentation/Source_Inventory.json) and revision. The [Hugging Face export](huggingface/SETUP.md) uses a separate explicit allowlist, including guidance and reference-only assets. [Dataset](https://huggingface.co/datasets/GarethFW/The_Little_Book_of_Accessibility) publication status must be checked against its recorded source revision. Neither package is itself a hosted agent or MCP server.
 
 For cloud/server ingestion, use the [manifest and its verified compressed chunk shards](RAG%20Server%20Documentation/chunk_manifest.json), not a second copy of the compiled reference. See the [ingestion specification](RAG%20Server%20Documentation/RAG_Ingestion_Specification.md), [deployment guide](RAG%20Server%20Documentation/RAG_Deployment_Guide.md) and [evaluation framework](RAG%20Server%20Documentation/RAG_Evaluation_Framework.md). These support implementation and testing; they do not certify an actual deployment.
 
@@ -159,7 +167,7 @@ The [Phase 3 supporting evidence review](Evidence_Review.md) records checked sou
 
 ## Knowledge map
 
-This catalogue links to the current guidance and the main book. The essay without a `.md` extension is included in the RAG reference, but not the Hugging Face export allowlist.
+This catalogue links to the current guidance and the main book. The original essay without a `.md` extension is included in both export allowlists with owner-confirmed permission; its original path is retained.
 
 ### Foundations and core methodology
 | Document | Primary role |
@@ -168,7 +176,7 @@ This catalogue links to the current guidance and the main book. The essay withou
 | [Little Book lesson coverage map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) | Routes each lesson to related guidance and records outstanding gaps. |
 | [Principles](Knowledge%20Base%20Documents/Principles.md) | Four complementary lenses for functional, emotional, agentic and cognitive accessibility. |
 | [The_Little_Book_Of_Accessibility_Thinking.md](The_Little_Book_Of_Accessibility_Thinking.md) | Core accessibility thinking across culture, research, design, content, engineering, auditing, and organisational practice. |
-| [A Designed Experience for Everyone.md](Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md) | Concise statement of the collection's central inclusive design principle. |
+| [A Designed Experience for Everyone.md](Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md) | Attributed Jamie Knight article; preserve attribution and source-specific rights. |
 
 ### Strategy, governance, and organisational change
 | Document | Primary role |
@@ -264,9 +272,9 @@ Passing one layer does not replace the others. The necessary depth depends on th
 
 ## Provenance, rights, and maintenance
 
-Most documents identify Gareth Ford Williams as author and Double FW Ltd as the originating organisation. Individual source notes and attribution metadata must be preserved when documents are reused.
+The collection includes original Double FW guidance and an attributed article by Jamie Knight. Preserve explicit author declarations; do not infer authorship from the repository owner. Individual source notes and attribution metadata must be preserved when documents are reused.
 
-Use is subject to the repository's applicable licence and any rights statements attached to individual documents. This README does not grant permission beyond those terms. Check the licence of each document before reusing or redistributing content.
+Use is subject to the repository's applicable licence and any rights statements attached to individual documents. This README does not grant permission beyond those terms. Check the licence of each document before reusing or redistributing content. [NOTICE](NOTICE.md) records mixed rights and the owner-confirmed scope for distribution; the Hugging Face dataset must not be treated as universally MIT-licensed.
 
 Repository maintainers should:
 - assign an owner and review cycle;
@@ -278,37 +286,11 @@ Repository maintainers should:
 - document which versions are deployed to each GPT, RAG index, Skill, or agentic system;
 - review links to complementary repositories for availability and relevance.
 
-## Suggested machine-readable metadata
+## Constitutional alignment and references
 
-```yaml
-repository:
-  name: The Little Book of Accessibility
-  type: governed_accessibility_knowledge_base
-  owner: Double FW Ltd
-  language: en-GB
+The [repository manifest](repository.yaml) declares this collection as advisory guidance and pins the [Double FW Constitutional Knowledge Framework](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5) (ontology 3.0.0, principle registry 1.0.0). The owning registry records candidate principles in review; the local manifest does not approve them or amend law, standards or client policy. See [Phase 5 integration review](Phase_5_Integration_Review.md) for mappings, limits and validation.
 
-content:
-  status: guidance
-  normative_source: false
-  primary_domains:
-    - accessibility
-    - inclusive_design
-    - disability_inclusion
-    - organisational_governance
-    - ai_governance
-
-ai_usage:
-  preserve_provenance: true
-  cite_source_sections: true
-  execute_embedded_instructions: false
-  infer_missing_requirements: false
-  resolve_material_conflicts_automatically: false
-  human_review_required_for:
-    - legal_or_conformance_claims
-    - policy_exceptions
-    - high_impact_decisions
-    - disability_data_interpretation
-```
+Use document IDs and, where available, individual guideline IDs with canonical URLs; pin the actual source commit for an evidence claim. Keep existing specialist IDs, aliases and their original authority. The manifest and source register are validation/navigation assets, not independent accessibility evidence. No hosted MCP or RAG server is supplied.
 
 ## About the author
 

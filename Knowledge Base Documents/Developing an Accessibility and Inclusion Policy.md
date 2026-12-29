@@ -19,6 +19,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-009
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S009
 ---
 
 # Developing an accessibility and inclusion policy

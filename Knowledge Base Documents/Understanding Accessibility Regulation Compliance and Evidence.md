@@ -19,6 +19,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-023
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S023
 ---
 
 # Understanding Accessibility Regulation, Compliance and Evidence
@@ -42,7 +49,7 @@ Use current primary legislation, national implementation, official standards cit
 | Research and observed findings | Inform understanding of barriers, outcomes and decisions within the evidence's scope and limits. |
 | Examples and expert opinion | May suggest investigations and actions, not establish applicability or actual implementation. |
 
-The [Double FW constitutional governance framework](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/REPOSITORY_GOVERNANCE.md) distinguishes authority levels and applicability. Preserve both positions when a contradiction occurs, with exact source and context. A primary source controls the particular fact or applicable obligation; Double FW retains editorial authority over its recommendations. Do not silently eliminate differences, flatten independently applicable obligations, or use a lower-authority source to excuse a duty. Route material conflicts to the accountable people.
+The [Double FW constitutional governance framework](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/REPOSITORY_GOVERNANCE.md) distinguishes authority levels and applicability. Preserve both positions when a contradiction occurs, with exact source and context. A primary source controls the particular fact or applicable obligation; Double FW retains editorial authority over its recommendations. Do not silently eliminate differences, flatten independently applicable obligations, or use a lower-authority source to excuse a duty. Route material conflicts to the accountable people.
 
 ## 3. Establish jurisdiction, scope and applicability
 
@@ -126,7 +133,7 @@ AI may assist source discovery, issue organisation, requirement drafting, eviden
 
 ## 10. Source review and limitations
 
-This guide applies the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, particularly P-002–P-005, P-101–P-105, P-201–P-205 and P-301. It is aligned editorially, not a declaration of formal constitutional adoption.
+This guide applies the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, particularly P-002–P-005, P-101–P-105, P-201–P-205 and P-301. It is aligned editorially, not a declaration of formal constitutional adoption.
 
 The official starting points above were located during the 28 December 2026 editorial review. The UK primary statutory page for the public-sector regulations was unavailable during that lookup; the government guidance link and specialist routes are starting points, not verified text of every provision. No national EAA adapter, applicable EN edition, UK or US instrument scope, transitional deadline or AI classification is asserted for a real organisation. Verify each current source and exact clause for any decision. External source links are not automatically part of the local RAG or Hugging Face corpus. Linked Double FW practitioner material retains its own review status and licence.
 

@@ -19,6 +19,12 @@ review:
 trust:
   usable_as_guidance: true
   automation_may_treat_as_approved_policy: false
+document_id: DFW-LBA-DOC-004
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: The_Little_Book_of_Accessibility_Skill-Instruction.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/The_Little_Book_of_Accessibility_Skill-Instruction.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
 ---
 
 # The Little Book of Accessibility: skill instructions
@@ -78,7 +84,7 @@ Start with the task-specific source and retrieve the relevant section with its p
 | Locate a particular lesson or missing coverage | [Little Book Lesson Coverage Map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) | Use partial-coverage notes and verify the target at the source revision. |
 | Discuss agency and AI-mediated participation | [Who gets to decide what accessibility is for?](Knowledge%20Base%20Documents/Who%20gets%20to%20decide%20what%20accessibility%20is%20for%3F) | Essay and design questions; this file has no Markdown extension and is not in the current export allowlist. |
 
-The [README](README.md) supplies broader orientation, but inspect the actual tree and source headings where its catalogue is stale. Former file names and redirects do not establish that a source is current. The Hugging Face export uses a separate allowlist: check the actual export configuration and published revision rather than assuming every repository file is present in a dataset.
+The [README](README.md) supplies broader orientation, but inspect the actual tree, the [Knowledge Source Register](Knowledge_Source_Register.json) and source headings when selecting sources. Former file names and redirects do not establish that a source is current. The Hugging Face export uses a separate allowlist: check the actual export configuration and published revision rather than assuming every repository file is present in a dataset.
 
 ## Reason about experience and evidence
 
@@ -116,7 +122,7 @@ If a decision route is unknown, identify the decision, evidence gap and type of 
 
 ## Retrieval and maintenance
 
-A RAG, MCP or skill implementation should preserve document title, path, source commit, heading hierarchy, exact content span, status, licences and material qualifications. Avoid mixing full documents and their chunks as independent corroboration. Retrieve task-specific material rather than the whole corpus, handle missing or superseded files explicitly and test source routing, stale-source handling and handovers.
+Use the [stable identifier convention](Guideline_Identifier_Convention.md), the [Mobile Guideline Index](Mobile_Guideline_Index.md) and [repository manifest](repository.yaml) for exact lookups and constitutional context. A RAG, MCP or skill implementation should preserve document and guideline IDs, title, canonical URL, path, source commit, heading hierarchy, exact content span, status, licences and material qualifications. Avoid mixing full documents and their chunks as independent corroboration. Retrieve task-specific material rather than the whole corpus, handle missing or superseded files explicitly and test source routing, stale-source handling and handovers.
 
 When the repository changes, review the source map, the [lesson coverage map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md), export allowlist and any dependent tests together. A metadata change or successful export does not independently validate the content, approve a policy, implement a control or publish a dataset.
 

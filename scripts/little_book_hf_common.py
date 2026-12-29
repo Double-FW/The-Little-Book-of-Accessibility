@@ -23,11 +23,14 @@ def load_config(root=ROOT):
     paths = cfg['files']
     if not paths or len(set(paths)) != len(paths):
         raise ValueError('Approved paths are missing or duplicated.')
+    extensionless = cfg.get('approved_extensionless_paths', [])
+    if not set(extensionless) <= {'Knowledge Base Documents/Who gets to decide what accessibility is for?'} or not set(extensionless) <= set(paths):
+        raise ValueError('Unreviewed extensionless path.')
     for path in paths + ['LICENSE']:
         p = PurePosixPath(path)
         if p.is_absolute() or '..' in p.parts or any(x.startswith('.') for x in p.parts):
             raise ValueError('Unsafe source path: ' + path)
-        if path != 'LICENSE' and p.suffix not in ('.md', '.yaml', '.yml', '.json'):
+        if path != 'LICENSE' and path not in extensionless and p.suffix not in ('.md', '.yaml', '.yml', '.json'):
             raise ValueError('Only approved documentation and reference data may be exported.')
     if not set(cfg['required_files']) <= set(paths + ['LICENSE']):
         raise ValueError('Required files must also be approved.')

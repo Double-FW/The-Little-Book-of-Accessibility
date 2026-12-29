@@ -1,3 +1,22 @@
+---
+title: Cognitive Design Principles
+description: Design for comprehension, recognition, predictability, control and cognitive
+  demands.
+document_type: cognitive design guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-006
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Cognitive Design Principles.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S006
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 # Cognitive Design Principles
 
 Cognitive design as a practice came out of studies in user interaction with consumer products in the 1970s, and by the 80s their use was commonplace in the product design industry. Parts of these principles have transferred into the digital space as “Usability Heuristics” but they have an issue. They are like all the other principal frameworks; they may not sufficiently account for the diversity of cognitive needs and contexts. Why? Because they predate the recent upsurge in interest and appreciation of neurodiversity within user groups.

@@ -15,6 +15,13 @@ audience:
   - AI and retrieval systems
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-005
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Business Case for Accessibility and Inclusion.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S005
 ---
 
 # Business Case for Accessibility and Inclusion

@@ -20,6 +20,12 @@ This guidance is advisory. It is not legislation, a normative standard, an adopt
 - Preserve material contradictions and uncertainty. Do not silently merge conflicting claims. Refer differences affecting rights, legal requirements, risk or policy to an appropriate human.
 - This file does not establish that its proposals have been adopted or that a control, reviewer, escalation route or service exists.
 
+## Constitutional alignment and canonical identity
+
+Read [repository.yaml](repository.yaml) and the [pinned Double FW framework](https://github.com/Double-FW/Terminology-and-Principles/tree/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5), ontology 3.0.0 and principle registry 1.0.0. Use the framework's own concept IDs, evidence, authority and provenance rules within their scope. Its registry is in review; this repository is guidance, not law or adopted policy. See the [local alignment review](Phase_5_Integration_Review.md).
+
+Resolve document IDs through the [Knowledge Source Register](Knowledge_Source_Register.json) and mobile guideline IDs through the [Mobile Guideline Index](Mobile_Guideline_Index.md). IDs persist across revisions; cite the actual immutable source revision and heading/span. Follow the [identifier convention](Guideline_Identifier_Convention.md), preserve existing identifiers, and register new namespaces before allocation. Do not confuse source IDs, guideline IDs, standards criteria, tests, or snapshot-local chunk IDs.
+
 ## Start with the person and the decision
 
 Before choosing sources, identify the task, intended outcome, audience, relevant interaction approaches, service and context, evidence, decision owner and actual permissions. Ask for essential missing facts when necessary; otherwise mark them unknown and continue independent work.
@@ -82,7 +88,7 @@ For proposed project requirements, make the intended outcome, behaviour, relevan
 
 ## RAG and MCP use
 
-The [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides a compiled reference, prompts, pinned inventory, generated chunks and retrieval tests. Follow the [ingestion specification](RAG%20Server%20Documentation/RAG_Ingestion_Specification.md), [answer governance](RAG%20Server%20Documentation/RAG_Answer_Governance.md) and [deployment guide](RAG%20Server%20Documentation/RAG_Deployment_Guide.md). It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The extensionless essay is included in the RAG snapshot but is not in that export allowlist.
+The [RAG Server documentation](RAG%20Server%20Documentation/README.md) provides a compiled reference, prompts, pinned inventory, generated chunks and retrieval tests. Follow the [ingestion specification](RAG%20Server%20Documentation/RAG_Ingestion_Specification.md), [answer governance](RAG%20Server%20Documentation/RAG_Answer_Governance.md) and [deployment guide](RAG%20Server%20Documentation/RAG_Deployment_Guide.md). It is a snapshot, not a running RAG service or MCP server. Check [Source Inventory](RAG%20Server%20Documentation/Source_Inventory.json) for the recorded commit and source blobs; a downloaded copy does not update itself. The Hugging Face export uses a separate [allowlist](huggingface/export-config.json), so its coverage and publication state can differ. The original extensionless essay is included in both allowlists with owner-confirmed permission. The Hugging Face documents view also retains reference-only infrastructure and instructions; the default knowledge view excludes those files. Preserve the mixed source rights in [NOTICE](NOTICE.md); permission to redistribute is not a general relicense.
 
 For retrieval or MCP adapters:
 

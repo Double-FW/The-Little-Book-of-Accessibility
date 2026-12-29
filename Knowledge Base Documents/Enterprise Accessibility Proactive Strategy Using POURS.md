@@ -1,3 +1,22 @@
+---
+title: Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)
+description: Integrate accessibility and satisfaction into enterprise delivery and
+  evidence.
+document_type: enterprise strategy guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-010
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S010
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 # Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)
 
 This knowledge base consolidates regulatory requirements, inclusive design principles, operational policy guidance and technical delivery practices into a single strategic framework for accessibility managers.

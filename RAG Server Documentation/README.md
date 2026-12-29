@@ -72,3 +72,7 @@ The [repository licence](../LICENSE) applies to its material. Linked third-party
 ## Evaluation
 
 See [Evaluation v2](Evaluation_V2.md) and [Baseline results](Baseline_Results.md). The old uncompressed file and original suites remain available at the pinned pre-alignment commit; the manifest replaces the uncompressed export. The archived [governance review cases](governance_review_cases.json) are answer-level review scenarios, not retrieval evidence or executed tests.
+
+## Canonical identities and source roles
+
+Consult the [source register](../Knowledge_Source_Register.json), [identifier convention](../Guideline_Identifier_Convention.md) and [repository manifest](../repository.yaml). Use document_id and canonical_record_id when present; resolve the canonical URL to the recorded immutable revision and retrieve the exact source span with context. The mobile guideline index, manifest and source register support navigation and validation only; do not ingest them as additional corroboration. The [rights notice](../NOTICE.md) records scoped redistribution permission and mixed rights; preserve source-specific declarations.

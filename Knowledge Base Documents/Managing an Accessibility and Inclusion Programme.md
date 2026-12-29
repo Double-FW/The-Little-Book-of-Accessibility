@@ -19,6 +19,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-021
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S021
 ---
 
 # Managing an Accessibility and Inclusion Programme
@@ -134,7 +141,7 @@ An AI system may retrieve guidance, structure approved facts, draft plans, ident
 
 ## 11. Sources, dependencies and editorial status
 
-This guide applies the [Double FW principle registry 1.0.0](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), in review, particularly P-001 (variability), P-002–P-005 (evidence, uncertainty, provenance and ownership), P-101–P-105 (participation and comparable experience), P-201–P-205 (assessment) and P-301 (human judgement). It does not establish formal adoption of the constitutional framework. Verify the registry revision and preserve stable IDs.
+This guide applies the [Double FW principle registry 1.0.0](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md), in review, particularly P-001 (variability), P-002–P-005 (evidence, uncertainty, provenance and ownership), P-101–P-105 (participation and comparable experience), P-201–P-205 (assessment) and P-301 (human judgement). It does not establish formal adoption of the constitutional framework. Verify the registry revision and preserve stable IDs.
 
 - [Runbooks: shared programme cycle](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/programme-cycle.md) — proposed operational stages and handoffs.
 - [Runbooks: programme plan](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/templates/programme-plan.md) — scoped records and decisions.

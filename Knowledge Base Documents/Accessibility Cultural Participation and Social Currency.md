@@ -9,6 +9,13 @@ topics: [social currency, cultural participation, creative access, games, media,
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-029
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S029
 ---
 
 # Accessibility, Cultural Participation and Social Currency
@@ -108,7 +115,7 @@ These are design scenarios, not real observations or proven effects.
 
 ## 9. Source boundaries and review
 
-The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301, supports equitable participation, comparable experience, evidence, uncertainty and ownership. Specialist repositories retain their status, licence and authority for their own work; independently review source rights before any reuse. External sources support cultural rights context and media accessibility without replacing Double FW interpretation. A legal claim, measured social outcome, approved production, product assessment or representative study is not supplied by this draft.
+The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301, supports equitable participation, comparable experience, evidence, uncertainty and ownership. Specialist repositories retain their status, licence and authority for their own work; independently review source rights before any reuse. External sources support cultural rights context and media accessibility without replacing Double FW interpretation. A legal claim, measured social outcome, approved production, product assessment or representative study is not supplied by this draft.
 
 ### Reviewed specialist revisions
 

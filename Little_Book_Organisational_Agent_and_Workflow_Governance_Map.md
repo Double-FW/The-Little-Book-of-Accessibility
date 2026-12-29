@@ -9,6 +9,16 @@ source_repository: "Double-FW/The-Little-Book-of-Accessibility"
 source_revision: "9e2eff906a58cf00de72ad866cf121be555aa2f8"
 scope: "Agent knowledge selection, decision support, workflow placement and human accountability"
 authority: "Advisory; does not grant agent permissions or establish organisational policy"
+document_id: DFW-LBA-DOC-018
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S018
+review:
+  approval_status: unknown
+license: NOASSERTION
 ---
 
 # The Little Book of Accessibility: organisational agent and workflow alignment
@@ -19,9 +29,9 @@ Use the Little Book to help people and authorised assistants connect organisatio
 
 An **agent function** describes work an assistant may support. It does not imply a separate agent, tool permission or authority. A human remains accountable for organisational decisions, including legal conclusions, employment decisions, accepting risk, collecting sensitive data, public claims, publishing and expenditure.
 
-This revision checks the current Little Book tree at commit `9e2eff906a58cf00de72ad866cf121be555aa2f8`. It maps the 16 text files then present in **Knowledge Base Documents**, including one without a Markdown extension, plus the main book and repository guidance. Source content may change: preserve the source path, heading and revision used for a particular decision, and reassess before operational adoption.
+The original 17 December 2026 mapping checked the Little Book tree at commit `9e2eff906a58cf00de72ad866cf121be555aa2f8`. It maps the 16 text files then present in **Knowledge Base Documents**, including one without a Markdown extension, plus the main book and repository guidance. Source content may change: preserve the source path, heading and revision used for a particular decision, and reassess before operational adoption.
 
-The folder and public companion repositories were inspected for this mapping. Public status and source availability were checked on 17 December 2026. This is a routing and editorial review, not a legal audit, independently validated research study, conformance assessment or proof of a deployed agent.
+The following historical map is supplemented by the current Phase 5 routing update below; do not interpret the original 16-file count as current. The folder and public companion repositories were inspected for this mapping. Public status and source availability were checked on 17 December 2026. This is a routing and editorial review, not a legal audit, independently validated research study, conformance assessment or proof of a deployed agent.
 
 ## 2. Shared reasoning for every function
 
@@ -196,3 +206,7 @@ An AI governance assistant identifies the real use, affected people, readiness e
 **Reviewed:** 17 December 2026. **Little Book baseline:** [source tree at 9e2eff906a58cf00de72ad866cf121be555aa2f8](https://github.com/Double-FW/The-Little-Book-of-Accessibility/tree/9e2eff906a58cf00de72ad866cf121be555aa2f8). The mapping was updated by inspecting the current folder, main book, repository guidance and public status of the companion repositories listed above. The companion links are repository entry points, not a claim that every onward dependency was checked.
 
 The assessment is a draft editorial routing proposal. No real organisational approval, participant evaluation, legal determination, product test or deployed workflow is implied. Assign an owner and review schedule through the adopting organisation's actual processes. Recheck paths, public status, source revisions and mappings when the collection changes.
+
+## Phase 5 routing update
+
+The current [knowledge source register](Knowledge_Source_Register.json) and [AGENTS task routing](AGENTS.md#task-based-source-routing) supersede the historical file inventory for navigation only. The 26 knowledge-base files now include dedicated programme, customer experience, assurance, research, data, brand, agentic, cultural participation, regulation, corporate reporting and communications guidance. Route by task and retrieve the current source; use [mobile guideline IDs](Mobile_Guideline_Index.md) for exact mobile requirements. The [repository manifest](repository.yaml) pins the constitutional framework. Preserve the proposed nature of agent functions and actual decision authority; no deployment, new permissions or owner review is inferred.

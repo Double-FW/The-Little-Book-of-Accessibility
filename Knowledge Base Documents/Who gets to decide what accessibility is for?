@@ -1,3 +1,25 @@
+---
+title: Who gets to decide what accessibility is for?
+description: Reflect on agency, participation and AI-supported accessibility.
+document_type: practice-based essay
+language: en-GB
+status: opinion and practice reflection
+document_id: DFW-LBA-DOC-017
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Who gets to decide what accessibility is for?
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Who%20gets%20to%20decide%20what%20accessibility%20is%20for%3F
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S017
+author: Gareth Ford Williams
+distribution_permission:
+  status: author confirmed original material and permission for Hugging Face redistribution
+  confirmed_on: '2026-12-29'
+license: MIT
+review:
+  approval_status: unknown
+---
+
 # Who gets to decide what accessibility is for?
 
 Imagine joining a meeting with live captions, an accessible agenda and a transcript you can read afterwards. The group spends ten minutes moving ideas around a digital whiteboard. Then the chair asks if everyone agrees. By the time you’ve worked out which idea they’re agreeing to, they’ve moved on.

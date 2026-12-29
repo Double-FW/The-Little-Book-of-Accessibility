@@ -9,6 +9,13 @@ topics: [data ethics, functional needs, demographic estimates, evidence quality,
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-026
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Disability Data Measurement and Evidence.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S026
 ---
 
 # Disability Data, Measurement and Evidence
@@ -102,7 +109,7 @@ A fictional service surveys 80 people who completed a task. It finds high report
 
 The [CUSTOMER RESEARCH FRAMEWORK](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/CUSTOMER%20RESEARCH%20FRAMEWORK.md) proposes possible outputs such as personas, knowledge graphs and training data. These are formats, not permission for processing or reuse. The data ethics framework and purpose-specific approvals constrain them. A model may aid analysis of appropriately authorised evidence and construct explicitly bounded, statistically supported collective summaries as described in [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md); generated opinions are not survey responses. Do not use a model to infer disability, fabricate counts, assign individual risk or make consequential decisions. No raw participant data, restricted links, disability registers or individual transcripts belong in a public repository, RAG corpus or Hugging Face export.
 
-This guide is aligned editorially with the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Treat source scope, evidence provenance, uncertainty and actual decision rights as first-class information. Linked materials may have distinct statuses and licences; retrieve current versions separately. No actual customer dataset, prevalence rate, validated instrument, legal advice or organisational approval is supplied.
+This guide is aligned editorially with the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Treat source scope, evidence provenance, uncertainty and actual decision rights as first-class information. Linked materials may have distinct statuses and licences; retrieve current versions separately. No actual customer dataset, prevalence rate, validated instrument, legal advice or organisational approval is supplied.
 
 ### Reviewed specialist revisions
 

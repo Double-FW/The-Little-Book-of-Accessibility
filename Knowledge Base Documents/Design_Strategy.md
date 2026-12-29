@@ -1,3 +1,22 @@
+---
+title: Inclusive Design Strategy – Organisational, Brand, and Experience Framework
+description: Connect organisational and brand intent with inclusive design practice
+  and language.
+document_type: design strategy guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-008
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Design_Strategy.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Design_Strategy.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S008
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 # Inclusive Design Strategy – Organisational, Brand, and Experience Framework  
 ---
 
@@ -227,7 +246,7 @@ Otherness is created when the ordinary audience is imagined as non-disabled and 
 
 The [Little Book lesson on language](../The_Little_Book_Of_Accessibility_Thinking.md#2-language-of-accessibility-and-avoiding-otherness) connects inclusion to normal delivery. An inclusive audience includes disabled people from the start; references to "everyone", "our employees" or "customers" should not implicitly mean people without disabilities. Equally, avoiding the word disability is not inclusion. Explicitly name Deaf, disabled and neurodivergent people, or the relevant access need, when it matters to representation, accountability, evidence, discrimination, policy or removal of a barrier. Do not turn universal language into invisibility.
 
-Use identity terms in keeping with the person's or community's own preference and the communication context. In British English, "disabled people" is a useful social-model expression, and "people with disabilities" is also used, especially in different cultural, international and legal contexts. Do not impose one term on everybody or rewrite someone's self-description. Some people identify as Deaf and as members of a linguistic and cultural community; some do not identify as disabled. Neurodivergent is not synonymous with unable to understand, and neurodiversity refers to variety across people rather than a diagnosis. Follow the [Double FW controlled foundations terminology](https://github.com/Double-FW/Terminology-and-Principles/blob/main/glossary/foundations.md) in its stated scope. The [GOV.UK guidance on language about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability) provides complementary UK examples; it is not a universal prescription or permission to override people's own terms.
+Use identity terms in keeping with the person's or community's own preference and the communication context. In British English, "disabled people" is a useful social-model expression, and "people with disabilities" is also used, especially in different cultural, international and legal contexts. Do not impose one term on everybody or rewrite someone's self-description. Some people identify as Deaf and as members of a linguistic and cultural community; some do not identify as disabled. Neurodivergent is not synonymous with unable to understand, and neurodiversity refers to variety across people rather than a diagnosis. Follow the [Double FW controlled foundations terminology](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/glossary/foundations.md) in its stated scope. The [GOV.UK guidance on language about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability) provides complementary UK examples; it is not a universal prescription or permission to override people's own terms.
 
 Describe a functional access need when it is relevant: a person uses a screen reader, needs a non-voice route, or needs time to review an explanation. Do not infer an identity, diagnosis, ability or preference from an interaction, technology or disclosure. Use the person's chosen guidance for communication and respect privacy; do not require someone to explain their impairment to receive ordinary access. Refer to the [social and functional model guidance](Principles.md#who-is-in-scope-a-functional-and-social-model-view) and [data ethics](Disability%20Data%20Measurement%20and%20Evidence.md).
 
@@ -253,7 +272,7 @@ Evaluate whether people can recognise themselves as part of the intended audienc
 
 For organisational commitments, communicate what is actually delivered, what remains a barrier, what action is planned and who owns it. Track whether inclusive language changes decisions, funding, design, representation, accessibility and responsibility; changing a word alone does not solve a barrier. A statement of inclusion is not evidence of implementation. Use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md) for cross-channel delivery and [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) for functional and emotional outcomes.
 
-AI may help identify unclear or othering language, preserve meaning across formats and propose options. It must not infer identity from appearance or behaviour, overwrite chosen identity terms, remove references to discrimination, fabricate a participant's perspective, or make representation or publication decisions without authority. This proposed extension is aligned editorially with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005 and P-101–P-105. It does not claim an adopted language policy or universal consensus.
+AI may help identify unclear or othering language, preserve meaning across formats and propose options. It must not infer identity from appearance or behaviour, overwrite chosen identity terms, remove references to discrimination, fabricate a participant's perspective, or make representation or publication decisions without authority. This proposed extension is aligned editorially with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005 and P-101–P-105. It does not claim an adopted language policy or universal consensus.
 
 
 #### Reviewed sources for this extension

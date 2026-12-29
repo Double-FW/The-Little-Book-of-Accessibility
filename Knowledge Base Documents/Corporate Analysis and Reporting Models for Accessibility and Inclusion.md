@@ -24,6 +24,13 @@ topics:
   - evidence and governance
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-031
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S031
 ---
 
 # Corporate Analysis and Reporting Models for Accessibility and Inclusion

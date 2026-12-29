@@ -20,6 +20,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-003
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S003
 ---
 
 # A Strategic Approach to Inclusive Employment

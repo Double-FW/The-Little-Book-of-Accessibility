@@ -1,0 +1,14 @@
+repository:
+  id: double-fw/the-little-book-of-accessibility
+  title: The Little Book of Accessibility
+  version: 1.0.0
+  owner: Double FW Ltd
+  ontology_version: 3.0.0
+  principle_registry_version: 1.0.0
+  authority_level: guidance
+  review_cycle: At material content, standards, source, framework or distribution
+    changes; inspect freshness with scheduled RAG refresh.
+  authority_sources:
+  - source: https://github.com/Double-FW/Terminology-and-Principles
+    revision: 7aab575f9d2b577ebe9d338bfee5d3fbadd193a5
+    locator: governance/REPOSITORY_GOVERNANCE.md
