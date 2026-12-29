@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "d2704e20bec23468560fa1c4a7e04ef8172eae2e",
+  "source_revision": "006e4b3b32e6e8bd28bff46543209370047a802e",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 786,
+  "chunk_count": 804,
   "source_count": 28,
   "char_count": {
     "min": 18,
-    "median": 580,
+    "median": 670,
     "max": 8658
   },
-  "chunks_below_min": 311,
+  "chunks_below_min": 281,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 9,
   "frontmatter_keys_seen": [
@@ -416,7 +416,7 @@
     {
       "source_id": "S014",
       "path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
-      "chunks": 44,
+      "chunks": 62,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -1078,34 +1078,34 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "6256b8d6a756ddede3be3bab21ca33759871321b3351544e7ed1821b7c667930",
+      "decoded_sha256": "024c8ccf518af4f79dc681f959cf29f70a09179c48db75135e997972c0663025",
       "bytes": 749825,
       "records": 232
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "e4567e0f6984da9f4e50700b14274b2289a23c2235794c2026f5a614855c7d70",
-      "bytes": 745226,
-      "records": 262
+      "decoded_sha256": "67f3e9cfc8f26d800e8615534c9b41d16ca0fd46d6bd17674723285eda1226a6",
+      "bytes": 748155,
+      "records": 228
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "7cfd597678fc16c80bc45e25314d51a2228b8367636b8629f0553ec5cad8fd38",
-      "bytes": 746625,
-      "records": 164
+      "decoded_sha256": "2bac2747e046c6795e558aa0f1be3c5176fadbbba23f268cb08933ffb7cfd8bd",
+      "bytes": 749755,
+      "records": 186
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "393a955164a2ec958ec824054915861ec6434d300313e52982af97a0dc4b3e42",
-      "bytes": 749883,
-      "records": 127
+      "decoded_sha256": "4d3b721599f9ded77e952d0e3080cabca2d6d435829b443621b808d24294fe7f",
+      "bytes": 749266,
+      "records": 133
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "1150db23371a9d1882513c901be865678276ef2999298d4669ad666c5c598809",
-      "bytes": 5155,
-      "records": 1
+      "decoded_sha256": "840725a4d3383a819b8f6db622ffb23996c7b508c2c9acf8302327e79bcaee33",
+      "bytes": 162235,
+      "records": 25
     }
   ],
-  "corpus_sha256": "a453aa53b8a57bfbdeee3a3e4b51075271a7f9f47bf1098011cd182a414043ff"
+  "corpus_sha256": "9f775e4014ac7dd23074958aa9062fd616dc293382c250dc6fcfb27ebc9c3390"
 }

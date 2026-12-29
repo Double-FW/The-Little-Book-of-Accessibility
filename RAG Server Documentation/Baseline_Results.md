@@ -107,3 +107,15 @@ Source revision `d2704e20bec23468560fa1c4a7e04ef8172eae2e`: 28 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.458036 |
 
 All existing floors pass, unchanged questions and labels. Development and challenge top-five hit counts are unchanged from Phase 2; reciprocal ranks vary (development MRR slightly lower for all three). BM25 challenge top-ten hits remain 9/10. No thresholds reduced, no challenge tuning, no general retrieval improvement claimed. RAG freshness, integrity and all 23 RAG unit tests, 15 source-discovery queries and 17 root unit tests (including relative-link checks and simulated Hugging Face publishing) passed. No live RAG/MCP or HF publication was exercised.
+
+## Phase 4 mobile guidance checkpoint
+
+Source revision `006e4b3b32e6e8bd28bff46543209370047a802e`: 28 selected sources, 804 chunks. S014 retains its ID and existing headings, adds evidence routes to all 49 guidelines (33 existing, 10 additional mobile/platform, six agentic). The QA source revision inspected was `26ef770bceb2d4058601400051f806972293f000`, AAET `ccb9d6111cc5303d07df8985d28264b0cccb96e9`, LGIR+S `f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f`. BBC direct access was blocked; no BBC-specific verification claimed. Canonical QA requirements, web procedures and AAET fixture checks are distinguished from native-device and participant evidence.
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.433135 |
+| Fielded lexical | 15/28 / 15/28 | 8/10 / 8/10 | 0.445918 |
+| Lexical fusion | 17/28 / 17/28 | 8/10 / 8/10 | 0.492560 |
+
+All existing floors pass; questions, evidence labels and challenge remain unchanged. Original benchmark increases from 16/28 to 17/28 at five; challenge top-five remains 8/10 and BM25 top-ten 9/10. Freshness, inventory, chunk and routing checks and 23 RAG unit tests pass. No live RAG/MCP, native app assessment, participant evaluation or Hugging Face publication exercised.
