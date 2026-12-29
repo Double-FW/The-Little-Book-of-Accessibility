@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "d2704e20bec23468560fa1c4a7e04ef8172eae2e",
+  "source_revision": "006e4b3b32e6e8bd28bff46543209370047a802e",
   "source_count": 28,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
@@ -135,7 +135,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "7a0d492f6c2e5e7291983ecf7fe1c2e724b7a56d"
+      "git_blob": "55fb30cb33ed43dbff88e6bab7b24b2cc9c51a28"
     },
     {
       "id": "S015",
