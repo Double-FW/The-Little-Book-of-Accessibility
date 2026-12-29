@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "006e4b3b32e6e8bd28bff46543209370047a802e",
+  "source_revision": "f31894f42d669bb4b55ae7c77f85ab422c7aab57",
   "source_count": 28,
   "selection": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material.",
   "sources": [
@@ -135,7 +135,7 @@
       "source_context": {
         "qualification": "Little Book programme and strategic guidance; not a normative standard, adopted organisational policy, maturity result, participant evidence or permission. Verify actual owner, source scope/review status and current specialist and primary sources; distinguish illustrative, historical and proposed material."
       },
-      "git_blob": "55fb30cb33ed43dbff88e6bab7b24b2cc9c51a28"
+      "git_blob": "9f60a4204c6073eb5775790667da65bd93b10ce4"
     },
     {
       "id": "S015",
@@ -315,9 +315,10 @@
     }
   ],
   "dependency_blobs": {
-    "AGENTS.md": "d7a8e14a15634004270192f028356386869ca71f",
+    "AGENTS.md": "b39b5b948a71a02d41b9dac37b0dc22235a4bab0",
     "The_Little_Book_of_Accessibility_Skill-Instruction.md": "ba1a8f9cad6f7524a68da6abffe93564a5dd0bd6",
-    "huggingface/export-config.json": "2edf9d2d749764f4337064f5a3170cbb9552d5c5"
+    "huggingface/export-config.json": "2edf9d2d749764f4337064f5a3170cbb9552d5c5",
+    "Mobile_Guideline_Index.md": "b3346a1fb4cda1f7c75699bb52125bf5f4b23b32"
   },
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
 }

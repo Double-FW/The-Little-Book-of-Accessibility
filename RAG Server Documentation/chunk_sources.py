@@ -31,7 +31,7 @@ import yaml
 from pathlib import Path
 from urllib.parse import unquote
 
-CHUNKER_VERSION = "0.6.0"
+CHUNKER_VERSION = "0.6.1"
 SCHEMA_VERSION = "1.1.0"
 import ast
 SOFT_HYPHEN = "\u00ad"
@@ -152,6 +152,12 @@ def build_units(lines, body_start, title):
                 j -= 1
             if j >= cur_start and re.fullmatch(r'<a id="dt-\d{2}"></a>', lines[j].strip()):
                 boundary = j
+        if level == 3:
+            j = i - 1
+            while j >= cur_start and not lines[j].strip():
+                j -= 1
+            if j >= cur_start and re.fullmatch(r'<a name="dfw-lba-mob-\d{3,}"></a>', lines[j].strip()):
+                boundary = j
         emit(cur_start, boundary, cur_path, cur_level)
         if first_heading and level == 1 and text == title:
             stack = []
@@ -229,8 +235,23 @@ def merge_small(lines, units, min_chars, max_chars):
     return out
 
 
-def owner_id(source,path,meta):
-    return None
+def mobile_guideline_ids(source, raw_text):
+    """Read stable names from the canonical mobile source, not from index mentions."""
+    if source["id"] != "S014":
+        return {}
+    matches = re.findall(
+        r'^<a name="(dfw-lba-mob-\d{3,})"></a>\n\n### ([^\n]+)\n\n\*\*Guideline ID:\*\* (DFW-LBA-MOB-\d{3,})$',
+        raw_text, re.M,
+    )
+    headings = re.findall(r'^### ([^\n]+)$', raw_text, re.M)
+    if len(matches) != len(headings) or len(set(headings)) != len(headings):
+        raise ValueError("Every mobile guideline must have a unique title and stable ID")
+    ids = {}
+    for anchor, heading, identifier in matches:
+        if anchor != identifier.lower() or identifier in ids.values() or heading in ids:
+            raise ValueError("Duplicate or mismatched mobile guideline identifier")
+        ids[heading] = identifier
+    return ids
 
 def record_authority(source,path):
     return source["authority"]
@@ -257,6 +278,7 @@ def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_
     if "title" not in meta:
         gaps.insert(0, "title")
 
+    guideline_ids = mobile_guideline_ids(source, raw_text)
     units=[]
     for u in build_units(lines,body_start,title):
         units.extend(split_unit(lines,u,max_chars))
@@ -265,13 +287,14 @@ def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_
     for n, u in enumerate(units, 1):
         text = "\n".join(lines[u["start"]:u["end"]])
         part = u.get("part")
+        identifier = guideline_ids.get(u["path"][-1]) if u["level"] == 3 else None
         chunks.append({
             "chunk_id": "%s:%s-%04d" % (repo_name, source["id"], n),
             "source_id": source["id"],
             "authority": record_authority(source,u["path"]),
             "selection_role": source["selection_role"],
             "source_map": source.get("source_map"),
-            "canonical_record_id": owner_id(source,u["path"],meta),
+            "canonical_record_id": identifier,
             "structured_pointer": None,
             "source_path": source["path"],
             "source_blob": source["git_blob"],
@@ -296,7 +319,7 @@ def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_
             "declared_metadata": flat,
             "metadata_gaps": gaps,
             "text": text,
-            "search_text": search_normalise(source["id"] + "\n" + title + "\n" + " > ".join(u["path"]) + "\n\n" + text),
+            "search_text": search_normalise(source["id"] + "\n" + title + "\n" + " > ".join(u["path"]) + "\n\n" + text + ("\n" + identifier if identifier and identifier not in text else "")),
         })
     return chunks, meta, body_start, lines
 
@@ -365,8 +388,8 @@ def build(root, inventory, min_chars, max_chars):
                            "metadata_gaps": chunks[0]["metadata_gaps"] if chunks else []})
         for c in chunks:
             c["source_context"] = source.get("source_context", {})
-            c["record_ids"]=[]
-            c["owned_record_ids"]=[]
+            c["record_ids"]=[c["canonical_record_id"]] if c["canonical_record_id"] else []
+            c["owned_record_ids"]=list(c["record_ids"])
         all_chunks.extend(chunks)
 
     path_to_id = {s["path"]: s["id"] for s in inventory["sources"]}

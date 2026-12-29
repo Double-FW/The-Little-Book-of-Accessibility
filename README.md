@@ -202,7 +202,7 @@ This catalogue links to the current guidance and the main book. The essay withou
 ### Product and interaction guidance
 | Document | Primary role |
 | --- | --- |
-| [Mobile First Accessibility UX Design Requirements and Testing Approaches.md](Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md) | Mobile-first requirements, implementation approaches, test procedures, and outcome-based validation. |
+| [Mobile First Accessibility UX Design Requirements and Testing Approaches.md](Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md) | Mobile-first requirements, design approaches, testing and evidence. [Browse the identified guidelines](Mobile_Guideline_Index.md). |
 | [Multimodal_Digital_Product_and_Service_Design_Guidance.md](Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md) | Inclusive interaction across visual, audio, tactile, and multiple input modalities on mobile, web, television, and voice interfaces. |
 
 ## Retrieval and routing guidance

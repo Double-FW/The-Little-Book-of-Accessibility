@@ -60,6 +60,8 @@ Retrieve the smallest relevant set, then add sources as the question requires. R
 | Locate a book lesson or remaining coverage gap | [Lesson Coverage Map](Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md) |
 | Detailed skill and answer workflow | [Skill instructions](The_Little_Book_of_Accessibility_Skill-Instruction.md), which remain pending owner approval |
 
+For mobile guideline references, use the [Mobile Guideline Index](Mobile_Guideline_Index.md) to resolve the full DFW-LBA-MOB-001-style identifier to its stable anchor. Cite the canonical guideline and pinned revision, not the index as evidence. Never renumber or reuse an identifier; distinguish it from QA test IDs and WCAG criteria.
+
 Use specialist sources linked from the chosen guide when their actual scope fits. Do not assume a linked repository, standard version, source licence or legal status is current without checking. A missing or inaccessible source is a gap, not permission to invent its contents.
 
 WCAG has four POUR principles. Satisfaction is an additional Double FW experience lens (Satisfactory in the owning draft), not a fifth WCAG principle; a reported satisfaction rating alone does not demonstrate the outcome. LGIR+S is an editorial draft; its agentic meaning of Robust is distinct from WCAG's. A technical pass, user satisfaction, maturity score, completed training or policy adoption does not independently establish inclusive outcomes or legal conformance.

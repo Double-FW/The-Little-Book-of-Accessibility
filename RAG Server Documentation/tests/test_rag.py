@@ -82,6 +82,19 @@ class Checks(unittest.TestCase):
     source=next(x for x in self.inv["sources"] if x["id"]==sid)
     config=json.loads((P.parent/"huggingface/export-config.json").read_text())
     self.assertIn(source["path"], config["files"])
+ def test_mobile_record_ids(self):
+  import eval_v2 as v
+  mobile=[x for x in self.chunks if x["source_id"]=="S014" and x["canonical_record_id"]]
+  ids={x["canonical_record_id"] for x in mobile}
+  self.assertTrue({f"DFW-LBA-MOB-{n:03d}" for n in range(1,50)} <= ids)
+  self.assertTrue(all(x["canonical_record_id"] in x["owned_record_ids"] and x["canonical_record_id"] in x["search_text"] for x in mobile))
+  by_id={x["chunk_id"]:x for x in self.chunks}
+  retriever=v.FieldedLexical(self.chunks)
+  for identifier in sorted(ids):
+   with self.subTest(identifier=identifier):
+    hit=retriever.retrieve(identifier,1)[0]
+    self.assertEqual(by_id[hit]["canonical_record_id"],identifier)
+    self.assertEqual(by_id[hit]["source_id"],"S014")
  def test_invalid_schema(self):
   bad=copy.deepcopy(self.chunks);bad[0]["source_revision"]="wrong"
   with self.assertRaises(ValueError):c.validate_records(bad,self.inv)
