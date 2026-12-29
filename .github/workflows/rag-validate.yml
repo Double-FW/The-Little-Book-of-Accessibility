@@ -6,7 +6,15 @@ on:
       - 'AGENTS.md'
       - 'README.md'
       - 'LICENSE'
-      - 'huggingface/export-config.json'
+      - 'huggingface/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'repository.yaml'
+      - 'governance/**'
+      - 'Knowledge_Source_Register.json'
+      - 'Guideline_Identifier_Convention.md'
+      - 'Mobile_Guideline_Index.md'
+      - 'NOTICE.md'
       - 'Knowledge Base Documents/**'
       - 'The_Little_Book_Of_Accessibility_Thinking.md'
       - 'The_Little_Book_of_Accessibility_Skill-Instruction.md'
@@ -39,3 +47,8 @@ jobs:
           python eval_retrieval.py --questions eval_holdback.json --validate --run
           python eval_v2.py --check-floor
           python -m unittest discover -s tests
+      - name: Validate identifier, metadata and publication safeguards
+        run: |
+          python -m pip install -r huggingface/requirements.txt
+          python -m unittest discover -s tests
+          python scripts/export_huggingface.py --output "${RUNNER_TEMP}/little-book-export-check"

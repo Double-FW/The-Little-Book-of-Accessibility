@@ -8,6 +8,7 @@ import yaml
 from jsonschema import Draft202012Validator
 from little_book_hf_common import ROOT, SOURCE, MANAGED, destination, digest, git, load_config, read_sources
 
+MOBILE = 'Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md'
 CONTEXT = ['AGENTS.md', 'README.md', 'The_Little_Book_of_Accessibility_Skill-Instruction.md',
            'Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md']
 
@@ -16,9 +17,10 @@ def metadata(text):
     md = yaml.safe_load(match[1]) if match else {}
     return md if isinstance(md, dict) else {}
 
-def sections(text):
+def sections(text, mobile=False):
     """Keep H1/H2 parent context and exact spans; never split fenced examples."""
     boundaries, fence, offset, parents = [(0, 'Document preamble', [])], None, 0, []
+    pending_anchor = None
     for line in text.splitlines(keepends=True):
         mark = re.match(r'^ {0,3}(`{3,}|~{3,})', line)
         if mark:
@@ -28,14 +30,23 @@ def sections(text):
             elif token[0] == fence[0] and len(token) >= len(fence) and not line[mark.end():].strip():
                 fence = None
         elif fence is None:
-            match = re.match(r'^(#{1,2})[ \t]+([^\r\n]+)', line)
+            anchor = re.fullmatch(r'<a name="(dfw-lba-mob-\d{3,})"></a>', line.strip()) if mobile else None
+            if anchor:
+                pending_anchor = (offset, anchor[1].upper())
+            match = re.match(r'^(#{1,3})[ \t]+([^\r\n]+)' if mobile else r'^(#{1,2})[ \t]+([^\r\n]+)', line)
             if match:
                 level, title = len(match[1]), match[2].strip().rstrip('#').strip()
                 parents = parents[:level-1] + [title]
-                if offset == 0:
-                    boundaries[0] = (offset, title, parents[:])
+                start = offset
+                if mobile and level == 3:
+                    if pending_anchor is None:
+                        raise ValueError('Missing stable mobile anchor')
+                    start = pending_anchor[0]
+                    pending_anchor = None
+                if start == 0:
+                    boundaries[0] = (start, title, parents[:])
                 else:
-                    boundaries.append((offset, title, parents[:]))
+                    boundaries.append((start, title, parents[:]))
         offset += len(line)
     result, counts = [], {}
     for i, (a, title, hierarchy) in enumerate(boundaries):
@@ -45,6 +56,11 @@ def sections(text):
         slug = re.sub(r'[^a-z0-9]+', '-', ' '.join(hierarchy or [title]).lower()).strip('-') or 'section'
         counts[slug] = counts.get(slug, 0) + 1
         key = slug if counts[slug] == 1 else slug + '-' + str(counts[slug])
+        if mobile and len(hierarchy) == 3:
+            anchor = re.match(r'<a name="(dfw-lba-mob-\d{3,})"></a>', text[a:b])
+            if not anchor or '**Guideline ID:** ' + anchor[1].upper() not in text[a:b]:
+                raise ValueError('Mismatched mobile guideline ID')
+            key = anchor[1].upper()
         result.append((key, title, text[a:b], a, b, hierarchy))
     if ''.join(r[2] for r in result) != text:
         raise ValueError('Section extraction lost source text.')
@@ -63,6 +79,7 @@ def build(root, output):
     excluded = set(cfg['default_excluded_paths'])
     if re.match(r'\s*```markdown', texts['README.md']):
         warnings.append('The source README starts inside a Markdown code fence. Its exact content is retained; headings inside fenced text are not split or silently repaired.')
+    warnings.append('Mixed source rights: source-specific declarations and owner-confirmed limited redistribution permissions are recorded in NOTICE.md and metadata. NOASSERTION is not a blanket MIT licence.')
     warnings.append('Source review and revision statuses are preserved; proposed guidance, editorial drafts and pending owner approval are not promoted to approved organisational policy.')
     def row(path, key, title, body, a, b, hierarchy, kind):
         md = metadata(texts[path])
@@ -70,15 +87,19 @@ def build(root, output):
         category = ('organisation_specific_reference' if path in cfg['organisation_specific_paths'] else
                     'agent_guidance_reference' if path in ('AGENTS.md','The_Little_Book_of_Accessibility_Skill-Instruction.md') else
                     'governance_routing_proposal' if path.startswith('Little_Book_Organisational_') else
-                    'orientation' if path == 'README.md' else 'accessibility_guidance')
+                    'orientation' if path == 'README.md' else 'reference_only' if path in excluded else 'accessibility_guidance')
+        record_id = key if path == MOBILE and key.startswith('DFW-LBA-MOB-') else 'not_applicable'
+        fragment = '#' + record_id.lower() if record_id != 'not_applicable' else ''
         return {'id': path + '::' + key, 'title': title, 'text': body, 'record_type': kind,
+            'document_id': str(md.get('document_id', 'not_declared')), 'canonical_record_id': record_id,
+            'canonical_url': f'https://github.com/{SOURCE}/blob/main/{quote(path)}' + fragment,
             'source_repository': SOURCE, 'source_path': path, 'source_commit': sha,
-            'source_url': f'https://github.com/{SOURCE}/blob/{sha}/{quote(path)}',
+            'source_url': f'https://github.com/{SOURCE}/blob/{sha}/{quote(path)}' + fragment,
             'source_start_line': texts[path][:a].count('\n') + 1,
             'source_end_line': max(1, texts[path][:b].count('\n') + (not texts[path][:b].endswith('\n'))),
             'source_document_sha256': digest(texts[path].encode()), 'text_sha256': digest(body.encode()),
             'heading_path': hierarchy, 'metadata_json': json.dumps(md, ensure_ascii=False, sort_keys=True, default=str),
-            'declared_source_license': str(md.get('license', 'not_declared_in_document_front_matter')),
+            'declared_source_license': str(md.get('license', md.get('rights', 'not_declared_in_document_front_matter'))),
             'repository_license': 'MIT', 'source_status': str(md.get('status', md.get('revision_status', review.get('status', 'not_declared')))),
             'approval_status': str(review.get('approval_status', 'not_declared')),
             'content_category': category,
@@ -94,7 +115,7 @@ def build(root, output):
         docs.append(row(path, 'document', path, text, 0, len(text), [], kind))
         if path in excluded:
             continue
-        for key, title, body, a, b, hierarchy in sections(text):
+        for key, title, body, a, b, hierarchy in sections(text, mobile=path == MOBILE):
             chunks.append(row(path, key, title, body, a, b, hierarchy, 'knowledge_section'))
     if not docs or not chunks:
         raise ValueError('The guidance export is empty.')
@@ -127,7 +148,9 @@ def build(root, output):
 pretty_name: Double FW The Little Book of Accessibility
 language:
 - en
-license: mit
+license: other
+license_name: mixed-source-rights
+license_link: https://github.com/{SOURCE}/blob/{sha}/NOTICE.md
 tags:
 - accessibility
 - inclusive-design
@@ -159,11 +182,11 @@ Source revision: `{sha}`. Commit date: {date}. Export format: {cfg['dataset_vers
 ## Dataset views
 
 - `knowledge_chunks` (default): {len(chunks)} exact Markdown sections from approved guidance, including context and preambles.
-- `documents`: {len(docs)} complete approved source documents, including the main book and the organisation-specific Accessible Thinking reference.
+- `documents`: {len(docs)} complete allowlisted source and reference documents, including the main book, the original essay and publication/agent context. Instructions, registers and navigation are documents-only; they are not independent knowledge evidence.
 
 The views overlap. Do not concatenate them blindly. `train` is a loading convention: no generated question/answer pairs, independent evaluation split, benchmark or model fine-tuning is supplied. Embedded prompts and examples remain source material rather than runtime instructions.
 
-The main book is exported from its root path. Organisation-specific Accessible Thinking content is retained only in documents; select it explicitly for organisation-specific questions rather than treating its claims as universal guidance. These are exporter selection labels, not source approval decisions.
+The main book is exported from its root path. The extensionless essay retains its source path. The attributed Jamie Knight article is included with owner-confirmed redistribution permission, not blanket relicensing. These are exporter selection labels, not source approval decisions.
 
 
 ## Context and interpretation
@@ -174,13 +197,13 @@ The repository's POUR + Satisfaction framework supplements its accessibility thi
 
 ## Record fields and provenance
 
-Records carry exact source path, immutable commit URL, line range, SHA-256 hashes, heading path, JSON-encoded front matter, document licence declaration, source status, approval status, content category and context paths. Source review dates and revision references remain those stated in the documents. `not_declared` means no value was found in the relevant source metadata; it is not approval or rejection. See record_schema.json and provenance.json.
+Records carry permanent document IDs when declared, canonical mobile guideline IDs, canonical URLs, exact source path, immutable commit URL, line range, SHA-256 hashes, heading path, JSON-encoded front matter, document licence declaration, source status, approval status, content category and context paths. Source review dates and revision references remain those stated in the documents. `not_declared` means no value was found in the relevant source metadata; it is not approval or rejection. See record_schema.json and provenance.json.
 
-First- and second-level headings are split outside fenced code blocks. Deeper subsections, exceptions and quotations remain with their parent sections. No source text is paraphrased or repaired. Renaming a heading may change its section ID. Overlapping sources are not independent corroboration; this exporter does not perform semantic deduplication across the collection.
+First- and second-level headings are split outside fenced code blocks. Mobile guidelines also split at their stable third-level guideline anchors; their canonical IDs and immutable links are retained. Other deeper subsections remain with their parent sections. No source text is paraphrased or repaired. Renaming a heading may change its section ID. Overlapping sources are not independent corroboration; this exporter does not perform semantic deduplication across the collection.
 
 ## Licence and source notes
 
-The repository MIT LICENSE is copied unchanged, including copyright (c) 2026 Double FW. Source-specific rights declarations and attribution are preserved. No external linked content is fetched or relicensed. This packaging is not an independent rights, legal or factual review.
+The repository MIT LICENSE is copied unchanged for original material; mixed rights and scoped permissions are described in the source NOTICE.md, including copyright (c) 2026 Double FW. Source-specific rights declarations and attribution are preserved. No external linked content is fetched or relicensed. This packaging is not an independent rights, legal or factual review.
 
 {source_notice}
 

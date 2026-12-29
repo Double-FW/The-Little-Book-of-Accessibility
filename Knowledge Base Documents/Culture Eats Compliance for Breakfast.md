@@ -19,6 +19,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-007
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Culture Eats Compliance for Breakfast.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S007
 ---
 
 # Culture eats compliance for breakfast

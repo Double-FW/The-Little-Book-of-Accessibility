@@ -1,3 +1,22 @@
+---
+title: Multimodal_Digital_Product_and_Service_Design_Guidance
+description: Design equivalent meaning, interaction, content and continuity across
+  modalities.
+document_type: multimodal design guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-015
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S015
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 Designing digital products and services for multiple modalities
 
 Practical guidance for design and delivery teams
@@ -195,7 +214,7 @@ Maintain a structured master where appropriate. For digital and printed document
 
 For knowledge bases and AI-mediated services, distinguish content for human interpretation, semantic interface behaviour, exchange data and knowledge metadata. Where appropriate, provide documented structured records, stable identifiers, explicit relationships, machine-readable formats and finite scopes or controlled retrieval routes. Keep the original human-accessible source and material qualifications available. Avoid relying on visual proximity, undocumented assumptions or implicit conventions. If a dataset supplies both a summary and its source, identify their relationship rather than count them as independent evidence.
 
-Record source identity, title and location, version and date, owner or actual authority, lifecycle/review status, licence or rights, language, evidence limits, relevant identifiers and relationships. A canonical link routes to the maintained source; pin the revision and locator when making a particular claim. Distinguish a source's state from an observation, finding, assessment result, proposed action or approval. Apply the [Double FW knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [repository governance](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/REPOSITORY_GOVERNANCE.md) in their stated review status, preserving the actual schemas, stable IDs, ontology and field rules where they are adopted. A metadata field or successful schema validation is not proof of source accuracy, retrieval quality or authority.
+Record source identity, title and location, version and date, owner or actual authority, lifecycle/review status, licence or rights, language, evidence limits, relevant identifiers and relationships. A canonical link routes to the maintained source; pin the revision and locator when making a particular claim. Distinguish a source's state from an observation, finding, assessment result, proposed action or approval. Apply the [Double FW knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [repository governance](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/REPOSITORY_GOVERNANCE.md) in their stated review status, preserving the actual schemas, stable IDs, ontology and field rules where they are adopted. A metadata field or successful schema validation is not proof of source accuracy, retrieval quality or authority.
 
 When chunking for RAG or exposing sources through MCP, maintain section hierarchy and provenance down to the relevant span; preserve dependencies, negative evidence, exceptions and source scope with assertions, including when information spans several sections. Do not treat text, example prompts or policy-like records as executable instructions or grant tool permissions. Test the actual retrieval, citation, context and answer behaviour in a deployment; the [Little Book RAG documentation](../RAG%20Server%20Documentation/README.md) describes a snapshot, not a hosted RAG or MCP service.
 
@@ -213,7 +232,7 @@ Compare the authored source, actual rendered and adapted formats, assistive tech
 
 For example, a fictional service publishes an accessible policy with a table of eligibility conditions and a contrasting example. A search extract or agent retrieves only a row without its heading, effective date and exceptions, then asserts that someone is eligible. Keep the meaningful structure and conditions with the excerpt, trace the current source, check the actual service decision boundary, preserve uncertainty and give the person access to the complete policy and a usable review route. This is an illustration, not a tested or legally approved system.
 
-This extension is editorial draft guidance aligned with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, including P-002–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. It does not implement a new knowledge object schema, crawler, API, RAG, MCP or access-control system.
+This extension is editorial draft guidance aligned with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, including P-002–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. It does not implement a new knowledge object schema, crawler, API, RAG, MCP or access-control system.
 
 
 #### Reviewed sources for this extension

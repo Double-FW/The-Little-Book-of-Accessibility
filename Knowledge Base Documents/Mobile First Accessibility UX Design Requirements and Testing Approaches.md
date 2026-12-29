@@ -1,3 +1,23 @@
+---
+title: Mobile First UX Design Requirements and Testing Approaches
+description: Stable mobile guidelines, platform evidence, scoped QA procedures and
+  agentic experience requirements.
+document_type: mobile design and test-planning guidance
+language: en-GB
+status: draft
+document_id: DFW-LBA-DOC-014
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S014
+guideline_namespace: DFW-LBA-MOB
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 # Mobile First UX Design Requirements and Testing Approaches
 
 ---

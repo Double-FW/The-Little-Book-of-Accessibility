@@ -9,6 +9,13 @@ topics: [LGIR+S, delegation, human oversight, agent-mediated access, comparable 
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-028
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S028
 ---
 
 # AI-mediated Accessibility and Agentic Experiences
@@ -116,7 +123,7 @@ A fictional meeting assistant can relay a discussion in a person's chosen format
 
 ## 9. Governance and source boundaries
 
-Consult the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. Preserve evidence provenance, uncertainty, human judgement and decision ownership. Use the [ethical data guidance](Disability%20Data%20Measurement%20and%20Evidence.md), relevant regulatory sources and authorised review. A maturity assessment belongs to the specialist maturity model, not a composite LGIR+S score or this guide. Preserve LGIR+S and pilot sources as draft/proposed, not approved standards. No local controls, deployment, human involvement, evaluation result, certification or legal applicability is asserted here.
+Consult the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. Preserve evidence provenance, uncertainty, human judgement and decision ownership. Use the [ethical data guidance](Disability%20Data%20Measurement%20and%20Evidence.md), relevant regulatory sources and authorised review. A maturity assessment belongs to the specialist maturity model, not a composite LGIR+S score or this guide. Preserve LGIR+S and pilot sources as draft/proposed, not approved standards. No local controls, deployment, human involvement, evaluation result, certification or legal applicability is asserted here.
 
 The [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) provides complementary voluntary risk-management guidance on resilience, transparency, oversight and accountable use. It does not establish LGIR+S criteria or certify agent accessibility; apply relevant actual obligations and local decisions separately.
 

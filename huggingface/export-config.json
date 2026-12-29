@@ -1,7 +1,7 @@
 {
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
   "destination_dataset": "GarethFW/The_Little_Book_of_Accessibility",
-  "dataset_version": "1.0.0",
+  "dataset_version": "1.1.0",
   "files": [
     "AGENTS.md",
     "Knowledge Base Documents/A Designed Experience for Everyone.md",
@@ -32,7 +32,13 @@
     "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
     "Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md",
     "Knowledge Base Documents/Inclusive Organisational Corporate Communications.md",
-    "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md"
+    "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+    "Knowledge Base Documents/Who gets to decide what accessibility is for?",
+    "Mobile_Guideline_Index.md",
+    "Guideline_Identifier_Convention.md",
+    "Knowledge_Source_Register.json",
+    "repository.yaml",
+    "NOTICE.md"
   ],
   "required_files": [
     "AGENTS.md",
@@ -43,6 +49,19 @@
     "The_Little_Book_of_Accessibility_Skill-Instruction.md"
   ],
   "approved_license_sha256": "7ef02bc0b6ba376de57be5f27784eef23df6a74068a4a2a172f95ba2c605b7af",
-  "default_excluded_paths": [],
-  "organisation_specific_paths": []
+  "default_excluded_paths": [
+    "README.md",
+    "AGENTS.md",
+    "The_Little_Book_of_Accessibility_Skill-Instruction.md",
+    "Mobile_Guideline_Index.md",
+    "Guideline_Identifier_Convention.md",
+    "Knowledge_Source_Register.json",
+    "repository.yaml",
+    "NOTICE.md"
+  ],
+  "organisation_specific_paths": [],
+  "approved_extensionless_paths": [
+    "Knowledge Base Documents/Who gets to decide what accessibility is for?"
+  ],
+  "rights_notice": "NOTICE.md"
 }

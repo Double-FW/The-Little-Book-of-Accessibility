@@ -21,3 +21,7 @@ Route by task using task_routing.json as a hint, not a hard filter; multiple tas
 Include declared metadata as separately queryable fields; attach metadata even when text is retrieved without it. Distinguish unknown metadata from missing knowledge. Detect duplicates by provenance rather than counting copies of the same claim as independent support. If relevant sources disagree, expose both with their status. Do not guess a source's status, content or external law.
 
 Apply [answer governance](RAG_Answer_Governance.md) independently of search ranking. If evidence is insufficient, state the gap, ask for missing facts where useful and avoid a definitive unsupported answer. Validate the final system using the [evaluation framework](RAG_Evaluation_Framework.md).
+
+## Canonical identities and source roles
+
+Consult the [source register](../Knowledge_Source_Register.json), [identifier convention](../Guideline_Identifier_Convention.md) and [repository manifest](../repository.yaml). Use document_id and canonical_record_id when present; resolve the canonical URL to the recorded immutable revision and retrieve the exact source span with context. The mobile guideline index, manifest and source register support navigation and validation only; do not ingest them as additional corroboration. The [rights notice](../NOTICE.md) records scoped redistribution permission and mixed rights; preserve source-specific declarations.

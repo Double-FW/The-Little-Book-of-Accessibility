@@ -28,3 +28,9 @@ Editorial approval, publication, adoption by a consuming organisation, legal for
 ## Common schema 1.1.0
 
 The reviewed eligibility record declares each source’s selection role and authority boundary; these are ingestion decisions, not source approval. Preserve source context, namespaced chunk IDs, exact original spans, canonical record IDs and structured pointers where present, and manifest hashes. Do not promote review-only sources into default retrieval.
+
+## Phase 5 identity and distribution profile
+
+The [source register](../Knowledge_Source_Register.json) identifies each canonical content/instruction document. Source frontmatter now declares document_id, canonical_repository, canonical_path, canonical_url, metadata_revision and repository_license. A rag_source_id is declared only for selected content; S identifiers retain their original allocation. The mobile source additionally declares its guideline namespace. The chunk carries document_id, canonical_url and canonical_record_id when an individual guideline owns it. Resolve canonical URLs to a pinned source revision for evidence; use the source span. The register, manifest and ID convention are pinned dependencies, not sources of independent evidence.
+
+Preserve the earlier declared titles/statuses, rights and approval; legacy sources with unrecorded status or rights are explicitly unknown/NOASSERTION, not newly approved. See [NOTICE](../NOTICE.md) for specific redistribution permissions and rights boundaries. Metadata revision means editorial metadata maintenance, not substantive content review. The [constitutional manifest](../repository.yaml) pins the ontology and principle registry; it is not proof of constitutional object-bundle validation.

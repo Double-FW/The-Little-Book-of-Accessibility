@@ -1,3 +1,21 @@
+---
+title: Inclusive Design Thinking – Roles, Methods, and Applied Frameworks
+description: Applied inclusive design roles, techniques and methods.
+document_type: design methodology guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-012
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive_Design_Thinking.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S012
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 # Inclusive Design Thinking – Roles, Methods, and Applied Frameworks   
 
 ---

@@ -52,7 +52,7 @@ class LittleBookSyncTests(unittest.TestCase):
         report = self.build()
         agent = next(x for x in self.rows('documents.jsonl') if x['source_path'] == 'AGENTS.md')
         original = exporter.metadata(self.git('show', 'HEAD:AGENTS.md').decode())
-        self.assertEqual(agent['declared_source_license'], str(original.get('license', 'not_declared_in_document_front_matter')))
+        self.assertEqual(agent['declared_source_license'], str(original.get('license', original.get('rights', 'not_declared_in_document_front_matter'))))
         self.assertEqual(agent['source_status'], str(original.get('status', original.get('revision_status', original.get('review', {}).get('status', 'not_declared')))))
         if original.get('license') == 'NOASSERTION':
             self.assertTrue(any('NOASSERTION' in w for w in report['source_warnings']))
@@ -164,9 +164,30 @@ class LittleBookSyncTests(unittest.TestCase):
         doc=next(x for x in self.rows('documents.jsonl') if x['source_path']=='README.md')
         self.assertEqual(doc['text'].encode(), self.git('show','HEAD:README.md'))
         pieces=[x for x in self.rows('knowledge_chunks.jsonl') if x['source_path']=='README.md']
-        self.assertEqual(''.join(x['text'] for x in pieces),doc['text'])
+        self.assertFalse(pieces, 'README is reference-only in Phase 5')
         original=exporter.metadata(self.git('show','HEAD:The_Little_Book_of_Accessibility_Skill-Instruction.md').decode())
         skill=next(x for x in self.rows('documents.jsonl') if x['source_path']=='The_Little_Book_of_Accessibility_Skill-Instruction.md')
         self.assertEqual(json.loads(skill['metadata_json'])['review'], original['review'])
+
+    def test_phase5_canonical_mobile_and_reference_roles(self):
+        self.build()
+        docs = self.rows('documents.jsonl')
+        chunks = self.rows('knowledge_chunks.jsonl')
+        c = common.load_config(ROOT)
+        self.assertTrue(set(c['default_excluded_paths']) <= {x['source_path'] for x in docs})
+        self.assertFalse(set(c['default_excluded_paths']) & {x['source_path'] for x in chunks})
+        mobile = [x for x in chunks if x['canonical_record_id'].startswith('DFW-LBA-MOB-')]
+        self.assertEqual({x['canonical_record_id'] for x in mobile}, {f'DFW-LBA-MOB-{n:03d}' for n in range(1,50)})
+        self.assertEqual(len(mobile),49)
+        for row in mobile:
+            self.assertEqual(row['document_id'],'DFW-LBA-DOC-014')
+            self.assertTrue(row['source_url'].endswith('#'+row['canonical_record_id'].lower()))
+            self.assertIn(row['canonical_record_id'],row['text'])
+        essay=next(x for x in docs if x['source_path']=='Knowledge Base Documents/Who gets to decide what accessibility is for?')
+        self.assertEqual(essay['document_id'],'DFW-LBA-DOC-017')
+        article=next(x for x in docs if x['source_path']=='Knowledge Base Documents/A Designed Experience for Everyone.md')
+        self.assertEqual(article['declared_source_license'],'NOASSERTION')
+        self.assertEqual(json.loads(article['metadata_json'])['author'],'Jamie Knight')
+        self.assertIn('license: other', (self.out/'README.md').read_text())
 
 if __name__ == '__main__': unittest.main()

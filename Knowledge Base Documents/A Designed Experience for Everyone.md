@@ -1,3 +1,29 @@
+---
+title: A Designed Experience for Everyone
+description: Original article on applying design intent to the whole experience; includes
+  a separately labelled Double FW editorial note.
+document_type: historical attributed article
+language: en-GB
+status: historical attributed article
+document_id: DFW-LBA-DOC-002
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/A Designed Experience for Everyone.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S002
+author: Jamie Knight
+license: NOASSERTION
+original_publication: https://a11yquest.com/guides/principles/designed-experience/
+distribution_permission:
+  status: repository owner confirmed permission for RAG and Hugging Face redistribution
+  confirmed_on: '2026-12-29'
+  limitations: No general relicensing or other downstream rights inferred; preserve attribution and distinguish Double FW
+    editorial note.
+review:
+  approval_status: unknown
+---
+
 # A De­signed Ex­pe­ri­ence for Every­one
 
 ## A principle for ensuring a consistent and considered design for everyone.

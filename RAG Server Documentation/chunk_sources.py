@@ -31,7 +31,7 @@ import yaml
 from pathlib import Path
 from urllib.parse import unquote
 
-CHUNKER_VERSION = "0.6.1"
+CHUNKER_VERSION = "0.7.0"
 SCHEMA_VERSION = "1.1.0"
 import ast
 SOFT_HYPHEN = "\u00ad"
@@ -278,6 +278,8 @@ def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_
     if "title" not in meta:
         gaps.insert(0, "title")
 
+    if meta.get("document_id") != source.get("document_id") or meta.get("canonical_url") != source.get("canonical_url") or meta.get("rag_source_id") != source["id"]:
+        raise ValueError("Canonical source identity mismatch: " + source["path"])
     guideline_ids = mobile_guideline_ids(source, raw_text)
     units=[]
     for u in build_units(lines,body_start,title):
@@ -295,6 +297,8 @@ def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_
             "selection_role": source["selection_role"],
             "source_map": source.get("source_map"),
             "canonical_record_id": identifier,
+            "document_id": source["document_id"],
+            "canonical_url": source["canonical_url"] + ("#" + identifier.lower() if identifier else ""),
             "structured_pointer": None,
             "source_path": source["path"],
             "source_blob": source["git_blob"],
@@ -388,8 +392,8 @@ def build(root, inventory, min_chars, max_chars):
                            "metadata_gaps": chunks[0]["metadata_gaps"] if chunks else []})
         for c in chunks:
             c["source_context"] = source.get("source_context", {})
-            c["record_ids"]=[c["canonical_record_id"]] if c["canonical_record_id"] else []
-            c["owned_record_ids"]=list(c["record_ids"])
+            c["record_ids"]=[c["document_id"]] + ([c["canonical_record_id"]] if c["canonical_record_id"] else [])
+            c["owned_record_ids"]=[c["canonical_record_id"]] if c["canonical_record_id"] else []
         all_chunks.extend(chunks)
 
     path_to_id = {s["path"]: s["id"] for s in inventory["sources"]}
@@ -443,6 +447,8 @@ def validate_records(records, inventory):
         if any(not isinstance(c[k],str) for k in required if k not in ("heading_path","status","approval_status","licence")): raise ValueError("Wrong schema type")
         s=by_id.get(c["source_id"])
         if not s or c["source_path"]!=s["path"] or c["source_blob"]!=s["git_blob"] or c["source_revision"]!=inventory["source_revision"] or c["source_repository"]!=inventory["source_repository"]: raise ValueError("Invalid provenance")
+        if c.get("document_id") != s.get("document_id") or c.get("canonical_url") != s.get("canonical_url") + ("#" + c["canonical_record_id"].lower() if c.get("canonical_record_id") else ""):
+            raise ValueError("Invalid canonical identity")
         if not isinstance(c["heading_path"],list) or not all(isinstance(x,str) for x in c["heading_path"]): raise ValueError("Invalid heading")
         if not isinstance(c.get("owned_record_ids"),list) or not set(c["owned_record_ids"]) <= set(c["record_ids"]): raise ValueError("Invalid record ownership")
         if c["selection_role"]!="review_only" or not 1<=c["line_start"]<=c["line_end"] or c["char_count"]!=len(c["text"]): raise ValueError("Invalid span or scope")

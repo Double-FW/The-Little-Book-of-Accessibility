@@ -10,6 +10,15 @@ use_case: "Supporting accessibility, design and engineering management"
 source_basis: "Author's lessons from managing an accessibility and inclusive design programme for 18 years; editorially expanded from the supplied knowledge base"
 revision_scope: "Editorial clarification, practical navigation and agentic experience guidance; no new legal or standards assessment"
 rights: "MIT licence"
+document_id: DFW-LBA-DOC-019
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: The_Little_Book_Of_Accessibility_Thinking.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/The_Little_Book_Of_Accessibility_Thinking.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S019
+review:
+  approval_status: unknown
 ---
 
 # Little Book of Accessibility Thinking

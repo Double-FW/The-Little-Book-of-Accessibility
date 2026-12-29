@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://double-fw.github.io/Terminology-and-Principles/schemas/repository.schema.json",
+  "type": "object",
+  "properties": {
+    "repository": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]+/[a-z][a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "owner": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "ontology_version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "principle_registry_version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "authority_level": {
+          "enum": [
+            "legislation",
+            "regulation",
+            "formal_standards",
+            "organisational_policy",
+            "governance_frameworks",
+            "guidance",
+            "opinion"
+          ]
+        },
+        "maintainer": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "review_cycle": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "authority_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "type": "string",
+                "format": "uri-reference",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "source",
+              "revision",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^x_[a-z][a-z0-9_]+$"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "base": {
+                "enum": [
+                  "person",
+                  "community",
+                  "stakeholder",
+                  "goal",
+                  "task",
+                  "journey",
+                  "interaction",
+                  "outcome",
+                  "need",
+                  "barrier",
+                  "accommodation",
+                  "capability",
+                  "policy",
+                  "control",
+                  "risk",
+                  "evidence",
+                  "assessment",
+                  "decision",
+                  "practice",
+                  "ownership",
+                  "resource",
+                  "agent",
+                  "knowledge_object",
+                  "recommendation",
+                  "confidence",
+                  "provenance",
+                  "principle",
+                  "claim",
+                  "assertion",
+                  "finding",
+                  "measure",
+                  "comparable_experience"
+                ]
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "id",
+              "label",
+              "base",
+              "definition"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "version",
+        "owner",
+        "ontology_version",
+        "principle_registry_version",
+        "authority_level"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "repository"
+  ],
+  "additionalProperties": false
+}

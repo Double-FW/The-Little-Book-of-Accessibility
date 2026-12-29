@@ -9,6 +9,13 @@ topics: [risk-based assessment, technical conformance, comparative experience, e
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-024
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S024
 ---
 
 # Accessibility Testing, Evaluation and Assurance
@@ -99,7 +106,7 @@ A booking flow passes a configured automated scan. Manual review finds that retu
 
 The specialist [test-led delivery framework](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Test_Led_Delivery_Framework.md), [assurance framework](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md), and canonical test library govern the procedures and decision vocabulary within QA. The [AAET evidence guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md) is review guidance for pilot methods. [W3C involving users in evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) independently supports combining user evaluation and technical assessment, with explicit study limitations; it does not confer authority on Double FW methods. W3C WCAG-EM is a supporting methodology, not an alternative standard.
 
-This guide applies the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Keep source status, actual evidence, assumptions and accountable human judgement visible. There is no actual execution, product result, consent, release approval, legal finding or deployed tool in this draft. Specialist links require separate retrieval and current-version verification.
+This guide applies the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Keep source status, actual evidence, assumptions and accountable human judgement visible. There is no actual execution, product result, consent, release approval, legal finding or deployed tool in this draft. Specialist links require separate retrieval and current-version verification.
 
 ### Reviewed specialist revisions
 

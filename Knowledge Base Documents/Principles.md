@@ -20,6 +20,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-016
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Principles.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Principles.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S016
 ---
 
 # Principles: four lenses for accessible and inclusive experiences
@@ -167,4 +174,4 @@ For applied guidance, see [Accessible and Inclusive Brand Experiences](Accessibl
 
 ## Supporting evidence and source scope
 
-[Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) (in review) provides constitutional principles for comparable experience, evidence, provenance and accountability. [POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) and [Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) (drafts) provide the maintained Double FW experience lenses. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supplements WCAG for cognitive and learning needs, not a new normative criterion or validation of the ten cognitive principles.
+[Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) (in review) provides constitutional principles for comparable experience, evidence, provenance and accountability. [POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) and [Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) (drafts) provide the maintained Double FW experience lenses. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supplements WCAG for cognitive and learning needs, not a new normative criterion or validation of the ten cognitive principles.

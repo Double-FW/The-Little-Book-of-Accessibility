@@ -1,10 +1,10 @@
 {
-  "chunker_version": "0.6.1",
+  "chunker_version": "0.7.0",
   "schema_version": "1.1.0",
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
-  "source_revision": "f31894f42d669bb4b55ae7c77f85ab422c7aab57",
+  "source_revision": "d6cda2e0601c40a52fa9b0f6aaf1d52d89dd372e",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,27 +12,37 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 805,
+  "chunk_count": 806,
   "source_count": 28,
   "char_count": {
     "min": 18,
-    "median": 671,
+    "median": 675,
     "max": 8658
   },
   "chunks_below_min": 281,
   "chunks_above_max": 3,
-  "sources_without_frontmatter": 9,
+  "sources_without_frontmatter": 0,
   "frontmatter_keys_seen": [
     "artifact_type",
     "audience",
     "author",
     "authority",
+    "canonical_path",
+    "canonical_repository",
+    "canonical_url",
     "date",
     "description",
+    "distribution_permission",
+    "document_id",
     "document_type",
+    "guideline_namespace",
     "language",
     "license",
+    "metadata_revision",
     "organisation",
+    "original_publication",
+    "rag_source_id",
+    "repository_license",
     "review",
     "revision_date",
     "revision_scope",
@@ -53,9 +63,19 @@
     "audience",
     "author",
     "authority",
+    "canonical_path",
+    "canonical_repository",
+    "canonical_url",
     "date",
     "description",
+    "distribution_permission",
+    "document_id",
+    "guideline_namespace",
+    "metadata_revision",
     "organisation",
+    "original_publication",
+    "rag_source_id",
+    "repository_license",
     "revision_date",
     "revision_scope",
     "scope",
@@ -73,26 +93,39 @@
       "source_id": "S002",
       "path": "Knowledge Base Documents/A Designed Experience for Everyone.md",
       "chunks": 4,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "A Designed Experience for Everyone",
-        "status": "unknown",
+        "status": "historical attributed article",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "historical attributed article",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "A Designed Experience for Everyone",
+          "description": "Original article on applying design intent to the whole experience; includes a separately labelled Double FW editorial note.",
+          "document_type": "historical attributed article",
+          "language": "en-GB",
+          "status": "historical attributed article",
+          "document_id": "DFW-LBA-DOC-002",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/A Designed Experience for Everyone.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S002",
+          "author": "Jamie Knight",
+          "license": "NOASSERTION",
+          "original_publication": "https://a11yquest.com/guides/principles/designed-experience/",
+          "distribution_permission.status": "repository owner confirmed permission for RAG and Hugging Face redistribution",
+          "distribution_permission.confirmed_on": "2026-12-29",
+          "distribution_permission.limitations": "No general relicensing or other downstream rights inferred; preserve attribution and distinguish Double FW editorial note.",
+          "review.approval_status": "unknown"
+        }
       }
     },
     {
@@ -133,7 +166,14 @@
             "comparative task evaluation"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-003",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S003"
         }
       }
     },
@@ -169,7 +209,14 @@
             "analysts and researchers",
             "AI and retrieval systems"
           ],
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-005",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Business Case for Accessibility and Inclusion.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S005"
         }
       }
     },
@@ -177,26 +224,34 @@
       "source_id": "S006",
       "path": "Knowledge Base Documents/Cognitive Design Principles.md",
       "chunks": 12,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "Cognitive Design Principles",
         "status": "unknown",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "cognitive design guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Cognitive Design Principles",
+          "description": "Design for comprehension, recognition, predictability, control and cognitive demands.",
+          "document_type": "cognitive design guidance",
+          "language": "en-GB",
+          "status": "unknown",
+          "document_id": "DFW-LBA-DOC-006",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Cognitive Design Principles.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S006",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
@@ -236,7 +291,14 @@
             "measurement"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-007",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Culture Eats Compliance for Breakfast.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S007"
         }
       }
     },
@@ -244,26 +306,34 @@
       "source_id": "S008",
       "path": "Knowledge Base Documents/Design_Strategy.md",
       "chunks": 92,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "Inclusive Design Strategy – Organisational, Brand, and Experience Framework",
         "status": "unknown",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "design strategy guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Inclusive Design Strategy – Organisational, Brand, and Experience Framework",
+          "description": "Connect organisational and brand intent with inclusive design practice and language.",
+          "document_type": "design strategy guidance",
+          "language": "en-GB",
+          "status": "unknown",
+          "document_id": "DFW-LBA-DOC-008",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Design_Strategy.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Design_Strategy.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S008",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
@@ -303,7 +373,14 @@
             "evidence and accountability"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-009",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S009"
         }
       }
     },
@@ -311,78 +388,102 @@
       "source_id": "S010",
       "path": "Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md",
       "chunks": 35,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)",
         "status": "unknown",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "enterprise strategy guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)",
+          "description": "Integrate accessibility and satisfaction into enterprise delivery and evidence.",
+          "document_type": "enterprise strategy guidance",
+          "language": "en-GB",
+          "status": "unknown",
+          "document_id": "DFW-LBA-DOC-010",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S010",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
       "source_id": "S011",
       "path": "Knowledge Base Documents/Inclusive_Design_Management.md",
       "chunks": 62,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
-        "title": "Inclusive_Design_Management",
+        "title": "Inclusive Design Management",
         "status": "unknown",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "design management guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Inclusive Design Management",
+          "description": "Embed inclusive practice in design leadership, decisions and delivery.",
+          "document_type": "design management guidance",
+          "language": "en-GB",
+          "status": "unknown",
+          "document_id": "DFW-LBA-DOC-011",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Inclusive_Design_Management.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Management.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S011",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
       "source_id": "S012",
       "path": "Knowledge Base Documents/Inclusive_Design_Thinking.md",
       "chunks": 89,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "Inclusive Design Thinking – Roles, Methods, and Applied Frameworks",
         "status": "unknown",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "design methodology guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Inclusive Design Thinking – Roles, Methods, and Applied Frameworks",
+          "description": "Applied inclusive design roles, techniques and methods.",
+          "document_type": "design methodology guidance",
+          "language": "en-GB",
+          "status": "unknown",
+          "document_id": "DFW-LBA-DOC-012",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Inclusive_Design_Thinking.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S012",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
@@ -390,9 +491,7 @@
       "path": "Knowledge Base Documents/Little Book Lesson Coverage Map.md",
       "chunks": 4,
       "frontmatter_present": true,
-      "metadata_gaps": [
-        "approval_status"
-      ],
+      "metadata_gaps": [],
       "metadata": {
         "title": "Little Book lesson coverage map",
         "status": "draft",
@@ -409,7 +508,15 @@
           "status": "draft",
           "language": "en-GB",
           "document_type": "coverage map",
-          "license": "MIT"
+          "license": "MIT",
+          "document_id": "DFW-LBA-DOC-013",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Little Book Lesson Coverage Map.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S013",
+          "review.approval_status": "unknown"
         }
       }
     },
@@ -417,52 +524,69 @@
       "source_id": "S014",
       "path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
       "chunks": 63,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "Mobile First UX Design Requirements and Testing Approaches",
-        "status": "unknown",
+        "status": "draft",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "mobile design and test-planning guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Mobile First UX Design Requirements and Testing Approaches",
+          "description": "Stable mobile guidelines, platform evidence, scoped QA procedures and agentic experience requirements.",
+          "document_type": "mobile design and test-planning guidance",
+          "language": "en-GB",
+          "status": "draft",
+          "document_id": "DFW-LBA-DOC-014",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S014",
+          "guideline_namespace": "DFW-LBA-MOB",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
       "source_id": "S015",
       "path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
       "chunks": 87,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
-        "title": "1 Purpose and intended outcomes",
+        "title": "Multimodal_Digital_Product_and_Service_Design_Guidance",
         "status": "unknown",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "multimodal design guidance",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Multimodal_Digital_Product_and_Service_Design_Guidance",
+          "description": "Design equivalent meaning, interaction, content and continuity across modalities.",
+          "document_type": "multimodal design guidance",
+          "language": "en-GB",
+          "status": "unknown",
+          "document_id": "DFW-LBA-DOC-015",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S015",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
+        }
       }
     },
     {
@@ -503,7 +627,14 @@
             "functional needs"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-016",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Principles.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Principles.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S016"
         }
       }
     },
@@ -511,47 +642,55 @@
       "source_id": "S017",
       "path": "Knowledge Base Documents/Who gets to decide what accessibility is for?",
       "chunks": 6,
-      "frontmatter_present": false,
-      "metadata_gaps": [
-        "title",
-        "status",
-        "approval_status",
-        "licence",
-        "document_type",
-        "language"
-      ],
+      "frontmatter_present": true,
+      "metadata_gaps": [],
       "metadata": {
         "title": "Who gets to decide what accessibility is for?",
-        "status": "unknown",
+        "status": "opinion and practice reflection",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "MIT",
         "repository_licence": "MIT License (repository LICENSE)",
-        "document_type": "unknown",
-        "language": "unknown",
-        "status_source_key": null,
-        "licence_source_key": null,
-        "declared_metadata": {}
+        "document_type": "practice-based essay",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Who gets to decide what accessibility is for?",
+          "description": "Reflect on agency, participation and AI-supported accessibility.",
+          "document_type": "practice-based essay",
+          "language": "en-GB",
+          "status": "opinion and practice reflection",
+          "document_id": "DFW-LBA-DOC-017",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Who gets to decide what accessibility is for?",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Who%20gets%20to%20decide%20what%20accessibility%20is%20for%3F",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S017",
+          "author": "Gareth Ford Williams",
+          "distribution_permission.status": "author confirmed original material and permission for Hugging Face redistribution",
+          "distribution_permission.confirmed_on": "2026-12-29",
+          "license": "MIT",
+          "review.approval_status": "unknown"
+        }
       }
     },
     {
       "source_id": "S018",
       "path": "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
-      "chunks": 19,
+      "chunks": 20,
       "frontmatter_present": true,
-      "metadata_gaps": [
-        "approval_status",
-        "licence"
-      ],
+      "metadata_gaps": [],
       "metadata": {
         "title": "The Little Book of Accessibility: organisational agent and workflow alignment",
         "status": "Proposed guidance for local adoption",
         "approval_status": "unknown",
-        "licence": "unknown",
+        "licence": "NOASSERTION",
         "repository_licence": "MIT License (repository LICENSE)",
         "document_type": "Governance reference and knowledge-routing proposal",
         "language": "en-GB",
         "status_source_key": "status",
-        "licence_source_key": null,
+        "licence_source_key": "license",
         "declared_metadata": {
           "title": "The Little Book of Accessibility: organisational agent and workflow alignment",
           "version": "2.0",
@@ -562,7 +701,16 @@
           "source_repository": "Double-FW/The-Little-Book-of-Accessibility",
           "source_revision": "9e2eff906a58cf00de72ad866cf121be555aa2f8",
           "scope": "Agent knowledge selection, decision support, workflow placement and human accountability",
-          "authority": "Advisory; does not grant agent permissions or establish organisational policy"
+          "authority": "Advisory; does not grant agent permissions or establish organisational policy",
+          "document_id": "DFW-LBA-DOC-018",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S018",
+          "review.approval_status": "unknown",
+          "license": "NOASSERTION"
         }
       }
     },
@@ -571,9 +719,7 @@
       "path": "The_Little_Book_Of_Accessibility_Thinking.md",
       "chunks": 92,
       "frontmatter_present": true,
-      "metadata_gaps": [
-        "approval_status"
-      ],
+      "metadata_gaps": [],
       "metadata": {
         "title": "Little Book of Accessibility Thinking",
         "status": "Revised editorial draft for author review",
@@ -595,7 +741,15 @@
           "use_case": "Supporting accessibility, design and engineering management",
           "source_basis": "Author's lessons from managing an accessibility and inclusive design programme for 18 years; editorially expanded from the supplied knowledge base",
           "revision_scope": "Editorial clarification, practical navigation and agentic experience guidance; no new legal or standards assessment",
-          "rights": "MIT licence"
+          "rights": "MIT licence",
+          "document_id": "DFW-LBA-DOC-019",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "The_Little_Book_Of_Accessibility_Thinking.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/The_Little_Book_Of_Accessibility_Thinking.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S019",
+          "review.approval_status": "unknown"
         }
       }
     },
@@ -636,7 +790,14 @@
             "evidence and improvement"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-021",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S021"
         }
       }
     },
@@ -677,7 +838,14 @@
             "agentic customer service"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-022",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S022"
         }
       }
     },
@@ -718,7 +886,14 @@
             "reporting and correction"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-023",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S023"
         }
       }
     },
@@ -760,7 +935,14 @@
             "release decisions"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-024",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S024"
         }
       }
     },
@@ -802,7 +984,14 @@
             "collective personas"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-025",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Inclusive Research Participation and Co-design.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S025"
         }
       }
     },
@@ -845,7 +1034,14 @@
             "reporting"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-026",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Disability Data Measurement and Evidence.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S026"
         }
       }
     },
@@ -888,7 +1084,14 @@
             "customer experience"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-027",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessible%20and%20Inclusive%20Brand%20Experiences.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S027"
         }
       }
     },
@@ -932,7 +1135,14 @@
             "governance"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-028",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S028"
         }
       }
     },
@@ -978,7 +1188,14 @@
             "agentic support"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-029",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S029"
         }
       }
     },
@@ -1024,7 +1241,14 @@
             "production handoff"
           ],
           "license": "MIT",
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-030",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Inclusive Organisational Corporate Communications.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Organisational%20Corporate%20Communications.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S030"
         }
       }
     },
@@ -1070,7 +1294,14 @@
             "GE–McKinsey Nine-Box Matrix",
             "evidence and governance"
           ],
-          "review.approval_status": "not yet approved"
+          "review.approval_status": "not yet approved",
+          "document_id": "DFW-LBA-DOC-031",
+          "canonical_repository": "Double-FW/The-Little-Book-of-Accessibility",
+          "canonical_path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+          "canonical_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md",
+          "metadata_revision": "2026-12-29",
+          "repository_license": "MIT",
+          "rag_source_id": "S031"
         }
       }
     }
@@ -1078,34 +1309,40 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "c1ddf78e9f955525029acea4ffabdde41cbf190c600cca0e77231804e4fc55ee",
-      "bytes": 749825,
-      "records": 232
+      "decoded_sha256": "90e93ad9314bbb5ff2c4bbc0bc0f87d7626968c65cc9832ca9e3f5341dd8ea30",
+      "bytes": 745875,
+      "records": 173
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "4c0beb18d0e95054bad263d07b98a77b5e8bc1e0af84889397aee6444bfd3309",
-      "bytes": 749213,
-      "records": 224
+      "decoded_sha256": "cd243b3e66581edac9fe26ed712dac0813e50a12be467dd6dbc55b336c60b901",
+      "bytes": 743545,
+      "records": 204
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "ded7873182eeada3a1d625c4a0dbc2941d1fdc8bf2954684e714e54408bcefca",
-      "bytes": 747885,
-      "records": 188
+      "decoded_sha256": "5a7b83003e11f9761dd29ba2ca597a6186f71cf8fd538d0944f5b5b0a15af4ce",
+      "bytes": 748614,
+      "records": 149
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "aded140c41da34d091d455ce26cc1b5249cec0b424518f9ca3f1ab24b620089a",
-      "bytes": 745637,
-      "records": 133
+      "decoded_sha256": "09e9c41d5e5db6e2b67e14e0e6ba3098b3221c9b5c25091283a805c9abd87eab",
+      "bytes": 748613,
+      "records": 148
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "a399bce7d9518c7d65e552ec109de5dc4ebe9c64ff2de386409cdd5d6c20de9e",
-      "bytes": 182975,
-      "records": 28
+      "decoded_sha256": "6c7c0db93234e6670f555870fe430f963b2f44c460ec2d3885c54bb00b5bafce",
+      "bytes": 742175,
+      "records": 113
+    },
+    {
+      "path": "chunks-006.jsonl.gz",
+      "decoded_sha256": "db8ba5a78fafa6ac2ba0ff0b13253d9553f6cc2cf1f980e591362c89a5332e53",
+      "bytes": 132664,
+      "records": 19
     }
   ],
-  "corpus_sha256": "3b157233e9f46b800749eb893b2ee6bb86ac7ab2e190dc49ffe154f4d966bb8e"
+  "corpus_sha256": "e37f50a2e1ccec45122c21e1f31a6f12bae1d318b804d7c26912b32d170a4884"
 }

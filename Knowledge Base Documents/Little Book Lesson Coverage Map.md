@@ -5,6 +5,15 @@ status: "draft"
 language: "en-GB"
 document_type: "coverage map"
 license: "MIT"
+document_id: DFW-LBA-DOC-013
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Little Book Lesson Coverage Map.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S013
+review:
+  approval_status: unknown
 ---
 
 # Little Book lesson coverage map

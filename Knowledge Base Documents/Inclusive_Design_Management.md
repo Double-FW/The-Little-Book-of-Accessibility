@@ -1,3 +1,21 @@
+---
+title: Inclusive Design Management
+description: Embed inclusive practice in design leadership, decisions and delivery.
+document_type: design management guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-011
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive_Design_Management.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Management.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S011
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
+
 ## Embedding Inclusion into Design Management
 
 ### Instruction  

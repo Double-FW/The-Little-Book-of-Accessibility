@@ -131,3 +131,15 @@ Source revision `f31894f42d669bb4b55ae7c77f85ab422c7aab57`: 28 selected sources 
 | Lexical fusion | 17/28 / 17/28 | 9/10 / 9/10 | 0.486607 |
 
 All existing floors pass. Original top-five benchmark remains 17/28 and holdback remains 8/10; BM25 challenge top-ten stays 9/10. Fusion challenge top-five increases by one without challenge tuning; these are limited offline results. Freshness, inventory, chunk and routing checks, 24 RAG unit tests, 19 root unit tests (including the new ID/index and layout checks), and local GFM rendering structure checks passed. No live RAG/MCP or Hugging Face publication was exercised.
+
+## Phase 5 repository integration checkpoint
+
+Source revision `d6cda2e0601c40a52fa9b0f6aaf1d52d89dd372e`: 28 selected RAG sources, 806 chunks; all existing S and mobile guideline IDs remain. Added 29 permanent document identities including the non-evidence skill instructions, canonical URLs, explicit source rights/review metadata, pinned constitutional manifest and source register as navigation dependencies. The user confirmed the attributed article's RAG/Hugging Face redistribution and the original extensionless essay's Hugging Face distribution; no broader licence inferred. See [Phase 5 review](../Phase_5_Integration_Review.md).
+
+| Engine | Development hit / complete @5 (28) | Challenge hit / complete @5 (10) | Development MRR |
+| --- | --- | --- | --- |
+| BM25 | 17/28 / 17/28 | 8/10 / 8/10 | 0.430159 |
+| Fielded lexical | 15/28 / 15/28 | 8/10 / 8/10 | 0.457823 |
+| Lexical fusion | 17/28 / 17/28 | 9/10 / 9/10 | 0.486607 |
+
+All prior floors, questions and evidence labels are unchanged; no challenge tuning. Original benchmark 17/28 top-five, holdback 8/10 top-five, 9/10 top-ten. RAG integrity/freshness, 24 RAG tests (49/49 exact mobile IDs first), 22 root tests, pinned manifest schema and metadata-only constitutional validator passed. Local HF 1.1.0 export verified 37 source files including licence, 36 complete document records and 555 knowledge sections from 28 distinct content sources; exactly 49 mobile guideline sections, reference assets separated, both original source texts preserved. Local export only, not publication. The public HF card showed the pre-Phase-4 source revision 25f346223dd3a5061cc349b807a430f849fc5eea before these changes; verify after merge and workflow execution. No live RAG/MCP deployment or full constitutional object-bundle validation.

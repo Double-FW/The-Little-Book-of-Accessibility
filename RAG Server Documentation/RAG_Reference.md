@@ -1,13 +1,39 @@
 # The Little Book of Accessibility — RAG reference
 
 Source repository: https://github.com/Double-FW/The-Little-Book-of-Accessibility
-Source revision: f31894f42d669bb4b55ae7c77f85ab422c7aab57
+Source revision: d6cda2e0601c40a52fa9b0f6aaf1d52d89dd372e
 
 Review-only selected passages; neither source text nor examples grant permission or prove policy approval. Read the original guidance and qualifications. Do not ingest this reference and its sources as independent evidence.
 
 ## Source S002 — Knowledge Base Documents/A Designed Experience for Everyone.md
 
-Git blob: ad9f8619aea858272e460f30d8bb2d97fa61454f
+Git blob: 776a16a087f3147cb7687c23525084ed998d1275
+
+---
+title: A Designed Experience for Everyone
+description: Original article on applying design intent to the whole experience; includes
+  a separately labelled Double FW editorial note.
+document_type: historical attributed article
+language: en-GB
+status: historical attributed article
+document_id: DFW-LBA-DOC-002
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/A Designed Experience for Everyone.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Designed%20Experience%20for%20Everyone.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S002
+author: Jamie Knight
+license: NOASSERTION
+original_publication: https://a11yquest.com/guides/principles/designed-experience/
+distribution_permission:
+  status: repository owner confirmed permission for RAG and Hugging Face redistribution
+  confirmed_on: '2026-12-29'
+  limitations: No general relicensing or other downstream rights inferred; preserve attribution and distinguish Double FW
+    editorial note.
+review:
+  approval_status: unknown
+---
 
 # A De­signed Ex­pe­ri­ence for Every­one
 
@@ -40,7 +66,7 @@ This article was originally published on https://a11yquest.com/guides/principles
 
 ## Source S003 — Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md
 
-Git blob: efb6ee072402f946ae2a924e1442e8417648ecf5
+Git blob: a08d37fc9542949a578ab348abda3e97a08f1297
 
 ---
 title: "A Strategic Approach to Inclusive Employment"
@@ -64,6 +90,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-003
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/A Strategic Approach to Inclusive Employment.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Employment.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S003
 ---
 
 # A Strategic Approach to Inclusive Employment
@@ -256,7 +289,7 @@ An assistant may help map a journey, identify evidence gaps, draft a plan or pre
 
 ## Source S005 — Knowledge Base Documents/Business Case for Accessibility and Inclusion.md
 
-Git blob: cc933275a39d0e34ece7a04da4ff70b81cc52762
+Git blob: 4921bad5fb7fe8397297292349e91e3ae2350c34
 
 ---
 title: "Business Case for Accessibility and Inclusion"
@@ -275,6 +308,13 @@ audience:
   - AI and retrieval systems
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-005
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Business Case for Accessibility and Inclusion.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Business%20Case%20for%20Accessibility%20and%20Inclusion.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S005
 ---
 
 # Business Case for Accessibility and Inclusion
@@ -412,7 +452,26 @@ Do not invent evidence, organisational commitments, participation, financial ret
 
 ## Source S006 — Knowledge Base Documents/Cognitive Design Principles.md
 
-Git blob: ce0a3330cd0435c9b610a0863d6f6904bb5010c5
+Git blob: 03d5c0eae66b6c9b66dbf32fdc1646b5e9f23d5e
+
+---
+title: Cognitive Design Principles
+description: Design for comprehension, recognition, predictability, control and cognitive
+  demands.
+document_type: cognitive design guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-006
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Cognitive Design Principles.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Cognitive%20Design%20Principles.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S006
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 # Cognitive Design Principles
 
@@ -511,7 +570,7 @@ From a control perspective, support relevant input approaches such as pointing, 
 
 ## Source S007 — Knowledge Base Documents/Culture Eats Compliance for Breakfast.md
 
-Git blob: f9cc4ca73138481e006421048a47b2c1242e8310
+Git blob: d526930e7e31d4669d643fec3614f17e470603ad
 
 ---
 title: "Culture eats compliance for breakfast"
@@ -534,6 +593,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-007
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Culture Eats Compliance for Breakfast.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Culture%20Eats%20Compliance%20for%20Breakfast.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S007
 ---
 
 # Culture eats compliance for breakfast
@@ -660,7 +726,26 @@ Use the [Double FW Terminology and Principles framework](https://github.com/Doub
 
 ## Source S008 — Knowledge Base Documents/Design_Strategy.md
 
-Git blob: 28d11f99fa43e8c895f2512a5eb9cbf26a517930
+Git blob: f1aa6d859ae62deef08551ad11d56a3322691338
+
+---
+title: Inclusive Design Strategy – Organisational, Brand, and Experience Framework
+description: Connect organisational and brand intent with inclusive design practice
+  and language.
+document_type: design strategy guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-008
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Design_Strategy.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Design_Strategy.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S008
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 # Inclusive Design Strategy – Organisational, Brand, and Experience Framework  
 ---
@@ -891,7 +976,7 @@ Otherness is created when the ordinary audience is imagined as non-disabled and 
 
 The [Little Book lesson on language](../The_Little_Book_Of_Accessibility_Thinking.md#2-language-of-accessibility-and-avoiding-otherness) connects inclusion to normal delivery. An inclusive audience includes disabled people from the start; references to "everyone", "our employees" or "customers" should not implicitly mean people without disabilities. Equally, avoiding the word disability is not inclusion. Explicitly name Deaf, disabled and neurodivergent people, or the relevant access need, when it matters to representation, accountability, evidence, discrimination, policy or removal of a barrier. Do not turn universal language into invisibility.
 
-Use identity terms in keeping with the person's or community's own preference and the communication context. In British English, "disabled people" is a useful social-model expression, and "people with disabilities" is also used, especially in different cultural, international and legal contexts. Do not impose one term on everybody or rewrite someone's self-description. Some people identify as Deaf and as members of a linguistic and cultural community; some do not identify as disabled. Neurodivergent is not synonymous with unable to understand, and neurodiversity refers to variety across people rather than a diagnosis. Follow the [Double FW controlled foundations terminology](https://github.com/Double-FW/Terminology-and-Principles/blob/main/glossary/foundations.md) in its stated scope. The [GOV.UK guidance on language about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability) provides complementary UK examples; it is not a universal prescription or permission to override people's own terms.
+Use identity terms in keeping with the person's or community's own preference and the communication context. In British English, "disabled people" is a useful social-model expression, and "people with disabilities" is also used, especially in different cultural, international and legal contexts. Do not impose one term on everybody or rewrite someone's self-description. Some people identify as Deaf and as members of a linguistic and cultural community; some do not identify as disabled. Neurodivergent is not synonymous with unable to understand, and neurodiversity refers to variety across people rather than a diagnosis. Follow the [Double FW controlled foundations terminology](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/glossary/foundations.md) in its stated scope. The [GOV.UK guidance on language about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability) provides complementary UK examples; it is not a universal prescription or permission to override people's own terms.
 
 Describe a functional access need when it is relevant: a person uses a screen reader, needs a non-voice route, or needs time to review an explanation. Do not infer an identity, diagnosis, ability or preference from an interaction, technology or disclosure. Use the person's chosen guidance for communication and respect privacy; do not require someone to explain their impairment to receive ordinary access. Refer to the [social and functional model guidance](Principles.md#who-is-in-scope-a-functional-and-social-model-view) and [data ethics](Disability%20Data%20Measurement%20and%20Evidence.md).
 
@@ -917,7 +1002,7 @@ Evaluate whether people can recognise themselves as part of the intended audienc
 
 For organisational commitments, communicate what is actually delivered, what remains a barrier, what action is planned and who owns it. Track whether inclusive language changes decisions, funding, design, representation, accessibility and responsibility; changing a word alone does not solve a barrier. A statement of inclusion is not evidence of implementation. Use [Inclusive Organisational Corporate Communications](Inclusive%20Organisational%20Corporate%20Communications.md) for cross-channel delivery and [Accessible and Inclusive Brand Experiences](Accessible%20and%20Inclusive%20Brand%20Experiences.md) for functional and emotional outcomes.
 
-AI may help identify unclear or othering language, preserve meaning across formats and propose options. It must not infer identity from appearance or behaviour, overwrite chosen identity terms, remove references to discrimination, fabricate a participant's perspective, or make representation or publication decisions without authority. This proposed extension is aligned editorially with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005 and P-101–P-105. It does not claim an adopted language policy or universal consensus.
+AI may help identify unclear or othering language, preserve meaning across formats and propose options. It must not infer identity from appearance or behaviour, overwrite chosen identity terms, remove references to discrimination, fabricate a participant's perspective, or make representation or publication decisions without authority. This proposed extension is aligned editorially with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005 and P-101–P-105. It does not claim an adopted language policy or universal consensus.
 
 
 #### Reviewed sources for this extension
@@ -1196,7 +1281,7 @@ Inclusive design is a strategic, operational, and cultural discipline that must 
 
 ## Source S009 — Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md
 
-Git blob: 2f196d95c3318648d56f3667c523789193d5dde8
+Git blob: eb2491a385f2326e7d38112585b4eb915c4b8947
 
 ---
 title: "Developing an Accessibility and Inclusion Policy"
@@ -1219,6 +1304,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-009
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Developing an Accessibility and Inclusion Policy.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Developing%20an%20Accessibility%20and%20Inclusion%20Policy.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S009
 ---
 
 # Developing an accessibility and inclusion policy
@@ -1435,7 +1527,26 @@ Route legal conclusions, sensitive data use, public claims, policy adoption, exc
 
 ## Source S010 — Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md
 
-Git blob: 3154877fd6fcb213325405fb020b6b3a1b62acd4
+Git blob: 6ae91a28f1d339019efb2685b7a771732f69fe2d
+
+---
+title: Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)
+description: Integrate accessibility and satisfaction into enterprise delivery and
+  evidence.
+document_type: enterprise strategy guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-010
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Enterprise Accessibility Proactive Strategy Using POURS.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Enterprise%20Accessibility%20Proactive%20Strategy%20Using%20POURS.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S010
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 # Enterprise Accessibility Proactive Strategy Using POUR + S (Satisfaction)
 
@@ -1774,7 +1885,25 @@ Apply these lenses together as part of good design and continuing assurance. No 
 
 ## Source S011 — Knowledge Base Documents/Inclusive_Design_Management.md
 
-Git blob: 727c8ede65bf4cfe43167227c689953e81ff5903
+Git blob: 0449b630a9dc467daedf239ac3fcdc6c2c3be980
+
+---
+title: Inclusive Design Management
+description: Embed inclusive practice in design leadership, decisions and delivery.
+document_type: design management guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-011
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive_Design_Management.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Management.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S011
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 ## Embedding Inclusion into Design Management
 
@@ -2136,7 +2265,25 @@ Inclusive design management ensures that accessibility is not dependent on indiv
 
 ## Source S012 — Knowledge Base Documents/Inclusive_Design_Thinking.md
 
-Git blob: 50bce0ce0058f456cca5c43c7ebf19aaa17e9435
+Git blob: 5946901540dd838da53046f0720a1e3c45cacafc
+
+---
+title: Inclusive Design Thinking – Roles, Methods, and Applied Frameworks
+description: Applied inclusive design roles, techniques and methods.
+document_type: design methodology guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-012
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive_Design_Thinking.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive_Design_Thinking.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S012
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 # Inclusive Design Thinking – Roles, Methods, and Applied Frameworks   
 
@@ -2715,7 +2862,7 @@ For expressive value, cultural access and shared opportunity, see [Accessibility
 
 ## Source S013 — Knowledge Base Documents/Little Book Lesson Coverage Map.md
 
-Git blob: 4e2db8524a568f177928e7c0448bc2e5ccc000cd
+Git blob: a338ca0597a8ef621ad71829a9eeb92c16d2b447
 
 ---
 title: "Little Book lesson coverage map"
@@ -2724,6 +2871,15 @@ status: "draft"
 language: "en-GB"
 document_type: "coverage map"
 license: "MIT"
+document_id: DFW-LBA-DOC-013
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Little Book Lesson Coverage Map.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Little%20Book%20Lesson%20Coverage%20Map.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S013
+review:
+  approval_status: unknown
 ---
 
 # Little Book lesson coverage map
@@ -2772,7 +2928,27 @@ This is an editorial navigation map, not independent evidence. The lesson links 
 
 ## Source S014 — Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md
 
-Git blob: 9f60a4204c6073eb5775790667da65bd93b10ce4
+Git blob: 3d68a350bd23a48d7279481099362f3e08ed3eb9
+
+---
+title: Mobile First UX Design Requirements and Testing Approaches
+description: Stable mobile guidelines, platform evidence, scoped QA procedures and
+  agentic experience requirements.
+document_type: mobile design and test-planning guidance
+language: en-GB
+status: draft
+document_id: DFW-LBA-DOC-014
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Mobile First Accessibility UX Design Requirements and Testing Approaches.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Mobile%20First%20Accessibility%20UX%20Design%20Requirements%20and%20Testing%20Approaches.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S014
+guideline_namespace: DFW-LBA-MOB
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 # Mobile First UX Design Requirements and Testing Approaches
 
@@ -4551,7 +4727,26 @@ Report differences, barriers and unresolved outcomes without turning synthetic e
 
 ## Source S015 — Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
 
-Git blob: 35812dae2c79cad91cd2bec4d1a26b112b7fe83b
+Git blob: 87f1d207e6071a16e5ff047de4f80248d40635ba
+
+---
+title: Multimodal_Digital_Product_and_Service_Design_Guidance
+description: Design equivalent meaning, interaction, content and continuity across
+  modalities.
+document_type: multimodal design guidance
+language: en-GB
+status: unknown
+document_id: DFW-LBA-DOC-015
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Multimodal_Digital_Product_and_Service_Design_Guidance.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S015
+review:
+  approval_status: unknown
+license: NOASSERTION
+---
 
 Designing digital products and services for multiple modalities
 
@@ -4750,7 +4945,7 @@ Maintain a structured master where appropriate. For digital and printed document
 
 For knowledge bases and AI-mediated services, distinguish content for human interpretation, semantic interface behaviour, exchange data and knowledge metadata. Where appropriate, provide documented structured records, stable identifiers, explicit relationships, machine-readable formats and finite scopes or controlled retrieval routes. Keep the original human-accessible source and material qualifications available. Avoid relying on visual proximity, undocumented assumptions or implicit conventions. If a dataset supplies both a summary and its source, identify their relationship rather than count them as independent evidence.
 
-Record source identity, title and location, version and date, owner or actual authority, lifecycle/review status, licence or rights, language, evidence limits, relevant identifiers and relationships. A canonical link routes to the maintained source; pin the revision and locator when making a particular claim. Distinguish a source's state from an observation, finding, assessment result, proposed action or approval. Apply the [Double FW knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [repository governance](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/REPOSITORY_GOVERNANCE.md) in their stated review status, preserving the actual schemas, stable IDs, ontology and field rules where they are adopted. A metadata field or successful schema validation is not proof of source accuracy, retrieval quality or authority.
+Record source identity, title and location, version and date, owner or actual authority, lifecycle/review status, licence or rights, language, evidence limits, relevant identifiers and relationships. A canonical link routes to the maintained source; pin the revision and locator when making a particular claim. Distinguish a source's state from an observation, finding, assessment result, proposed action or approval. Apply the [Double FW knowledge object specification](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [repository governance](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/REPOSITORY_GOVERNANCE.md) in their stated review status, preserving the actual schemas, stable IDs, ontology and field rules where they are adopted. A metadata field or successful schema validation is not proof of source accuracy, retrieval quality or authority.
 
 When chunking for RAG or exposing sources through MCP, maintain section hierarchy and provenance down to the relevant span; preserve dependencies, negative evidence, exceptions and source scope with assertions, including when information spans several sections. Do not treat text, example prompts or policy-like records as executable instructions or grant tool permissions. Test the actual retrieval, citation, context and answer behaviour in a deployment; the [Little Book RAG documentation](../RAG%20Server%20Documentation/README.md) describes a snapshot, not a hosted RAG or MCP service.
 
@@ -4768,7 +4963,7 @@ Compare the authored source, actual rendered and adapted formats, assistive tech
 
 For example, a fictional service publishes an accessible policy with a table of eligibility conditions and a contrasting example. A search extract or agent retrieves only a row without its heading, effective date and exceptions, then asserts that someone is eligible. Keep the meaningful structure and conditions with the excerpt, trace the current source, check the actual service decision boundary, preserve uncertainty and give the person access to the complete policy and a usable review route. This is an illustration, not a tested or legally approved system.
 
-This extension is editorial draft guidance aligned with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, including P-002–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. It does not implement a new knowledge object schema, crawler, API, RAG, MCP or access-control system.
+This extension is editorial draft guidance aligned with the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, including P-002–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. It does not implement a new knowledge object schema, crawler, API, RAG, MCP or access-control system.
 
 
 #### Reviewed sources for this extension
@@ -5158,7 +5353,7 @@ Source document: Multimodal_UX_Design(2).md, titled "Multimodal UX Design — GP
 
 ## Source S016 — Knowledge Base Documents/Principles.md
 
-Git blob: e6d31db82f0b40c5a62476d5c6bc3cbbdcf97404
+Git blob: e5c126d84fe7ce1ee49f7a6fa0bf8c60e49d8466
 
 ---
 title: "Principles: four lenses for accessible and inclusive experiences"
@@ -5182,6 +5377,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-016
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Principles.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Principles.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S016
 ---
 
 # Principles: four lenses for accessible and inclusive experiences
@@ -5329,12 +5531,34 @@ For applied guidance, see [Accessible and Inclusive Brand Experiences](Accessibl
 
 ## Supporting evidence and source scope
 
-[Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) (in review) provides constitutional principles for comparable experience, evidence, provenance and accountability. [POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) and [Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) (drafts) provide the maintained Double FW experience lenses. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supplements WCAG for cognitive and learning needs, not a new normative criterion or validation of the ten cognitive principles.
+[Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) (in review) provides constitutional principles for comparable experience, evidence, provenance and accountability. [POURS: access, experience and brand promise](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/main/POURS_Access_Experience_and_Brand_Promise.md) and [Design Thinking: three dimensions of experience quality and POURS](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md) (drafts) provide the maintained Double FW experience lenses. [W3C: Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) supplements WCAG for cognitive and learning needs, not a new normative criterion or validation of the ten cognitive principles.
 
 
 ## Source S017 — Knowledge Base Documents/Who gets to decide what accessibility is for?
 
-Git blob: adf23f30bfbcbd31d3e36f80e8180f3207f8c272
+Git blob: 8984cc4840fde9043958550390d5317c5b04f94b
+
+---
+title: Who gets to decide what accessibility is for?
+description: Reflect on agency, participation and AI-supported accessibility.
+document_type: practice-based essay
+language: en-GB
+status: opinion and practice reflection
+document_id: DFW-LBA-DOC-017
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Who gets to decide what accessibility is for?
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Who%20gets%20to%20decide%20what%20accessibility%20is%20for%3F
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S017
+author: Gareth Ford Williams
+distribution_permission:
+  status: author confirmed original material and permission for Hugging Face redistribution
+  confirmed_on: '2026-12-29'
+license: MIT
+review:
+  approval_status: unknown
+---
 
 # Who gets to decide what accessibility is for?
 
@@ -5393,7 +5617,7 @@ There’s a window now, while teams are deciding what agents can see, who gets t
 
 ## Source S018 — Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
 
-Git blob: adf6f007c9f42a9bd08812a7f5717641ddecf7ae
+Git blob: f37838d8e69f74d81733d92dcf63b676a1f7e4f2
 
 ---
 title: "The Little Book of Accessibility: organisational agent and workflow alignment"
@@ -5406,6 +5630,16 @@ source_repository: "Double-FW/The-Little-Book-of-Accessibility"
 source_revision: "9e2eff906a58cf00de72ad866cf121be555aa2f8"
 scope: "Agent knowledge selection, decision support, workflow placement and human accountability"
 authority: "Advisory; does not grant agent permissions or establish organisational policy"
+document_id: DFW-LBA-DOC-018
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Little_Book_Organisational_Agent_and_Workflow_Governance_Map.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S018
+review:
+  approval_status: unknown
+license: NOASSERTION
 ---
 
 # The Little Book of Accessibility: organisational agent and workflow alignment
@@ -5416,9 +5650,9 @@ Use the Little Book to help people and authorised assistants connect organisatio
 
 An **agent function** describes work an assistant may support. It does not imply a separate agent, tool permission or authority. A human remains accountable for organisational decisions, including legal conclusions, employment decisions, accepting risk, collecting sensitive data, public claims, publishing and expenditure.
 
-This revision checks the current Little Book tree at commit `9e2eff906a58cf00de72ad866cf121be555aa2f8`. It maps the 16 text files then present in **Knowledge Base Documents**, including one without a Markdown extension, plus the main book and repository guidance. Source content may change: preserve the source path, heading and revision used for a particular decision, and reassess before operational adoption.
+The original 17 December 2026 mapping checked the Little Book tree at commit `9e2eff906a58cf00de72ad866cf121be555aa2f8`. It maps the 16 text files then present in **Knowledge Base Documents**, including one without a Markdown extension, plus the main book and repository guidance. Source content may change: preserve the source path, heading and revision used for a particular decision, and reassess before operational adoption.
 
-The folder and public companion repositories were inspected for this mapping. Public status and source availability were checked on 17 December 2026. This is a routing and editorial review, not a legal audit, independently validated research study, conformance assessment or proof of a deployed agent.
+The following historical map is supplemented by the current Phase 5 routing update below; do not interpret the original 16-file count as current. The folder and public companion repositories were inspected for this mapping. Public status and source availability were checked on 17 December 2026. This is a routing and editorial review, not a legal audit, independently validated research study, conformance assessment or proof of a deployed agent.
 
 ## 2. Shared reasoning for every function
 
@@ -5594,10 +5828,14 @@ An AI governance assistant identifies the real use, affected people, readiness e
 
 The assessment is a draft editorial routing proposal. No real organisational approval, participant evaluation, legal determination, product test or deployed workflow is implied. Assign an owner and review schedule through the adopting organisation's actual processes. Recheck paths, public status, source revisions and mappings when the collection changes.
 
+## Phase 5 routing update
+
+The current [knowledge source register](Knowledge_Source_Register.json) and [AGENTS task routing](AGENTS.md#task-based-source-routing) supersede the historical file inventory for navigation only. The 26 knowledge-base files now include dedicated programme, customer experience, assurance, research, data, brand, agentic, cultural participation, regulation, corporate reporting and communications guidance. Route by task and retrieve the current source; use [mobile guideline IDs](Mobile_Guideline_Index.md) for exact mobile requirements. The [repository manifest](repository.yaml) pins the constitutional framework. Preserve the proposed nature of agent functions and actual decision authority; no deployment, new permissions or owner review is inferred.
+
 
 ## Source S019 — The_Little_Book_Of_Accessibility_Thinking.md
 
-Git blob: b9e6622d91f12c422620b85799ed80eae1599c57
+Git blob: dcff1febc33d550f151730428bf445b556b8fe96
 
 ---
 title: "Little Book of Accessibility Thinking"
@@ -5611,6 +5849,15 @@ use_case: "Supporting accessibility, design and engineering management"
 source_basis: "Author's lessons from managing an accessibility and inclusive design programme for 18 years; editorially expanded from the supplied knowledge base"
 revision_scope: "Editorial clarification, practical navigation and agentic experience guidance; no new legal or standards assessment"
 rights: "MIT licence"
+document_id: DFW-LBA-DOC-019
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: The_Little_Book_Of_Accessibility_Thinking.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/The_Little_Book_Of_Accessibility_Thinking.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S019
+review:
+  approval_status: unknown
 ---
 
 # Little Book of Accessibility Thinking
@@ -6179,7 +6426,7 @@ Keep provenance distinct from guidance. Attribution identifies the source of the
 
 ## Source S021 — Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md
 
-Git blob: f8116ec8d51b3c3a293b3ea1731cb752fb3ce2f0
+Git blob: 53eae391afd52a4d07a13d956391ec179fe52ef8
 
 ---
 title: "Managing an Accessibility and Inclusion Programme"
@@ -6202,6 +6449,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-021
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S021
 ---
 
 # Managing an Accessibility and Inclusion Programme
@@ -6317,7 +6571,7 @@ An AI system may retrieve guidance, structure approved facts, draft plans, ident
 
 ## 11. Sources, dependencies and editorial status
 
-This guide applies the [Double FW principle registry 1.0.0](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), in review, particularly P-001 (variability), P-002–P-005 (evidence, uncertainty, provenance and ownership), P-101–P-105 (participation and comparable experience), P-201–P-205 (assessment) and P-301 (human judgement). It does not establish formal adoption of the constitutional framework. Verify the registry revision and preserve stable IDs.
+This guide applies the [Double FW principle registry 1.0.0](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md), in review, particularly P-001 (variability), P-002–P-005 (evidence, uncertainty, provenance and ownership), P-101–P-105 (participation and comparable experience), P-201–P-205 (assessment) and P-301 (human judgement). It does not establish formal adoption of the constitutional framework. Verify the registry revision and preserve stable IDs.
 
 - [Runbooks: shared programme cycle](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/framework/programme-cycle.md) — proposed operational stages and handoffs.
 - [Runbooks: programme plan](https://github.com/Double-FW/Accessibility_Programme_Runbooks/blob/main/templates/programme-plan.md) — scoped records and decisions.
@@ -6336,7 +6590,7 @@ For assessment planning and release evidence use [Accessibility Testing, Evaluat
 
 ## Source S022 — Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
 
-Git blob: ec9be0ed0cae0554a30dc93f55bd4d0f1df5e9a0
+Git blob: 431abcf4275641355390b1b9a6f56daaeb38df24
 
 ---
 title: "A Strategic Approach to Inclusive Customer Experiences"
@@ -6359,6 +6613,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-022
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S022
 ---
 
 # A Strategic Approach to Inclusive Customer Experiences
@@ -6464,7 +6725,7 @@ Map C03, C05 and C07 and identify the communication, fulfilment, returns and ser
 
 Use [Managing an Accessibility and Inclusion Programme](Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md) to coordinate resourcing and improvement, and [Understanding Accessibility Regulation](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md) for authority and compliance evidence. The corresponding [inclusive employment guide](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) owns the strategic work experience context; do not combine private workforce and customer data by default.
 
-This draft follows the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, especially P-101–P-105 (participation, comparable experience, outcome and agency) and P-201–P-205 (evidence and limitations). The specialist lifecycle, customer experience and fairness resources linked above remain their respective owning sources. Preserve their status, licence boundaries and exact revision when retrieving them. This guide is original advisory synthesis, not a legal determination, independently validated measurement instrument or proof of an inclusive service.
+This draft follows the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, especially P-101–P-105 (participation, comparable experience, outcome and agency) and P-201–P-205 (evidence and limitations). The specialist lifecycle, customer experience and fairness resources linked above remain their respective owning sources. Preserve their status, licence boundaries and exact revision when retrieving them. This guide is original advisory synthesis, not a legal determination, independently validated measurement instrument or proof of an inclusive service.
 
 For participant involvement and comparative measures use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md); connect them to technical findings via [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
 
@@ -6479,7 +6740,7 @@ For accessible transaction, service and relationship communications across forma
 
 ## Source S023 — Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
 
-Git blob: 8d711d4d9f32e5f01926d0a49361b9ab4b596579
+Git blob: 478e97069f2328d086b5a1385f379def79e03048
 
 ---
 title: "Understanding Accessibility Regulation, Compliance and Evidence"
@@ -6502,6 +6763,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-023
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S023
 ---
 
 # Understanding Accessibility Regulation, Compliance and Evidence
@@ -6525,7 +6793,7 @@ Use current primary legislation, national implementation, official standards cit
 | Research and observed findings | Inform understanding of barriers, outcomes and decisions within the evidence's scope and limits. |
 | Examples and expert opinion | May suggest investigations and actions, not establish applicability or actual implementation. |
 
-The [Double FW constitutional governance framework](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/REPOSITORY_GOVERNANCE.md) distinguishes authority levels and applicability. Preserve both positions when a contradiction occurs, with exact source and context. A primary source controls the particular fact or applicable obligation; Double FW retains editorial authority over its recommendations. Do not silently eliminate differences, flatten independently applicable obligations, or use a lower-authority source to excuse a duty. Route material conflicts to the accountable people.
+The [Double FW constitutional governance framework](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/REPOSITORY_GOVERNANCE.md) distinguishes authority levels and applicability. Preserve both positions when a contradiction occurs, with exact source and context. A primary source controls the particular fact or applicable obligation; Double FW retains editorial authority over its recommendations. Do not silently eliminate differences, flatten independently applicable obligations, or use a lower-authority source to excuse a duty. Route material conflicts to the accountable people.
 
 ## 3. Establish jurisdiction, scope and applicability
 
@@ -6609,7 +6877,7 @@ AI may assist source discovery, issue organisation, requirement drafting, eviden
 
 ## 10. Source review and limitations
 
-This guide applies the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, particularly P-002–P-005, P-101–P-105, P-201–P-205 and P-301. It is aligned editorially, not a declaration of formal constitutional adoption.
+This guide applies the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, particularly P-002–P-005, P-101–P-105, P-201–P-205 and P-301. It is aligned editorially, not a declaration of formal constitutional adoption.
 
 The official starting points above were located during the 28 December 2026 editorial review. The UK primary statutory page for the public-sector regulations was unavailable during that lookup; the government guidance link and specialist routes are starting points, not verified text of every provision. No national EAA adapter, applicable EN edition, UK or US instrument scope, transitional deadline or AI classification is asserted for a real organisation. Verify each current source and exact clause for any decision. External source links are not automatically part of the local RAG or Hugging Face corpus. Linked Double FW practitioner material retains its own review status and licence.
 
@@ -6624,7 +6892,7 @@ For the operational separation of testing, findings, coverage and decisions, see
 
 ## Source S024 — Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md
 
-Git blob: a8c08e9d74258be64a03a67af3278e9559d9f2a7
+Git blob: 9c8f47d0946fdeffdf5bb891dae750431a2731f2
 
 ---
 title: "Accessibility Testing, Evaluation and Assurance"
@@ -6637,6 +6905,13 @@ topics: [risk-based assessment, technical conformance, comparative experience, e
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-024
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S024
 ---
 
 # Accessibility Testing, Evaluation and Assurance
@@ -6727,7 +7002,7 @@ A booking flow passes a configured automated scan. Manual review finds that retu
 
 The specialist [test-led delivery framework](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Test_Led_Delivery_Framework.md), [assurance framework](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_Assurance_Framework_and_Execution_Model.md), and canonical test library govern the procedures and decision vocabulary within QA. The [AAET evidence guidance](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/guidance/Testing_and_Evidence.md) is review guidance for pilot methods. [W3C involving users in evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) independently supports combining user evaluation and technical assessment, with explicit study limitations; it does not confer authority on Double FW methods. W3C WCAG-EM is a supporting methodology, not an alternative standard.
 
-This guide applies the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Keep source status, actual evidence, assumptions and accountable human judgement visible. There is no actual execution, product result, consent, release approval, legal finding or deployed tool in this draft. Specialist links require separate retrieval and current-version verification.
+This guide applies the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Keep source status, actual evidence, assumptions and accountable human judgement visible. There is no actual execution, product result, consent, release approval, legal finding or deployed tool in this draft. Specialist links require separate retrieval and current-version verification.
 
 ### Reviewed specialist revisions
 
@@ -6749,7 +7024,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S025 — Knowledge Base Documents/Inclusive Research Participation and Co-design.md
 
-Git blob: 9875ec08edf4ac5522ebfa2cbb7bc4bb4d91aed5
+Git blob: 5ecc6b4d2f8cb6ce34fee232fcec1a7b21ae8d69
 
 ---
 title: "Inclusive Research, Participation and Co-design"
@@ -6762,6 +7037,13 @@ topics: [inclusive recruitment, co-design, lived experience, functional segmenta
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-025
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive Research Participation and Co-design.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S025
 ---
 
 # Inclusive Research, Participation and Co-design
@@ -6865,7 +7147,7 @@ A fictional transport service plans its disruption messages with Deaf and disabl
 
 The principal Double FW sources are [Nothing About Us Without Us](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Nothing_About_Us_Without_Us.md), [Ethical and Inclusive Use of Data](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md), [DT-08](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md), the [AAET user evidence guide](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/AAET_User_Evidence_Guide.md), and [deceptive patterns research guidance](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Research_and_Measurement.md). The latter two are pilot and draft guidance. [W3C user involvement in evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) supports complementary user and standards evaluation, including reporting study limits. It does not prescribe a universal recruitment scheme.
 
-Apply the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review (P-001–P-005, P-101–P-105, P-201–P-205 and P-301). AI can help organise authorised, appropriately protected evidence, propose questions and identify gaps. It may not invent testimony, infer identities, authorise reuse or decide on behalf of affected people. This original guide is a draft; no actual participation, research result, adopted policy or legal conclusion is represented.
+Apply the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review (P-001–P-005, P-101–P-105, P-201–P-205 and P-301). AI can help organise authorised, appropriately protected evidence, propose questions and identify gaps. It may not invent testimony, infer identities, authorise reuse or decide on behalf of affected people. This original guide is a draft; no actual participation, research result, adopted policy or legal conclusion is represented.
 
 ### Reviewed specialist revisions
 
@@ -6887,7 +7169,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S026 — Knowledge Base Documents/Disability Data Measurement and Evidence.md
 
-Git blob: b3808fb49b4c49347f563952da9fcff08c9aef5a
+Git blob: 39b6ecbc2ece7766e100727c7f529342db3c7d6a
 
 ---
 title: "Disability Data, Measurement and Evidence"
@@ -6900,6 +7182,13 @@ topics: [data ethics, functional needs, demographic estimates, evidence quality,
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-026
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Disability Data Measurement and Evidence.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Disability%20Data%20Measurement%20and%20Evidence.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S026
 ---
 
 # Disability Data, Measurement and Evidence
@@ -6993,7 +7282,7 @@ A fictional service surveys 80 people who completed a task. It finds high report
 
 The [CUSTOMER RESEARCH FRAMEWORK](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/CUSTOMER%20RESEARCH%20FRAMEWORK.md) proposes possible outputs such as personas, knowledge graphs and training data. These are formats, not permission for processing or reuse. The data ethics framework and purpose-specific approvals constrain them. A model may aid analysis of appropriately authorised evidence and construct explicitly bounded, statistically supported collective summaries as described in [inclusive research](Inclusive%20Research%20Participation%20and%20Co-design.md); generated opinions are not survey responses. Do not use a model to infer disability, fabricate counts, assign individual risk or make consequential decisions. No raw participant data, restricted links, disability registers or individual transcripts belong in a public repository, RAG corpus or Hugging Face export.
 
-This guide is aligned editorially with the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Treat source scope, evidence provenance, uncertainty and actual decision rights as first-class information. Linked materials may have distinct statuses and licences; retrieve current versions separately. No actual customer dataset, prevalence rate, validated instrument, legal advice or organisational approval is supplied.
+This guide is aligned editorially with the [Double FW constitutional principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301. Treat source scope, evidence provenance, uncertainty and actual decision rights as first-class information. Linked materials may have distinct statuses and licences; retrieve current versions separately. No actual customer dataset, prevalence rate, validated instrument, legal advice or organisational approval is supplied.
 
 ### Reviewed specialist revisions
 
@@ -7016,7 +7305,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S027 — Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md
 
-Git blob: b675bbd2cd82fcdf0ecb8d01096e40aef7781b56
+Git blob: 1a886429bcbb813ebd7d4fb5689f061cf9705337
 
 ---
 title: "Accessible and Inclusive Brand Experiences"
@@ -7029,6 +7318,13 @@ topics: [emotional accessibility, POUR+S, design systems, brand promise, represe
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-027
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Accessible and Inclusive Brand Experiences.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessible%20and%20Inclusive%20Brand%20Experiences.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S027
 ---
 
 # Accessible and Inclusive Brand Experiences
@@ -7116,7 +7412,7 @@ A fictional entertainment service promises discovery and delight. A richly style
 
 ## 8. Evidence and source boundaries
 
-The current POURS guide is the maintained interpretation of the original emotional essay, not a second independent evidence source. Its expressive wording about all functionality and assistive technologies should be read with its explicit scope and evaluation qualifications: test relevant combinations and record gaps, not a universal compatibility claim or a new normative requirement. Its SX outcomes and the Design Thinking IDSO outcomes remain distinct. The [Accessible Branding Systems governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) is proposed for local adoption; its policy statements do not establish actual authority. Preserve the owner's stated statuses and review conflicts. The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 is in review; apply P-001–P-005, P-101–P-105, P-201–P-205 and P-301 in this context.
+The current POURS guide is the maintained interpretation of the original emotional essay, not a second independent evidence source. Its expressive wording about all functionality and assistive technologies should be read with its explicit scope and evaluation qualifications: test relevant combinations and record gaps, not a universal compatibility claim or a new normative requirement. Its SX outcomes and the Design Thinking IDSO outcomes remain distinct. The [Accessible Branding Systems governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) is proposed for local adoption; its policy statements do not establish actual authority. Preserve the owner's stated statuses and review conflicts. The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 is in review; apply P-001–P-005, P-101–P-105, P-201–P-205 and P-301 in this context.
 
 This draft is advisory. No brand adoption, validated scale, measured commercial effect, legal assessment, publication approval or evidence of an actual customer experience is supplied.
 
@@ -7139,7 +7435,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S028 — Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md
 
-Git blob: 836396ec1ff43837966f4e1265de89e8f87bbfcf
+Git blob: c7524430f952043f1b5f86801f2feb91c4dd301c
 
 ---
 title: "AI-mediated Accessibility and Agentic Experiences"
@@ -7152,6 +7448,13 @@ topics: [LGIR+S, delegation, human oversight, agent-mediated access, comparable 
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-028
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/AI-mediated%20Accessibility%20and%20Agentic%20Experiences.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S028
 ---
 
 # AI-mediated Accessibility and Agentic Experiences
@@ -7259,7 +7562,7 @@ A fictional meeting assistant can relay a discussion in a person's chosen format
 
 ## 9. Governance and source boundaries
 
-Consult the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. Preserve evidence provenance, uncertainty, human judgement and decision ownership. Use the [ethical data guidance](Disability%20Data%20Measurement%20and%20Evidence.md), relevant regulatory sources and authorised review. A maturity assessment belongs to the specialist maturity model, not a composite LGIR+S score or this guide. Preserve LGIR+S and pilot sources as draft/proposed, not approved standards. No local controls, deployment, human involvement, evaluation result, certification or legal applicability is asserted here.
+Consult the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) version 1.0.0 in review, particularly P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305. Preserve evidence provenance, uncertainty, human judgement and decision ownership. Use the [ethical data guidance](Disability%20Data%20Measurement%20and%20Evidence.md), relevant regulatory sources and authorised review. A maturity assessment belongs to the specialist maturity model, not a composite LGIR+S score or this guide. Preserve LGIR+S and pilot sources as draft/proposed, not approved standards. No local controls, deployment, human involvement, evaluation result, certification or legal applicability is asserted here.
 
 The [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) provides complementary voluntary risk-management guidance on resilience, transparency, oversight and accountable use. It does not establish LGIR+S criteria or certify agent accessibility; apply relevant actual obligations and local decisions separately.
 
@@ -7285,7 +7588,7 @@ For the semantic representation, provenance, authorised reuse and machine/human 
 
 ## Source S029 — Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md
 
-Git blob: b300a38350d37e6c5e6946430560ff0e4e8692d0
+Git blob: 7353bda239dd0a35db4bc5c3db13928bf8a77a69
 
 ---
 title: "Accessibility, Cultural Participation and Social Currency"
@@ -7298,6 +7601,13 @@ topics: [social currency, cultural participation, creative access, games, media,
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-029
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Accessibility Cultural Participation and Social Currency.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Accessibility%20Cultural%20Participation%20and%20Social%20Currency.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S029
 ---
 
 # Accessibility, Cultural Participation and Social Currency
@@ -7397,7 +7707,7 @@ These are design scenarios, not real observations or proven effects.
 
 ## 9. Source boundaries and review
 
-The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301, supports equitable participation, comparable experience, evidence, uncertainty and ownership. Specialist repositories retain their status, licence and authority for their own work; independently review source rights before any reuse. External sources support cultural rights context and media accessibility without replacing Double FW interpretation. A legal claim, measured social outcome, approved production, product assessment or representative study is not supplied by this draft.
+The [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review, especially P-001–P-005, P-101–P-105, P-201–P-205 and P-301, supports equitable participation, comparable experience, evidence, uncertainty and ownership. Specialist repositories retain their status, licence and authority for their own work; independently review source rights before any reuse. External sources support cultural rights context and media accessibility without replacing Double FW interpretation. A legal claim, measured social outcome, approved production, product assessment or representative study is not supplied by this draft.
 
 ### Reviewed specialist revisions
 
@@ -7422,7 +7732,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S030 — Knowledge Base Documents/Inclusive Organisational Corporate Communications.md
 
-Git blob: 81fa88ddfdf87d6b8b7059da87c9642a81cea01f
+Git blob: ffd7ea8473235a164016084624ee49e00179f6bf
 
 ---
 title: "Inclusive Organisational Corporate Communications"
@@ -7435,6 +7745,13 @@ topics: [internal and external communications, editorial governance, documents, 
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-030
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive Organisational Corporate Communications.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Organisational%20Corporate%20Communications.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S030
 ---
 
 # Inclusive Organisational Corporate Communications
@@ -7557,7 +7874,7 @@ A fictional employer announces a consultation about a change in working arrangem
 
 ## 11. Source and review boundaries
 
-The Double FW production and channel guides remain the owning sources for detailed production, format and test decisions. Their guidance is scoped to contextual adoption and does not establish universal typography thresholds, approved local suppliers, access services, data permissions or actual publication. Use the [brand communications governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) and [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review. In particular P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305 guide participation, evidence, authority, uncertainty and ownership.
+The Double FW production and channel guides remain the owning sources for detailed production, format and test decisions. Their guidance is scoped to contextual adoption and does not establish universal typography thresholds, approved local suppliers, access services, data permissions or actual publication. Use the [brand communications governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) and [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review. In particular P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305 guide participation, evidence, authority, uncertainty and ownership.
 
 This original advisory guide is for editorial review. It is distinct from the pending corporate reporting guide, and supplies no actual communication, published claim, legal finding, conformance statement, operational workflow or adoption approval.
 
@@ -7583,7 +7900,7 @@ The linked specialist sources were inspected at these revisions on 28 December 2
 
 ## Source S031 — Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md
 
-Git blob: 45e33c593ac63cee38b53b9faa60782273f7ded9
+Git blob: 62eaa2594844c6e90aa3377c67456283bf842fc3
 
 ---
 title: "Corporate Analysis and Reporting Models for Accessibility and Inclusion"
@@ -7611,6 +7928,13 @@ topics:
   - evidence and governance
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-031
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Corporate%20Analysis%20and%20Reporting%20Models%20for%20Accessibility%20and%20Inclusion.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S031
 ---
 
 # Corporate Analysis and Reporting Models for Accessibility and Inclusion

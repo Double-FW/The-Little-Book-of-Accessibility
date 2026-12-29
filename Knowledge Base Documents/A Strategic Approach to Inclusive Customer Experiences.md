@@ -19,6 +19,13 @@ topics:
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-022
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/A%20Strategic%20Approach%20to%20Inclusive%20Customer%20Experiences.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S022
 ---
 
 # A Strategic Approach to Inclusive Customer Experiences
@@ -124,7 +131,7 @@ Map C03, C05 and C07 and identify the communication, fulfilment, returns and ser
 
 Use [Managing an Accessibility and Inclusion Programme](Managing%20an%20Accessibility%20and%20Inclusion%20Programme.md) to coordinate resourcing and improvement, and [Understanding Accessibility Regulation](Understanding%20Accessibility%20Regulation%20Compliance%20and%20Evidence.md) for authority and compliance evidence. The corresponding [inclusive employment guide](A%20Strategic%20Approach%20to%20Inclusive%20Employment.md) owns the strategic work experience context; do not combine private workforce and customer data by default.
 
-This draft follows the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, especially P-101–P-105 (participation, comparable experience, outcome and agency) and P-201–P-205 (evidence and limitations). The specialist lifecycle, customer experience and fairness resources linked above remain their respective owning sources. Preserve their status, licence boundaries and exact revision when retrieving them. This guide is original advisory synthesis, not a legal determination, independently validated measurement instrument or proof of an inclusive service.
+This draft follows the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md), version 1.0.0 in review, especially P-101–P-105 (participation, comparable experience, outcome and agency) and P-201–P-205 (evidence and limitations). The specialist lifecycle, customer experience and fairness resources linked above remain their respective owning sources. Preserve their status, licence boundaries and exact revision when retrieving them. This guide is original advisory synthesis, not a legal determination, independently validated measurement instrument or proof of an inclusive service.
 
 For participant involvement and comparative measures use [Inclusive Research, Participation and Co-design](Inclusive%20Research%20Participation%20and%20Co-design.md) and [Disability Data, Measurement and Evidence](Disability%20Data%20Measurement%20and%20Evidence.md); connect them to technical findings via [Accessibility Testing, Evaluation and Assurance](Accessibility%20Testing%2C%20Evaluation%20and%20Assurance.md).
 

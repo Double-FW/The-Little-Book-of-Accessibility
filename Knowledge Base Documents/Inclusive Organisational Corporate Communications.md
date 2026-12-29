@@ -9,6 +9,13 @@ topics: [internal and external communications, editorial governance, documents, 
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-030
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive Organisational Corporate Communications.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Organisational%20Corporate%20Communications.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S030
 ---
 
 # Inclusive Organisational Corporate Communications
@@ -131,7 +138,7 @@ A fictional employer announces a consultation about a change in working arrangem
 
 ## 11. Source and review boundaries
 
-The Double FW production and channel guides remain the owning sources for detailed production, format and test decisions. Their guidance is scoped to contextual adoption and does not establish universal typography thresholds, approved local suppliers, access services, data permissions or actual publication. Use the [brand communications governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) and [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review. In particular P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305 guide participation, evidence, authority, uncertainty and ownership.
+The Double FW production and channel guides remain the owning sources for detailed production, format and test decisions. Their guidance is scoped to contextual adoption and does not establish universal typography thresholds, approved local suppliers, access services, data permissions or actual publication. Use the [brand communications governance guide](https://github.com/Double-FW/Accessible_Branding_Systems/blob/main/governance/inclusive-brand-and-communications-governance.md) and [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review. In particular P-001–P-005, P-101–P-105, P-201–P-205 and P-301–P-305 guide participation, evidence, authority, uncertainty and ownership.
 
 This original advisory guide is for editorial review. It is distinct from the pending corporate reporting guide, and supplies no actual communication, published claim, legal finding, conformance statement, operational workflow or adoption approval.
 

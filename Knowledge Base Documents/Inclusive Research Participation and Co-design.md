@@ -9,6 +9,13 @@ topics: [inclusive recruitment, co-design, lived experience, functional segmenta
 license: "MIT"
 review:
   approval_status: "not yet approved"
+document_id: DFW-LBA-DOC-025
+canonical_repository: Double-FW/The-Little-Book-of-Accessibility
+canonical_path: Knowledge Base Documents/Inclusive Research Participation and Co-design.md
+canonical_url: https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/Inclusive%20Research%20Participation%20and%20Co-design.md
+metadata_revision: '2026-12-29'
+repository_license: MIT
+rag_source_id: S025
 ---
 
 # Inclusive Research, Participation and Co-design
@@ -112,7 +119,7 @@ A fictional transport service plans its disruption messages with Deaf and disabl
 
 The principal Double FW sources are [Nothing About Us Without Us](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Nothing_About_Us_Without_Us.md), [Ethical and Inclusive Use of Data](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md), [DT-08](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md), the [AAET user evidence guide](https://github.com/Double-FW/AAET---Agent-assisted-Accessibility-and-Experience-Testing/blob/main/AAET_User_Evidence_Guide.md), and [deceptive patterns research guidance](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/docs/Research_and_Measurement.md). The latter two are pilot and draft guidance. [W3C user involvement in evaluation](https://www.w3.org/WAI/test-evaluate/involving-users/) supports complementary user and standards evaluation, including reporting study limits. It does not prescribe a universal recruitment scheme.
 
-Apply the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/main/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review (P-001–P-005, P-101–P-105, P-201–P-205 and P-301). AI can help organise authorised, appropriately protected evidence, propose questions and identify gaps. It may not invent testimony, infer identities, authorise reuse or decide on behalf of affected people. This original guide is a draft; no actual participation, research result, adopted policy or legal conclusion is represented.
+Apply the [Double FW principle registry](https://github.com/Double-FW/Terminology-and-Principles/blob/7aab575f9d2b577ebe9d338bfee5d3fbadd193a5/governance/PRINCIPLE_REGISTRY.md) v1.0.0 in review (P-001–P-005, P-101–P-105, P-201–P-205 and P-301). AI can help organise authorised, appropriately protected evidence, propose questions and identify gaps. It may not invent testimony, infer identities, authorise reuse or decide on behalf of affected people. This original guide is a draft; no actual participation, research result, adopted policy or legal conclusion is represented.
 
 ### Reviewed specialist revisions
 
